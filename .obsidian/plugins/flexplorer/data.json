@@ -1495,6 +1495,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Untitled 1.md",
         "Untitled.md",
         "Grab Attacks.md",
         "Balancing Between Dodging and Parrying.md",
@@ -1682,6 +1683,12 @@
       "isHidden": false,
       "ctime": 1795777426063,
       "mtime": 1795777487997
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Untitled 1.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796004172794,
+      "mtime": 1796004172794
     }
   },
   "showHidden": false,
