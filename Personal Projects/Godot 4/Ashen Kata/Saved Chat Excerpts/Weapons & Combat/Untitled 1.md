@@ -360,3 +360,89 @@ Remember how your `AttackProfile` resource uses `next_attack: AttackProfile`?
     
 
 Would you like to **wire up `SkillProfile.gd`, `WeaponData.gd`, and `PlayerLoadout.gd`** right now so you can plug in your 5-stage light chain plus `X`, `C`, and `F` branch skills, or drop a **`TestDummy.tscn`** into `CombatArena` first to feel the 5-hit cadence against a live target?
+
+# ✅ **The pirouette style suddenly clicks because rotational momentum lets a solo animator chain attacks smoothly without awkward "return-to-idle" resets—and you can steal that exact principle for Heavy Swords, Maces, and Magic by Frankenstein-ing moves from _Monster Hunter Rise_, _Nioh 2_, _For Honor_, and _NieR:Automata_.** The secret is changing _what drives the spin_: katanas spin from wrist speed, heavy swords spin from centrifugal weight, maces bounce off ground impacts, and magic weaves point-blank martial palm strikes with delayed floating sigils.
+
+  
+
+### 🩰 1. Why the Pirouette Works (And Where It Breaks)
+
+Notice why a spinning slash looks effortless on a katana or twin blades. When you slice across your body, your hips and shoulders are already coiled like a spring—continuing that rotation into a 180° or 360° pivot is actually _faster_ and easier to animate than halting dead and resetting your arms.
+
+  
+
+Here is the catch: **if you copy-paste a weightless ballerina spin onto a two-metre greatsword or warhammer, it immediately looks like a foam cosplay prop.**
+
+  
+
+To keep your game feeling grounded and lethal whilst staying flashy, each weapon family needs its own excuse to move continuously:
+
+  
+
+### 🗡️ 2. Heavy Swords (Odachi & Greatswords) — _Centrifugal Momentum & Half-Swording_
+
+- **Where to Frankenstein From:** _Monster Hunter Rise_ (**Surge Slash Combo**), _Nioh 2_ (Odachi's **Moonlit Snow** & **Charging Bull**), and _Black Desert Online_ (Awakened Warrior).
+    
+- **The Visual Hook:** Instead of the fighter muscles swinging the blade, **the blade drags the fighter**. On `L1`, a diagonal downward cut plants the tip low; on `L2`, the sword's own weight pulls the character into a low, sweeping 180° pivot; on `L3`, the upward follow-through lifts one foot off the ground before crashing down on `L4`.
+    
+- **The Solo-Animator Trick (`Half-Swording`):** Grabbing the middle of the blade with your off-hand lets you animate snappy pommel bashes and short spear-like thrusts for `L1` and `L2`—giving heavy swords crisp, fast openers before you commit to the colossal, ground-shaking `L4`/`L5` spins.
+    
+
+⚔️ `half-swording`: _gripping the middle of a long blade with the off-hand to execute rapid, close-quarters thrusts and pommel strikes without needing full-swing windups._
+
+  
+
+### 🔨 3. Maces & Warhammers — _Kinetic Rebound & Street-Brawler Grit_
+
+- **Where to Frankenstein From:** _For Honor_ (Jormungandr & Conqueror), _God of War_ (Leviathan Axe heavy cleaves), and _Vindictus_ (Karok / Hurk).
+    
+- **The Visual Hook:** Blades slice _through_ targets; blunt steel **bounces off armour and stone**. Make your mace's momentum come from **impact rebound** rather than graceful pirouettes.
+    
+- **How the 5-Stage Chain Flows:**
+    
+    - → **`L1` & `L2`:** Slam the mace diagonally into the ground (`L1`), and let the physical bounce whip it straight upward into a brutal chin-checking uppercut (`L2`).
+        
+    - → **`L3`:** While the heavy head is still recovering behind your back, throw an off-hand forearm shiver, knee strike, or shoulder barge—keeping the rhythm fast without animating a second hammer swing.
+        
+    - → **`L4` & `L5`:** Use that shoulder barge to pivot into a two-handed horizontal rib-crusher (`L4`), finishing with a leaping overhead crater slam (`L5`) that triggers your `AoEHitbox3D` shockwave.
+        
+
+### 🔮 4. Magic & Catalysts — _Martial Spell-Weaving (Zero "Robe-Standing")_
+
+- **Where to Frankenstein From:** _Wo Long: Fallen Dynasty_ (Wizardry cancels), _NieR:Automata_ (floating weapon choreography), _Dragon's Dogma_ (Mystic Knight), and _Castlevania: Lords of Shadow_.
+    
+- **The Visual Hook:** Never make your character stand still waving a wand for two seconds in a deflection game. Treat magic like **close-quarters kung-fu where every palm strike, kick, or finger-snap leaves behind a delayed `Alpha Scissor` spell hitbox**.
+    
+- **How the 5-Stage Chain Flows:**
+    
+    - → **`L1` & `L2`:** Fast martial palm-thrust and spinning back-fist that detonate compact ash-sparks right in the enemy's face (using tiny `0.05s` hit-stop so magic still feels crunchy).
+        
+    - → **`L3`:** A graceful pirouette sweep that leaves a hovering ring of crimson embers or floating spectral blades suspended in mid-air.
+        
+    - → **`L4` & `L5`:** Snap your fingers (`L4`) to fire those suspended blades forward _whilst you are already free to deflect or dash_, or slam your boot down (`L5`) to erupt a delayed floor sigil beneath the boss.
+        
+
+✨ `delayed hitbox`: _a spawned spell or afterimage that hovers for 0.3–0.5 seconds before detonating, letting the player start deflecting or repositioning while their previous attack finishes hitting._
+
+  
+
+### 🧩 5. Why Your Data-Driven Engine Makes This Almost Free
+
+Look at the modular architecture you have already laid out in `AttackProfile.gd` and `WeaponData.gd`: **you do not need separate code for a greatsword pirouette, a mace rebound, or a magic palm-strike.**
+
+  
+
+Every single one of those flavours is just a different combination of numbers on your `.tres` cards:
+
+  
+
+- **Greatsword:** Higher `baked_lunge_distance`, longer `hitstop_duration` (`0.08s`), heavy `camera_trauma`, and wide `WeaponTracer3D` arcs.
+    
+- **Mace:** High `ardour_damage` (shatters enemy posture in three hits) + an instant `AoEHitbox3D` ring attached to `L5`.
+    
+- **Magic:** Minimal physical reach on `L1`/`L2`, paired with `vfx_scenes` and lingering `AoEHitbox3D` projectiles on `L3`/`L4`.
+    
+
+### 🎯 Next Step
+
+Since your weapon-swap button (`Flux Swap`) lets you carry **two completely different weapons into every boss fight**—imagine opening with a snappy katana pirouette to build `Mettle`, then Flux-Swapping mid-combo into a rebounding warhammer or martial catalyst to shatter their guard—which second weapon archetype excites you most to pair with your katana, and are you ready to **wire up `SkillProfile.gd`, `WeaponData.gd`, and `PlayerLoadout.gd`** so you can start building these movesets?
