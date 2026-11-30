@@ -1495,6 +1495,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Better Parry System.md",
         "Untitled 1.md",
         "Untitled.md",
         "Grab Attacks.md",
@@ -1688,7 +1689,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1796004172794,
-      "mtime": 1796004172794
+      "mtime": 1796017048556
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Better Parry System.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796021520146,
+      "mtime": 1796021520146
     }
   },
   "showHidden": false,
