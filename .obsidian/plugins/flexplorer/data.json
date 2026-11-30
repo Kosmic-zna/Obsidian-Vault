@@ -1495,9 +1495,10 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Boss Design Blueprint.md",
         "Better Parry System.md",
-        "Untitled 1.md",
-        "Untitled.md",
+        "Flashy, Flowy Attacks.md",
+        "Combat Engine.md",
         "Grab Attacks.md",
         "Balancing Between Dodging and Parrying.md",
         "Skill Ideas.md",
@@ -1679,23 +1680,29 @@
       "ctime": 1795355604261,
       "mtime": 1795355604261
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Untitled.md": {
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Better Parry System.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796021520146,
+      "mtime": 1796021531619
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Boss Design Blueprint.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796037844826,
+      "mtime": 1796037852377
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Engine.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795777426063,
       "mtime": 1795777487997
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Untitled 1.md": {
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Flashy, Flowy Attacks.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1796004172794,
       "mtime": 1796017048556
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Better Parry System.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796021520146,
-      "mtime": 1796021520146
     }
   },
   "showHidden": false,

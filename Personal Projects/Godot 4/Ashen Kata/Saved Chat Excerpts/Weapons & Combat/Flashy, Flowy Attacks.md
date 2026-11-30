@@ -446,3 +446,102 @@ Every single one of those flavours is just a different combination of numbers on
 ### 🎯 Next Step
 
 Since your weapon-swap button (`Flux Swap`) lets you carry **two completely different weapons into every boss fight**—imagine opening with a snappy katana pirouette to build `Mettle`, then Flux-Swapping mid-combo into a rebounding warhammer or martial catalyst to shatter their guard—which second weapon archetype excites you most to pair with your katana, and are you ready to **wire up `SkillProfile.gd`, `WeaponData.gd`, and `PlayerLoadout.gd`** so you can start building these movesets?
+
+# ✅ **Stick to 4 skills per weapon archetype (not 6), keep your roster at 6 core archetypes (with 1–2 Special Weapons per type), and steal _Monster Hunter Rise: Sunbreak_'s Switch-Skill secret: let players pick 2 of those 4 skills for `X` and `C` while sharing universal techniques and weapon-swap combos.** That cuts your animation workload nearly in half whilst actually giving players _more_ tactical variety in a fight than bloated 6-skill lists ever could.
+
+  
+
+### 🧮 1. The Brutal Animation Maths (Save Yourself From Scope Creep)
+
+Before falling in love with a massive roster, put the numbers on the whiteboard at your real pace of **3 hours per animation**:
+
+  
+
+- **6 Archetypes × (5 Light Attacks + 6 Unique Skills) = 66 animations (`~200 hours`)**—and that is _before_ you animate a single idle, sprint, deflect, riposte, Special Weapon, or **enemy boss**.
+    
+- **6 Archetypes × (5 Light Attacks + 4 Skills) = 54 animations (`~160 hours`)**—saving you **40+ hours** immediately, which is enough time to animate two entire boss movesets.
+    
+
+Here is the catch: **having 6 skills per weapon does not actually create more variety if the player can only equip 2 (`X` and `C`) at a time.** Players simply find the two strongest skills, ignore the other four, and you wasted 12 hours animating dead weight.
+
+  
+
+### 🔀 2. Why 4 Skills + _MHR_ "Switch-Skill" Loadouts Feel Endless
+
+Remember why _Monster Hunter Rise_ (especially once _Sunbreak_ unlocked **Switch Skill Swap**) felt like every weapon had ten different playstyles? It was never because you had ten buttons—it was because **swapping just two moves completely changed how your basic `LMB` combo played**.
+
+  
+
+🎒 `switch-skill pool`: _giving each weapon archetype 4 distinct techniques where the player equips 2 (`X` and `C`) at a Shrine, creating 6 unique playstyle pairings per weapon._
+
+  
+
+Look at how a **4-Skill Pool** works for your Katana (and every other archetype):
+
+  
+
+1. **Skill 1 — Gap-Closer (`X` Default):** A fast lunging slice (_Ashen Fang_) for aggressive chase-down playstyles.
+    
+2. **Skill 2 — Evasive Counter (`X` Alt):** A back-step feint slash that dodges horizontal swings while counter-cutting—for defensive, spacing-heavy players.
+    
+3. **Skill 3 — Heavy Guard-Breaker (`C` Default):** Your leaping overhead slam (`Katana.Skill:RisingMoon`) built to shatter boss `Mettle`.
+    
+4. **Skill 4 — Multi-Hit Pressure (`C` Alt):** A rapid spinning pirouette flurry built to stack `Affliction` buildup (_Ashen Hemorrhage_ or _Cinder Scorch_).
+    
+
+Now combine that with your **Flux Weapon Swap**: carrying **two weapons** into battle means you actively wield **4 Weapon Arts (`X₁, C₁` + `X₂, C₂`) + 1 Ashen Rite (`F`) = 5 active techniques** in a single duel, chosen from a combined pool of **8 weapon skills**!
+
+  
+
+### 🗡️ 3. How to Make "Special Weapons" Feel Legendary for 3 Hours of Work
+
+You mentioned wanting **6 basic archetypes plus 1–2 Special Weapons per type** (like boss weapons or legendary relics). If you try to animate a brand-new 5-hit light chain and 4 new skills for every Special Weapon, you will never finish the game.
+
+  
+
+Instead, build Special Weapons as **Archetype Remixes**:
+
+  
+
+Plaintext
+
+```
+==========================================================================================
+       HOW A "SPECIAL WEAPON" FEELS UNIQUE WITHOUT RE-ANIMATING THE WHOLE MOVESET
+==========================================================================================
+
+  [ STANDARD KATANA (`WeaponData`) ]            [ BOSS SPECIAL KATANA (`WeaponData`) ]
+   ├── `L1 → L5` Light Chain (Shared!)    ═══►   ├── `L1 → L5` Light Chain (100% Reused!)
+   ├── `X` Slot: Swappable (Skill 1 or 2)        ├── `X` Slot: Swappable (Skill 1 or 2)
+   ├── `C` Slot: Swappable (Skill 3 or 4)        ├── `C` Slot: LOCKED SIGNATURE ART! (1 New Clip!)
+   └── Trait  : Balanced `Mettle` / Damage       └── Trait  : Innate `Cinder Scorch` + Flame VFX!
+==========================================================================================
+```
+
+- → **Reuse 90% of the skeleton's animations:** The Special Weapon shares the archetype's 5-hit `LMB` string and swap pool.
+    
+- → **Animate just ONE signature `SkillProfile`:** Lock that unique boss technique into `X` or `C` (for example, a crimson anime judgement cut or a ground-erupting shockwave) and give the weapon an innate `AfflictionType` + custom `Alpha Scissor` blade trail.
+    
+- → **Total cost per Special Weapon:** **1 animation (`3 hours`)** instead of 9 animations (`27 hours`).
+    
+
+### ⚡ 4. Three "Zero-Animation" Multipliers to Reach _MHR_ Depth
+
+If you want players to feel like they have dozens of combat options without you living inside Blender for two years, lean on **three system tricks**:
+
+  
+
+- **Contextual Entry Shortcuts (1 Animation = 2 Moves):** Make pressing `X` or `C` immediately after a **Deflect** or **`Ghoststep`** skip the first 12 startup frames, play at **`1.25×` speed**, and deal bonus `Mettle` damage. Suddenly every single skill has a "neutral version" and a "counter-riposte version" with **zero extra animations**.
+    
+- **Universal Martial Arts (Shared Across Compatible Rigs):** Moves like a shoulder-barge stagger, a palm-strike shockwave, or a leaping downward cleave can be shared across two or three weapon types—just swap the `WeaponData` stats, sound effects, and VFX colour.
+    
+- **Boss-Earned `F` Ashen Rites:** Because your `F` slot (_Sovereign Rite_, gated by `100–150` `Mettle` overflow) is weapon-agnostic, every boss soul you turn into an `F` Rite multiplies the combos of **all 6 weapon archetypes at once**.
+    
+
+### 🎯 Next Step
+
+**6 core weapon archetypes × 4 skills each + 1 signature skill per Special Weapon** gives you massive _Monster Hunter Rise_ buildcraft whilst keeping your Blender schedule completely realistic for a solo developer.
+
+  
+
+Since `Katana.Skill:RisingMoon` is already animated and ready to be Skill #3 in your Katana's 4-skill pool, would you like to **wire up `SkillProfile.gd`, `WeaponData.gd`, and `PlayerLoadout.gd`** right now so you can plug your Katana's moveset together and test `RisingMoon` in Godot?
