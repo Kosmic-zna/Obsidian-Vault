@@ -1,4 +1,22 @@
-![[Screenshot (5600).png]]![[Pasted image 20261122200125.png]]![[Pasted image 20261121130404.png]]![[Pasted image 20261121130354.png]]![[Pasted image 20261121130339.png]]![[Pasted image 20261120204350.png]]![[Pasted image 20261119125116.png]]![[Pasted image 20261119125118.png]]![[Pasted image 20261118151847.png]]![[Pasted image 20261118151556.png]]![[Pasted image 20261118151723.png]]![[Pasted image 20261118151054.png]]![[Pasted image 20261118150930.png]]![[Pasted image 20261118150736.png]]![[Pasted image 20261118145954.png]]![[Pasted image 20261118150059.png]]![[Pasted image 20261118145928.png]]![[Pasted image 20261118144448.png]]![[Pasted image 20261118150137.png]]![[Pasted image 20261118150343.png]]
+![[Screenshot (5740).png]]![[Sekiro 11_29_2026 11_40_14 PM.png]]
+
+![[Sekiro 11_29_2026 11_39_54 PM.png]]
+
+![[Sekiro 11_29_2026 11_39_49 PM.png]]
+
+![[Sekiro 11_29_2026 11_56_58 PM.png]]
+
+![[Sekiro 11_29_2026 11_47_24 PM.png]]
+
+![[Sekiro 11_29_2026 11_42_40 PM.png]]
+
+![[Sekiro 11_29_2026 11_40_31 PM.png]]
+
+![[Screenshot (5743).png]]
+
+![[Screenshot (5742).png]]
+
+![[Screenshot (5741).png]]![[Pasted image 20261201135105.png]]![[Screenshot (5771).png]]![[Screenshot (5600).png]]![[Pasted image 20261122200125.png]]![[Pasted image 20261121130404.png]]![[Pasted image 20261121130354.png]]![[Pasted image 20261121130339.png]]![[Pasted image 20261120204350.png]]![[Pasted image 20261119125116.png]]![[Pasted image 20261119125118.png]]![[Pasted image 20261118151847.png]]![[Pasted image 20261118151556.png]]![[Pasted image 20261118151723.png]]![[Pasted image 20261118151054.png]]![[Pasted image 20261118150930.png]]![[Pasted image 20261118150736.png]]![[Pasted image 20261118145954.png]]![[Pasted image 20261118150059.png]]![[Pasted image 20261118145928.png]]![[Pasted image 20261118144448.png]]![[Pasted image 20261118150137.png]]![[Pasted image 20261118150343.png]]
 
 > ✍️ **Phrasing Refinement:** "These are the visuals I want to achieve: my goal from the beginning has been to build a game I genuinely enjoy by combining the best elements of every combat title I wanted to play but couldn't run on my laptop. I want to achieve an atmosphere similar to this reference screenshot on modest hardware—specifically my laptop."
 > 

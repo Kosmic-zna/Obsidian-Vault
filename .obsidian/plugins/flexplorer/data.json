@@ -17,6 +17,19 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Sekiro 11_29_2026 11_40_14 PM.png",
+        "Sekiro 11_29_2026 11_39_54 PM.png",
+        "Sekiro 11_29_2026 11_39_49 PM.png",
+        "Sekiro 11_29_2026 11_56_58 PM.png",
+        "Sekiro 11_29_2026 11_47_24 PM.png",
+        "Sekiro 11_29_2026 11_42_40 PM.png",
+        "Sekiro 11_29_2026 11_40_31 PM.png",
+        "Screenshot (5743).png",
+        "Pasted image 20261201135105.png",
+        "Screenshot (5742).png",
+        "Screenshot (5741).png",
+        "Screenshot (5771).png",
+        "Screenshot (5740).png",
         "Screenshot (5600).png",
         "Pasted image 20261122200125.png",
         "DARK SOULS III 11_22_2026 9_49_26 PM.png",
@@ -1517,7 +1530,6 @@
       "sortOrder": "custom",
       "customOrder": [
         "Map Specifics.md",
-        "Motion Blur.md",
         "World Setting.md",
         "Graphics.md",
         "Map Connection Fog.md",
@@ -1607,7 +1619,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1794984274044,
-      "mtime": 1795348887137
+      "mtime": 1796104330143
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md": {
       "isPinned": false,
@@ -1620,12 +1632,6 @@
       "isHidden": false,
       "ctime": 1794923926336,
       "mtime": 1794924103889
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Motion Blur.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794575036061,
-      "mtime": 1794575036061
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Specifics.md": {
       "isPinned": false,
@@ -1710,6 +1716,84 @@
       "isHidden": false,
       "ctime": 1796039961538,
       "mtime": 1796039966861
+    },
+    "Unsorted/Sekiro 11_29_2026 11_40_14 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328115,
+      "mtime": 1796104328115
+    },
+    "Unsorted/Sekiro 11_29_2026 11_39_54 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328188,
+      "mtime": 1796104328188
+    },
+    "Unsorted/Sekiro 11_29_2026 11_39_49 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328274,
+      "mtime": 1796104328274
+    },
+    "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328309,
+      "mtime": 1796104328309
+    },
+    "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328360,
+      "mtime": 1796104328360
+    },
+    "Unsorted/Sekiro 11_29_2026 11_42_40 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328399,
+      "mtime": 1796104328399
+    },
+    "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104328429,
+      "mtime": 1796104328429
+    },
+    "Unsorted/Screenshot (5743).png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104302772,
+      "mtime": 1796104302772
+    },
+    "Unsorted/Pasted image 20261201135105.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104265066,
+      "mtime": 1796104265066
+    },
+    "Unsorted/Screenshot (5742).png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104302853,
+      "mtime": 1796104302853
+    },
+    "Unsorted/Screenshot (5741).png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104302915,
+      "mtime": 1796104302915
+    },
+    "Unsorted/Screenshot (5771).png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104292701,
+      "mtime": 1796104292701
+    },
+    "Unsorted/Screenshot (5740).png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796104302599,
+      "mtime": 1796104302599
     }
   },
   "showHidden": false,
