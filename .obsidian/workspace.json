@@ -42,12 +42,14 @@
             "id": "c8ec36727857404e",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png"
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Sekiro 11_29_2026 11_40_31 PM"
+              "icon": "lucide-file",
+              "title": "Graphics"
             }
           },
           {
@@ -215,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png",
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -260,10 +262,10 @@
       "operon:Open Pinned Tasks": false
     }
   },
-  "active": "a29bdf29231c874d",
+  "active": "c8ec36727857404e",
   "lastOpenFiles": [
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Unsorted/Sekiro 11_29_2026 11_42_40 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png",
@@ -301,7 +303,6 @@
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Lore.md",
     "Year 1/Term 1/CS/Module 1/CS Module 1-3.docx",
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx",
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_10_Program_Development_SDLC.docx",
