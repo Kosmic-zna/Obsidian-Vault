@@ -65,9 +65,19 @@
               "icon": "lucide-file",
               "title": "🏗️ Mod III; Software Architecture & Game Design Patterns"
             }
+          },
+          {
+            "id": "c5d2191ba35489b6",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -217,7 +227,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -262,10 +271,12 @@
       "operon:Open Pinned Tasks": false
     }
   },
-  "active": "c8ec36727857404e",
+  "active": "a29bdf29231c874d",
   "lastOpenFiles": [
-    "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png",
+    "Year 1/Term 2/CHEM",
+    "Year 1/Term 2",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
+    "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_42_40 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png",
@@ -307,7 +318,6 @@
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx",
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_10_Program_Development_SDLC.docx",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts",
-    "Personal Projects/Godot 4/Ashen Kata",
-    "Year 1/Term 1/IT/Module 1"
+    "Personal Projects/Godot 4/Ashen Kata"
   ]
 }
