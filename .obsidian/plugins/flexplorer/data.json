@@ -1828,10 +1828,10 @@
     "Year 1/Term 2/CS": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Module 1 (Lesson 1, CS).md"
       ],
-      "sortOrder": "custom",
       "ctime": 1796278657703,
       "mtime": 1796278657703
     },
