@@ -70,10 +70,14 @@
             "id": "c5d2191ba35489b6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4, CHEM).md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Module 1 (Lesson 1-4, CHEM)"
             }
           }
         ],
@@ -227,6 +231,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -273,6 +278,10 @@
   },
   "active": "a29bdf29231c874d",
   "lastOpenFiles": [
+    "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4, CHEM).md",
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer.md",
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_module_3_reviewer.md",
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_module_2_reviewer.md",
     "Year 1/Term 2/CHEM",
     "Year 1/Term 2",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
@@ -307,9 +316,6 @@
     "Personal Projects/Godot 4/General Information/🗂️ Mod II; Advanced Data Manipulation & Memory Mechanics.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Balancing Between Dodging and Parrying.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Skills.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Specifics.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Japanese Sword Fighting Styles.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Untitled.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics",
@@ -317,7 +323,6 @@
     "Year 1/Term 1/CS/Module 1/CS Module 1-3.docx",
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx",
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_10_Program_Development_SDLC.docx",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts",
-    "Personal Projects/Godot 4/Ashen Kata"
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts"
   ]
 }
