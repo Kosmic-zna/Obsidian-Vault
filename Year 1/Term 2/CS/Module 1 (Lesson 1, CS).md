@@ -124,6 +124,8 @@
 > [!bug] 🚨 Lecture Material Discrepancy
 > In the Half-Adder truth table on the lecture slide, rows 2 and 3 both mistakenly print `0 0 1 | 1`. The mathematically correct 4-row table is shown below:
 
+![[Pasted image 20261203144727.png|602]]
+
 | $x$ | $y$ | $\text{carry}$ ($x \cdot y$) | $\text{summand}$ |
 | :-: | :-: | :-: | :-: |
 | $0$ | $0$ | $0$ | $0$ |
