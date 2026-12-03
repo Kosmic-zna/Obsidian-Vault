@@ -72,12 +72,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4, CHEM).md",
+                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Module 1 (Lesson 1-4, CHEM)"
+              "title": "Module 1 (Lesson 1, CS)"
             }
           }
         ],
@@ -231,7 +231,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer.md",
+                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -276,10 +276,14 @@
       "operon:Open Pinned Tasks": false
     }
   },
-  "active": "a29bdf29231c874d",
+  "active": "c5d2191ba35489b6",
   "lastOpenFiles": [
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4, CHEM).md",
+    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+    "Year 1/Term 2/CS/discrete_structures_lesson_1_reviewer.md",
     "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer.md",
+    "Year 1/Term 2/CS",
+    "Year 1/Term 2/New folder",
     "Year 1/Term 2/CHEM/chm015_general_chemistry_module_3_reviewer.md",
     "Year 1/Term 2/CHEM/chm015_general_chemistry_module_2_reviewer.md",
     "Year 1/Term 2/CHEM",
@@ -314,15 +318,11 @@
     "Personal Projects/Godot 4/General Information/🏗️ Mod III; Software Architecture & Game Design Patterns.md",
     "Personal Projects/Godot 4/General Information/🏛️ Mod I; Bridging the Paradigm (Python & Roblox Luau → Godot 4).md",
     "Personal Projects/Godot 4/General Information/🗂️ Mod II; Advanced Data Manipulation & Memory Mechanics.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Balancing Between Dodging and Parrying.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Skills.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat",
     "Year 1/Term 1/CS/Module 1/CS Module 1-3.docx",
-    "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx",
-    "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_10_Program_Development_SDLC.docx",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts"
+    "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx"
   ]
 }
