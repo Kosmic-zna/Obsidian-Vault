@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem.md",
-                "mode": "source",
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "module_1_lesson_1_4_chem"
+              "title": "Module 1 (Lesson 1-4 CHEM)"
             }
           }
         ],
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem.md",
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -265,8 +265,8 @@
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4, CHEM).md",
+    "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
     "Year 1/Term 2/CHEM/obsidian_hover_popover_test.md",
-    "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem.md",
     "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem_md.md",
     "Projects/School Dashboard/_tasks/advanced-review 1.md",
     "Projects/School Dashboard/_tasks/advanced-review.md",
