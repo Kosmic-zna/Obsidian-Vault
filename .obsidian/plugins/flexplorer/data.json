@@ -1816,7 +1816,8 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "module_1_lesson_1_4_chem_md.md",
+        "module_1_lesson_1_4_chem.md",
+        "obsidian_hover_popover_test.md",
         "Module 1 (Lesson 1-4, CHEM).md"
       ],
       "ctime": 1796180239091,
@@ -1868,11 +1869,17 @@
       "ctime": 1796349241923,
       "mtime": 1796349241923
     },
-    "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem_md.md": {
+    "Year 1/Term 2/CHEM/obsidian_hover_popover_test.md": {
       "isPinned": false,
       "isHidden": false,
-      "ctime": 1796351479285,
-      "mtime": 1796351479285
+      "ctime": 1796373570828,
+      "mtime": 1796373570828
+    },
+    "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796373964153,
+      "mtime": 1796373964153
     }
   },
   "showHidden": false,
