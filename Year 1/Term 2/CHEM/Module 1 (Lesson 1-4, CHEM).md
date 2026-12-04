@@ -386,7 +386,7 @@
 | **Proton** | $p^+$ | Inside dense nucleus | $+1$ | $1.673 \times 10^{-24}$ | Defines the element's identity ($Z$) | 
 | **Neutron** | $n^0$ | Inside dense nucleus | $0$ | $1.675 \times 10^{-24}$ | Stabilises the nucleus and determines isotope mass | 
 
-> \[!tip\] 💡 Intuition: The Electrostatic Tug-of-War
+> [!tip] 💡 Intuition: The Electrostatic Tug-of-War
 >
 > * **Attraction** between positively charged protons ($+$) and negatively charged electrons ($-$) keeps electrons bound around the nucleus.
 >
@@ -426,7 +426,7 @@
 
   * $Z$ = Atomic number (subscript, bottom-left)
 
-> \[!example\] 🧪 Quick Isotopic Symbol Drills
+> [!example] 🧪 Quick Isotopic Symbol Drills
 >
 > * **Hydrogen-2** ($Z = 1$, $A = 2$) $\rightarrow$ ${}_{1}^{2}\text{H}$
 >
@@ -519,7 +519,7 @@
 | **Electronegativity** | Tendency of an atom to attract shared electrons in a chemical bond | **Increases** ($\rightarrow$) | **Decreases** ($\uparrow$ increases up) | 
 | **Ionization Energy** | Energy required to remove an electron from a neutral gaseous atom | **Increases** ($\rightarrow$) | **Decreases** ($\uparrow$ increases up) | 
 
-> \[!tip\] 💡 Intuition: The Physics Behind the Arrows
+> [!tip] 💡 Intuition: The Physics Behind the Arrows
 >
 > 1. **Why Atomic Radius Shrinks Left** $\rightarrow$ **Right**: Moving across the same row adds protons to the nucleus and electrons to the **same** outer shell. Stronger positive nuclear pull reels the outer electron cloud inward, tightening the atom. Moving down a column adds entire new electron shells, making atoms larger.
 >
@@ -554,7 +554,7 @@
 
 ### 2️⃣ Building Isotopic Symbols from Particle Counts
 
-> \[!example\] 🧪 Problem 2 — Constructing the Symbol from Counts
+> [!example] 🧪 Problem 2 — Constructing the Symbol from Counts
 > **Question**: What is the correct symbol for an element that has $27$ protons, $33$ neutrons, and $27$ electrons?
 >
 > * A. ${}_{30}^{27}\text{Co}$
@@ -579,7 +579,7 @@
 
 ### 3️⃣ Subatomic Particle Table Completion (Learning Check)
 
-> \[!example\] 🧪 Problem 3 — Solving Missing Isotopic Table Rows
+> [!example] 🧪 Problem 3 — Solving Missing Isotopic Table Rows
 > **Question**: Fill in the blanks for the three neutral atoms given in the lecture table.
 
 | Isotopic Symbol | Protons ($Z$) | Neutrons ($A - Z$) | Electrons ($= Z$) | Mass Number ($A$) | 
@@ -598,7 +598,7 @@
 
 ### 4️⃣ Classifying Metals, Nonmetals, & Metalloids
 
-> \[!example\] 🧪 Problem 4 — Mapping Elements to Broad Categories
+> [!example] 🧪 Problem 4 — Mapping Elements to Broad Categories
 > **Question**: Classify the following three elements as a metal, nonmetal, or metalloid: silicon ($\text{Si}$), vanadium ($\text{V}$), bromine ($\text{Br}$).
 >
 > * A. nonmetal, metal, nonmetal, respectively
@@ -625,7 +625,7 @@
 
 ### 5️⃣ Identifying Chemical Families
 
-> \[!example\] 🧪 Problem 5 — Locating Elements by Group Name
+> [!example] 🧪 Problem 5 — Locating Elements by Group Name
 > **Question**: Strontium ($\text{Sr}$) is a \____\_, ruthenium ($\text{Ru}$) is a \____\_, and iodine ($\text{I}$) is a \____\_.
 >
 > * A. alkali metal, transition metal, halogen
@@ -650,7 +650,7 @@
 
 ### 6️⃣ Distinguishing Physical Properties of Metals vs. Metalloids
 
-> \[!example\] 🧪 Problem 6 — Property Exclusion Check
+> [!example] 🧪 Problem 6 — Property Exclusion Check
 > **Question**: All of the following are characteristics of metals except:
 >
 > * A. Malleable
