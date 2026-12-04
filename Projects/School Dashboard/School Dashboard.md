@@ -4,12 +4,12 @@ id: "jvmlnfw2mvvrn5c7"
 title: "School Dashboard"
 color: "#8b72be"
 icon: "📋"
-taskIds: ["[[review-for-hum|Review for hum]]", "[[review-for-it(l)|Review for IT(L)]]", "[[finish-codechum|Finish codechum]]", "[[review-for-math|Review for math]]", "[[ai-ethics,-responsible-use|ai ethics, responsible use]]", "[[correlation-and-regression|Correlation and regression]]", "[[using-functions-methods|Using functions/methods]]", "[[test-on-informal-fallacies|Test on informal fallacies]]", "[[service-learning-proposal|Service Learning Proposal]]", "[[review-the-service-proposal-|Review the service proposal ]]", "[[review-for-departmental-exam|Review for Departmental Exam]]", "[[review-for-departmental-exam 1|Review for Departmental Exam]]", "[[flowchart-grouping|Flowchart Grouping]]", "[[make-a-reviewer-|Make a reviewer ]]"]
+taskIds: ["[[review-for-hum|Review for hum]]", "[[review-for-it(l)|Review for IT(L)]]", "[[finish-codechum|Finish codechum]]", "[[review-for-math|Review for math]]", "[[ai-ethics,-responsible-use|ai ethics, responsible use]]", "[[correlation-and-regression|Correlation and regression]]", "[[using-functions-methods|Using functions/methods]]", "[[test-on-informal-fallacies|Test on informal fallacies]]", "[[service-learning-proposal|Service Learning Proposal]]", "[[review-the-service-proposal-|Review the service proposal ]]", "[[review-for-departmental-exam|Review for Departmental Exam]]", "[[review-for-departmental-exam 1|Review for Departmental Exam]]", "[[flowchart-grouping|Flowchart Grouping]]", "[[make-a-reviewer-|Make a reviewer ]]", "[[advanced-review|Advanced Review]]", "[[advanced-review 1|Advanced Review]]"]
 customFields: []
 teamMembers: []
 savedViews: []
 createdAt: "2026-10-31T02:12:23.623Z"
-updatedAt: "2026-11-14T05:35:53.489Z"
+updatedAt: "2026-12-04T01:54:01.913Z"
 config:
   statuses:
     - id: "todo"
@@ -41,7 +41,7 @@ Things to do at school
 ## Tasks
 - [x] [[review-for-hum|Review for hum]]
 - [x] [[review-for-it(l)|Review for IT(L)]]
-- [ ] [[finish-codechum|Finish codechum]]
+- [x] [[finish-codechum|Finish codechum]]
 - [x] [[review-for-math|Review for math]]
 - [x] [[ai-ethics,-responsible-use|ai ethics, responsible use]]
 - [x] [[correlation-and-regression|Correlation and regression]]
@@ -53,3 +53,5 @@ Things to do at school
 - [x] [[review-for-departmental-exam 1|Review for Departmental Exam]]
 - [x] [[flowchart-grouping|Flowchart Grouping]]
 - [x] [[make-a-reviewer-|Make a reviewer ]]
+- [ ] [[advanced-review|Advanced Review]]
+- [ ] [[advanced-review 1|Advanced Review]]

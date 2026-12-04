@@ -5,7 +5,7 @@ parentId:
 id: dlm4ooi4mvvrtg52
 title: Finish codechum
 type: task
-status: in-progress
+status: done
 priority: high
 start: 2026-10-31
 due: ""
@@ -16,7 +16,8 @@ tags:
 subtaskIds: []
 dependencies: []
 createdAt: 2026-10-31T02:17:17.558Z
-updatedAt: 2026-11-14T05:35:53.488Z
+updatedAt: 2026-12-04T01:52:45.909Z
+completed: 2026-12-04
 ---
 
 Project: [[School Dashboard|School Dashboard]]

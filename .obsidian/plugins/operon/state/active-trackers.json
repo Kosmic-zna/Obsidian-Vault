@@ -1,4 +1,15 @@
 {
 	"version": 1,
-	"active": []
+	"active": [
+		{
+			"id": "trk_mx8boxwx_gci475",
+			"userId": "",
+			"userName": "",
+			"taskId": null,
+			"start": "2026-12-04T09:46:36",
+			"source": "status-bar",
+			"createdAt": "2026-12-04T09:46:36",
+			"updatedAt": "2026-12-04T09:46:36"
+		}
+	]
 }
