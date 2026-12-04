@@ -641,13 +641,13 @@
 
 ### 🌳 Master Taxonomy of Matter
 ```text
-                      ┌─── Element (Fundamental; cannot be broken down chemically)
-     ┌─ Pure Substance┤
-     │ (Invariant)    └─── Compound (2+ elements in fixed mass proportions)
+                       ┌─── Element (Fundamental; cannot be broken down chemically)
+      ┌─ Pure Substance┤
+      │ (Invariant)    └─── Compound (2+ elements in fixed mass proportions)
 Matter┤
-     │                ┌─── Homogeneous / Solution (Uniform composition throughout)
-     └─ Mixture ──────┤
-       (Variable)     └─── Heterogeneous (Non-uniform composition; visible phases)
+      │                ┌─── Homogeneous / Solution (Uniform composition throughout)
+      └─ Mixture ──────┤
+        (Variable)     └─── Heterogeneous (Non-uniform composition; visible phases)
 ```
 
 ### 🔹 Pure Substances
