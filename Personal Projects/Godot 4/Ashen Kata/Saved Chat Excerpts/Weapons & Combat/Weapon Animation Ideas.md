@@ -15,9 +15,9 @@
 - crucible wings ([Elden Ring](https://youtu.be/l51g7FRybYw?si=y3N4b8_jFUmUIWaK&t=5))
 - divine beast stomp ([Elden Ring](https://youtu.be/l51g7FRybYw?si=3dsGiw-sU3zVNYe8&t=183))
 - dryleaf whirlwind ([Elden Ring](https://youtu.be/l51g7FRybYw?si=dHMQNy4Bp7od9PQ-&t=226))
-- flame skewer (https://youtu.be/l51g7FRybYw?si=HOz2wCkdTU4EhgSv&t=268)
-- rolling sparks (https://youtu.be/l51g7FRybYw?si=9YOY-SIY_82wekqW&t=699)
-- furious blade of ansbach (https://youtu.be/6kXZ5jzoI1A?si=SQ8uh2_G3RETieFP&t=548)
+- flame skewer ([Elden Ring](https://youtu.be/l51g7FRybYw?si=HOz2wCkdTU4EhgSv&t=268))
+- rolling sparks ([Elden Ring](https://youtu.be/l51g7FRybYw?si=9YOY-SIY_82wekqW&t=699))
+- furious blade of ansbach ([Elden Ring](https://youtu.be/6kXZ5jzoI1A?si=SQ8uh2_G3RETieFP&t=548))
 
 ## **Weapon Specific Skills**
 > ### Katana
