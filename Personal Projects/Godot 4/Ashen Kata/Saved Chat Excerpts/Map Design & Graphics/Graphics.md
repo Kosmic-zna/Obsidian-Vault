@@ -1,4 +1,4 @@
-![[Screenshot (5740).png]]![[Sekiro 11_29_2026 11_40_14 PM.png]]
+![[Pasted image 20261207140620.png]]![[Pasted image 20261207140622.png]]![[Pasted image 20261207140629.png]]![[Pasted image 20261207140638.png]]![[Screenshot (5740).png]]![[Sekiro 11_29_2026 11_40_14 PM.png]]
 
 ![[Sekiro 11_29_2026 11_39_54 PM.png]]
 

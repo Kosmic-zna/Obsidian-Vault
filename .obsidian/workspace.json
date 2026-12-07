@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md",
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Weapon Animation Ideas"
+              "title": "Graphics"
             }
           }
         ],
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md",
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -252,11 +252,23 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-kanban:Create new board": false,
       "obsidian-advanced-slides:Show Slide Preview": true,
-      "project-manager:Project manager": false
+      "project-manager:Project manager": false,
+      "operon:Create New Operon Task": false,
+      "operon:Operon Filter View": false,
+      "operon:Task Finder": false,
+      "operon:Operon Calendar": false,
+      "operon:Operon Kanban": false,
+      "operon:Operon Table": false,
+      "operon:Open Pinned Tasks": false
     }
   },
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
+    "Pasted image 20261207140638.png",
+    "Pasted image 20261207140629.png",
+    "Pasted image 20261207140622.png",
+    "Pasted image 20261207140620.png",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Skills.md",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
@@ -287,16 +299,11 @@
     "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_39_49 PM.png",
-    "Unsorted/Sekiro 11_29_2026 11_39_54 PM.png",
-    "Unsorted/Sekiro 11_29_2026 11_40_14 PM.png",
-    "Unsorted/Screenshot (5741).png",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Flashy, Flowy Attacks.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Motion Blur.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Hitbox Type.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Boss Design Blueprint.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Better Parry System.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Engine.md",
-    "Personal Projects/Godot 4/General Information/Masterlist.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics",

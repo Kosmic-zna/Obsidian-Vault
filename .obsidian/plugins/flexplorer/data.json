@@ -5,6 +5,10 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Pasted image 20261207140638.png",
+        "Pasted image 20261207140629.png",
+        "Pasted image 20261207140622.png",
+        "Pasted image 20261207140620.png",
         "Operon",
         "Projects",
         "Year 1",
@@ -1617,7 +1621,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1794984274044,
-      "mtime": 1796104330143
+      "mtime": 1796623590828
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md": {
       "isPinned": false,
@@ -1859,6 +1863,30 @@
       "isHidden": false,
       "ctime": 1795614528239,
       "mtime": 1796487315685
+    },
+    "Pasted image 20261207140620.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796623580700,
+      "mtime": 1796623580700
+    },
+    "Pasted image 20261207140622.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796623582829,
+      "mtime": 1796623582829
+    },
+    "Pasted image 20261207140629.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796623589535,
+      "mtime": 1796623589535
+    },
+    "Pasted image 20261207140638.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796623598122,
+      "mtime": 1796623598122
     }
   },
   "showHidden": false,
