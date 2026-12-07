@@ -1517,7 +1517,6 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "Hitbox Type.md",
         "Boss Design Blueprint.md",
         "Better Parry System.md",
         "Flashy, Flowy Attacks.md",
@@ -1621,7 +1620,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1794984274044,
-      "mtime": 1796623590828
+      "mtime": 1796623600149
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md": {
       "isPinned": false,
@@ -1706,12 +1705,6 @@
       "isHidden": false,
       "ctime": 1796004172794,
       "mtime": 1796038087267
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Hitbox Type.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796039961538,
-      "mtime": 1796039966861
     },
     "Unsorted/Sekiro 11_29_2026 11_40_14 PM.png": {
       "isPinned": false,
