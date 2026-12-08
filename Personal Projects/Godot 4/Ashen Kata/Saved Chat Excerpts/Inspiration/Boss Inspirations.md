@@ -42,6 +42,7 @@ aliases:
   - elena the squalid queen
   - iudex gundyr
   - crucible knight
+  - knight artorias
 
 > [!tip] Hybrid Transition Rule
 > Blend Categories 1 and 2 by giving fast duellists a **3-hit parryable chain followed by one glowing unblockable thrust or sweep**—forcing an immediate switch from rhythmic deflection to *Ghoststep* evasion.
