@@ -33,13 +33,13 @@
 
 ### 🔹 Master Connectives Reference
 
-| Connective  |        Symbol         | Formal Name                                      | Exact Truth Rule                                           |                                                                          |
-| :---------- | :-------------------: | :----------------------------------------------- | :--------------------------------------------------------- | ------------------------------------------------------------------------ |
-| **NOT**     |       $\neg P$        | Negation                                         | Inverts the [[#^def-truth-value                            | truth value]] of $P$ ($T \leftrightarrow F$).                            |
-| **AND**     |     $P \wedge Q$      | Conjunction                                      | True ==only when both== $P$ and $Q$ are True.              |                                                                          |
-| **OR**      |      $P \vee Q$       | Disjunction                                      | True when ==at least one== operand is True (inclusive OR). |                                                                          |
-| **IF–THEN** |   $P \rightarrow Q$   | Conditional Statements ($P \rightarrow Q$)       | Conditional]]                                              | False ==only when== antecedent $P$ is True and consequent $Q$ is False.  |
-| **IFF**     | $P \leftrightarrow Q$ | Biconditional Statements ($P \leftrightarrow Q$) | Biconditional]]                                            | True when $P$ and $Q$ share ==identical truth values== ($T,T$ or $F,F$). |
+| Connective | Symbol | Formal Name | Exact Truth Rule |
+| :--- | :---: | :--- | :--- |
+| **NOT** | $\neg P$ | Negation | Inverts the truth value of $P$ ($T \leftrightarrow F$). |
+| **AND** | $P \wedge Q$ | Conjunction | True ==only when both== $P$ and $Q$ are True. |
+| **OR** | $P \vee Q$ | Disjunction | True when ==at least one== operand is True (inclusive OR). |
+| **IF–THEN** | $P \rightarrow Q$ | Conditional | False ==only when== antecedent $P$ is True and consequent $Q$ is False. |
+| **IFF** | $P \leftrightarrow Q$ | Biconditional | True when $P$ and $Q$ share ==identical truth values== ($T,T$ or $F,F$). |
 
 ^ref-connectives
 
