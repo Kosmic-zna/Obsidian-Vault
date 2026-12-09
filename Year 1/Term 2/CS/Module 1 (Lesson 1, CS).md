@@ -81,8 +81,9 @@
 ---
 
 ### 🔹 Operator Precedence & Semantic Classifications
-- ⤷ **Order of Operations (Highest to Lowest)**: ^rule-operator-precedence
+- ⤷ **Order of Operations (Highest to Lowest)**:  
   $$\neg \quad , \quad \wedge \quad , \quad \vee \quad , \quad \rightarrow \quad , \quad \leftrightarrow$$
+^rule-operator-precedence
 
 > [!tip] 💡 Recall Hack — Precedence Mnemonic
 > **N**ever **A**rgue **O**ver **I**mplied **B**iconditionals ($\neg , \wedge , \vee , \rightarrow , \leftrightarrow$).
@@ -92,11 +93,11 @@
   - ↳ **Contradiction**: A [[#^def-wff|WFF]] whose final column is ==100% False== across every single row. ^def-contradiction
   - ↳ **Contingency**: A [[#^def-wff|WFF]] whose final column contains a ==mix of True and False== rows (e.g., $\neg P \rightarrow Q \wedge R$ evaluates to 5 True rows and 3 False rows). ^def-contingency
 
-> [!check] 🔢 High-Yield Logical Equivalences (Must-Memorise)
-> - **De Morgan's Laws**: $\neg(A \wedge B) \equiv \neg A \vee \neg B$ and $\neg(A \vee B) \equiv \neg A \wedge \neg B$ ^rule-de-morgan
-> - **Distributive Laws**: $A \wedge (B \vee C) \equiv (A \wedge B) \vee (A \wedge C)$ and $A \vee (B \wedge C) \equiv (A \vee B) \wedge (A \vee C)$ ^rule-distributive
-> - **Negation of a Conditional**: $\neg(A \rightarrow B) \equiv A \wedge \neg B$ *(negating an If–Then yields an AND statement, never another If–Then!)* ^rule-negate-conditional
-> - **Quantifier Negation**: $\neg(\text{Every } x \text{ is } P) \equiv \text{Some } x \text{ is not } P$; $\neg(\text{Some } x \text{ is } P) \equiv \text{Every } x \text{ is not } P$ ^rule-quantifier-negation
+#### 🔢 High-Yield Logical Equivalences (Must-Memorise)
+- ⤷ **De Morgan's Laws**: $\neg(A \wedge B) \equiv \neg A \vee \neg B$ and $\neg(A \vee B) \equiv \neg A \wedge \neg B$ — ==distributing negation across parentheses flips `AND` into `OR` and `OR` into `AND`==. ^rule-de-morgan
+- ⤷ **Distributive Laws**: $A \wedge (B \vee C) \equiv (A \wedge B) \vee (A \wedge C)$ and $A \vee (B \wedge C) \equiv (A \vee B) \wedge (A \vee C)$. ^rule-distributive
+- ⤷ **Negation of a Conditional**: $\neg(A \rightarrow B) \equiv A \wedge \neg B$ — ==negating an If–Then yields an `AND` statement==, never another If–Then. ^rule-negate-conditional
+- ⤷ **Quantifier Negation**: $\neg(\text{Every } x \text{ is } P) \equiv \text{Some } x \text{ is not } P$; $\neg(\text{Some } x \text{ is } P) \equiv \text{Every } x \text{ is not } P$. ^rule-quantifier-negation
 
 ---
 
@@ -138,14 +139,14 @@
 ### 🔹 Normal Forms & Boolean Simplification Laws
 - ⤷ **Minterm**: An `AND` bundle ($\wedge$ or $\cdot$) containing every input variable in a single truth-table row—written **plain** ($P$) if $T$/$1$ and **negated** ($\neg P$ or $\overline{P}$) if $F$/$0$—acting as a ==strict checklist matching only that specific row==. ^def-minterm
 - ⤷ **Full Disjunctive Normal Form (DNF)**: A canonical Boolean formula written as an ==`OR` ($\vee$) list of [[#^def-minterm|minterms]]== for every row where the function outputs $T$ ($1$). ^def-full-dnf
+- ⤷ **3-Second Full DNF Recipe**: Circle every $T$ (or $1$) row in the output column (ignore all $F$/$0$ rows); for each circled row, write a [[#^def-minterm|minterm]] (`AND` bundle of all variables: plain if $T$, negated if $F$), then ==join all bundles with $\vee$== to form the [[#^def-full-dnf|Full DNF]]. ^method-full-dnf
 
-> [!check] 🔢 Boolean Simplification Toolkit & Full DNF Recipe
-> - **Absorption Laws (#1 Simplification Weapon)**: $x + (x \cdot y) = x$ and $x \cdot (x + y) = x$ — deletes an entire paired term whenever ==one lone variable matches the same variable inside parentheses== with the opposite operator *(e.g., "VIP OR [VIP and suit]" collapses to just "VIP")*. ^rule-absorption
-> - **Identity Laws**: $x + 0 = x$ and $x \cdot 1 = x$ — wiring a dead wire (`0`) into `OR` or a live wire (`1`) into `AND` ==passes $x$ through unchanged==. ^rule-identity
-> - **Domination Laws**: $x + 1 = 1$ and $x \cdot 0 = 0$ — wiring a live wire (`1`) into `OR` locks the output at `1`, while wiring a dead wire (`0`) into `AND` ==forces the output to `0` forever==. ^rule-domination
-> - **Idempotent Laws**: $x + x = x$ and $x \cdot x = x$ — feeding the ==exact same signal into both inputs== of an `AND` or `OR` gate changes nothing. ^rule-idempotent
-> - **Complement Laws**: $x + \overline{x} = 1$ and $x \cdot \overline{x} = 0$ — pairing a signal with its inverse guarantees `1` in `OR` (*"raining OR not raining"*) and ==guarantees `0` in `AND`== (*"raining AND not raining"*). ^rule-complement
-> - **3-Second Full DNF Recipe**: Circle every $T$ (or $1$) row in the output column (ignore all $F$/$0$ rows). For each circled row, write a [[#^def-minterm|minterm]] (`AND` bundle of all variables: plain if $T$, negated if $F$), then join all bundles with $\vee$ to form the [[#^def-full-dnf|Full DNF]]. ^method-full-dnf
+#### 🔢 Boolean Simplification Toolkit
+- ⤷ **Absorption Laws (#1 Simplification Weapon)**: $x + (x \cdot y) = x$ and $x \cdot (x + y) = x$ — deletes an entire paired term whenever ==one lone variable matches the same variable inside parentheses== with the opposite operator *(e.g., "VIP OR [VIP and suit]" collapses to just "VIP")*. ^rule-absorption
+- ⤷ **Identity Laws**: $x + 0 = x$ and $x \cdot 1 = x$ — wiring a dead wire (`0`) into `OR` or a live wire (`1`) into `AND` ==passes $x$ through unchanged==. ^rule-identity
+- ⤷ **Domination Laws**: $x + 1 = 1$ and $x \cdot 0 = 0$ — wiring a live wire (`1`) into `OR` locks the output at `1`, while wiring a dead wire (`0`) into `AND` ==forces the output to `0` forever==. ^rule-domination
+- ⤷ **Idempotent Laws**: $x + x = x$ and $x \cdot x = x$ — feeding the ==exact same signal into both inputs== of an `AND` or `OR` gate changes nothing. ^rule-idempotent
+- ⤷ **Complement Laws**: $x + \overline{x} = 1$ and $x \cdot \overline{x} = 0$ — pairing a signal with its inverse guarantees `1` in `OR` (*"raining OR not raining"*) and ==guarantees `0` in `AND`== (*"raining AND not raining"*). ^rule-complement
 
 ---
 
