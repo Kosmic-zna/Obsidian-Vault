@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Module 1 (Lesson 1, CS)"
+              "title": "Module 1 (Lesson 1-4 CHEM)"
             }
           }
         ],
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -264,9 +264,10 @@
   },
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
-    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
-    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
+    "Year 1/Term 2/CS/Untitled.md",
+    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
     "Unsorted/Pasted image 20261207140620.png",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration/Boss Inspirations.md",
@@ -283,7 +284,6 @@
     "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem_md.md",
     "Projects/School Dashboard/_tasks/advanced-review 1.md",
     "Projects/School Dashboard/_tasks/advanced-review.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Populating the World.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Map Specifics.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md",
