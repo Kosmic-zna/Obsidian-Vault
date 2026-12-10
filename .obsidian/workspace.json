@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Module 1 (Lesson 1, CS)"
+              "title": "Module 1 (Lesson 1-4 CHEM)"
             }
           }
         ],
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -264,9 +264,19 @@
   },
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
-    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
-    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+    "Year 1/Term 2/CHEM/chm015_lesson_4_reviewer.md",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
+    "Year 1/Term 2/CHEM/chm015_lesson_1_reviewer.md",
+    "Year 1/Term 2/CHEM/chm015_lesson_3_reviewer.md",
+    "Year 1/Term 2/CHEM/chm015_lesson_2_reviewer.md",
+    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+    "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM) (old).md",
+    "Year 1/Term 1/CS/Module 3/Program Development (CS).md",
+    "Year 1/Term 1/CS/Module 3/Networks and Communications (CS).md",
+    "Year 1/Term 1/CS/Module 2/Hardware, Software, Network Systems (CS).md",
+    "Year 1/Term 1/CS/Module 1/Number System.md",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md",
+    "Year 1/Term 2/CS/Untitled.md",
     "Unsorted/Pasted image 20261207140620.png",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration/Boss Inspirations.md",
@@ -283,26 +293,17 @@
     "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem_md.md",
     "Projects/School Dashboard/_tasks/advanced-review 1.md",
     "Projects/School Dashboard/_tasks/advanced-review.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Populating the World.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Map Specifics.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md",
-    "Personal Projects/Godot 4/General Information/🏗️ Mod III; Software Architecture & Game Design Patterns.md",
     "Unsorted/Pasted image 20261203144723.png",
     "Unsorted/Pasted image 20261203144727.png",
-    "Year 1/Term 2/CS/discrete_structures_lesson_1_reviewer.md",
-    "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer.md",
     "Year 1/Term 2/CS",
     "Year 1/Term 2/New folder",
-    "Year 1/Term 2/CHEM/chm015_general_chemistry_module_3_reviewer.md",
-    "Year 1/Term 2/CHEM/chm015_general_chemistry_module_2_reviewer.md",
     "Year 1/Term 2/CHEM",
     "Year 1/Term 2",
     "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_42_40 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png",
     "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Flashy, Flowy Attacks.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics",

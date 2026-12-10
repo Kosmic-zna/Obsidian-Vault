@@ -81,8 +81,9 @@
 ---
 
 ### 🔹 Operator Precedence & Semantic Classifications
-- ⤷ **Order of Operations (Highest to Lowest)**: ^rule-operator-precedence
+- ⤷ **Order of Operations (Highest to Lowest)**:  
   $$\neg \quad , \quad \wedge \quad , \quad \vee \quad , \quad \rightarrow \quad , \quad \leftrightarrow$$
+-
 
 > [!tip] 💡 Recall Hack — Precedence Mnemonic
 > **N**ever **A**rgue **O**ver **I**mplied **B**iconditionals ($\neg , \wedge , \vee , \rightarrow , \leftrightarrow$).
