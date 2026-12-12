@@ -1810,6 +1810,8 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "vdoc.pub_discrete-structures-logic-and-computability.pdf",
+        "discrete_structures_co1_lesson_1_expanded_reviewer.md",
         "Module 1 (Lesson 1, CS).md"
       ],
       "ctime": 1796278657703,
@@ -1880,6 +1882,18 @@
       "isHidden": false,
       "ctime": 1796905090735,
       "mtime": 1796905147464
+    },
+    "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797051993572,
+      "mtime": 1797052008304
+    },
+    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797052221785,
+      "mtime": 1797052221785
     }
   },
   "showHidden": false,

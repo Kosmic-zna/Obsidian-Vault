@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
+                "file": "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Module 1 (Lesson 1-4 CHEM)"
+              "title": "discrete_structures_co1_lesson_1_expanded_reviewer"
             }
           }
         ],
@@ -217,10 +217,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
+                "file": "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md",
                 "followCursor": false,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "proof"
               },
               "icon": "lucide-list",
               "title": "Outline"
@@ -252,17 +252,27 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-kanban:Create new board": false,
       "obsidian-advanced-slides:Show Slide Preview": true,
-      "project-manager:Project manager": false
+      "project-manager:Project manager": false,
+      "operon:Create New Operon Task": false,
+      "operon:Operon Filter View": false,
+      "operon:Task Finder": false,
+      "operon:Operon Calendar": false,
+      "operon:Operon Kanban": false,
+      "operon:Operon Table": false,
+      "operon:Open Pinned Tasks": false
     }
   },
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
-    "Year 1/Term 2/CHEM/chm015_lesson_4_reviewer.md",
+    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf",
+    "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md",
+    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability (1).pdf",
+    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
+    "Year 1/Term 2/CHEM/chm015_lesson_4_reviewer.md",
     "Year 1/Term 2/CHEM/chm015_lesson_1_reviewer.md",
     "Year 1/Term 2/CHEM/chm015_lesson_3_reviewer.md",
     "Year 1/Term 2/CHEM/chm015_lesson_2_reviewer.md",
-    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM) (old).md",
     "Year 1/Term 1/CS/Module 3/Program Development (CS).md",
     "Year 1/Term 1/CS/Module 3/Networks and Communications (CS).md",
@@ -285,8 +295,6 @@
     "Year 1/Term 2/CHEM/obsidian_hover_popover_test.md",
     "Year 1/Term 2/CHEM/module_1_lesson_1_4_chem_md.md",
     "Projects/School Dashboard/_tasks/advanced-review 1.md",
-    "Projects/School Dashboard/_tasks/advanced-review.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Populating the World.md",
     "Unsorted/Pasted image 20261203144723.png",
     "Unsorted/Pasted image 20261203144727.png",
     "Year 1/Term 2/CS",
@@ -300,8 +308,6 @@
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat",
-    "Year 1/Term 1/CS/Module 1/CS Module 1-3.docx",
-    "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx"
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat"
   ]
 }
