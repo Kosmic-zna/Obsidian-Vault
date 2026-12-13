@@ -1800,7 +1800,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "Module 1 (Lesson 1-4 CHEM).md"
+        "Module 1, Lesson 1-4 (CHEM).md"
       ],
       "ctime": 1796180239091,
       "mtime": 1796180239091
@@ -1810,8 +1810,9 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "vdoc.pub_discrete-structures-logic-and-computability.pdf",
-        "Module 1 (Lesson 1, CS).md"
+        "Module 1, Lesson 1 (CS).md",
+        "Module 1, Lesson 2 (CS).md",
+        "vdoc.pub_discrete-structures-logic-and-computability.pdf"
       ],
       "ctime": 1796278657703,
       "mtime": 1796278657703
@@ -1870,23 +1871,29 @@
       "ctime": 1796623580700,
       "mtime": 1796623580700
     },
-    "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796905090735,
-      "mtime": 1796905147464
-    },
     "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797052221785,
       "mtime": 1797052221785
     },
-    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md": {
+    "Year 1/Term 2/CHEM/Module 1, Lesson 1-4 (CHEM).md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796905090735,
+      "mtime": 1796905147464
+    },
+    "Year 1/Term 2/CS/Module 1, Lesson 1 (CS).md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797051993572,
       "mtime": 1797052008304
+    },
+    "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797148253668,
+      "mtime": 1797148253668
     }
   },
   "showHidden": false,
