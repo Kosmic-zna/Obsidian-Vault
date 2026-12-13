@@ -466,31 +466,38 @@
 ---
 # 🏛️ Discrete Structures [CO1] — Lesson 2: Set Theory, Matrices, & AI Applications
 
-#### 📦 1. Foundations & Set Notation
+## 📦 1. Foundations & Set Notation
 
-- ⤷ **Set**: A ==well-defined collection of distinct, unordered objects== where duplicates and sequence carry no significance.
-    
-    - ↳ **Element (Member)**: An individual object belonging to a set, denoted $x \in A$ ("$x$ is an element of $A$") or $x \notin A$ ("$x$ is not an element of $A$").
-        
-    - ↳ **Set Equality**: Two sets are equal ($A = B$) if and only if they contain ==the exact same distinct elements==, regardless of listing order or repetition.
-        
-
-> → _Example_: $\{1, 2, 3\} = \{3, 1, 2\} = \{1, 2, 2, 3\}$ all represent the exact same set of three elements.
+> [!bug] 🚨 Lecture Material Discrepancy
+> 
+> Several slides in the lecture deck drop Unicode mathematical symbols during export (rendering `b V` instead of $b \notin V$, `( )` instead of $\emptyset$, and `A B` instead of $A \cap B$), and Boardwork 3 writes symmetric difference as $A + B$ rather than the standard $A \oplus B$. Use standard symbols ($\notin, \emptyset, \cap, \oplus$) in written proofs and exams unless an instructor explicitly specifies otherwise.
 > 
 >   
 
-📊 `set`: _a unordered bag of unique items where only membership—never order or duplicates—matters_ ^def-set
+- ⤷ **Set**: A ==well-defined collection of distinct, unordered objects== where duplicates and sequence carry no significance. ^def-set
+    
+    - ↳ **Element (Member)**: An individual object belonging to a set, denoted $x \in A$ ("$x$ is an element of $A$") or $x \notin A$ ("$x$ is not an element of $A$").
+        
+    - ↳ **Singleton Set**: A set containing ==exactly one element==, such as $\{a\}$ or $\{\emptyset\}$.
+        
+    - ↳ **Set Equality ($A = B$)**: Two sets are equal if and only if they contain ==the exact same distinct elements== ($A \subseteq B$ and $B \subseteq A$), regardless of listing order or repetition.
+        
+    
+    > → _Example_: $\{1, 2, 3\} = \{3, 1, 2\} = \{1, 2, 2, 3\}$ all represent the exact same set of three elements.
+    
+
+📊 `set`: _an unordered bag of unique items where only membership—never order or duplicates—matters_
 
   
 
-##### ✍️ Methods of Representing Sets
+## ✍️ Methods of Representing Sets
 
 |**Representation Form**|**Formal Structure**|**Worked Example**|**Best Used When**|
 |---|---|---|---|
 |**Roster (Listing) Form**|Lists every distinct element explicitly inside curly braces $\{ \dots \}$|$V = \{a, e, i, o, u\}$|The set is ==small and finite==.|
 |**Set-Builder Form**|Specifies a ==defining rule or predicate== $P(x)$ that elements must satisfy: $\{x \mid P(x)\}$|$E = \{x \mid x \text{ is an even integer}\}$|The set is ==large, infinite, or pattern-driven==.|
 
-##### 🌐 Special & Standard Number Sets
+## 🌐 Special & Standard Number Sets
 
 - ⤷ **Empty Set (Null Set)**: The unique set containing ==zero elements==, denoted $\emptyset$ or $\{\}$. ^def-empty-set
     
@@ -498,36 +505,49 @@
     
 - ⤷ **Standard Number Domains**:
     
-    - ↳ **Natural Numbers ($\mathbb{N}$)**: $\{0, 1, 2, 3, \dots\}$ _(Note: in discrete mathematics and computer science, $0$ is included in $\mathbb{N}$)_.
+    - ↳ **Natural Numbers ($\mathbb{N}$)**: $\{0, 1, 2, 3, \dots\}$ _(in discrete mathematics and computer science, $0$ is included in $\mathbb{N}$)_.
         
     - ↳ **Integers ($\mathbb{Z}$)**: $\{\dots, -2, -1, 0, 1, 2, \dots\}$.
+        
+    - ↳ **Rational Numbers ($\mathbb{Q}$)**: All fractions $\frac{p}{q}$ where $p, q \in \mathbb{Z}$ and $q \neq 0$.
         
     - ↳ **Real Numbers ($\mathbb{R}$)**: All rational and irrational numbers along the continuous number line.
         
 
 > [!warning] ⚠️ Exam Trap: $\emptyset$ vs. $\{\emptyset\}$
 > 
-> The empty set $\emptyset$ has **$0$ elements** (an empty box). By contrast, $\{\emptyset\}$ is a set containing **$1$ element** (a box holding an empty box inside it). Never treat them as identical.
+> The empty set $\emptyset$ has **$0$ elements** (an empty box). By contrast, $\{\emptyset\}$ is a singleton set containing **$1$ element** (a box holding an empty box inside it). Never treat them as identical.
 > 
 >   
+
+> [!info] 📖 Textbook Note: Why "Well-Defined" Matters (Russell's Paradox & Multisets)
+> 
+>   
+> 
+> - **Russell's Paradox**: Unrestricted self-reference—such as defining $T = \{A \mid A \notin A\}$ (the set of all sets that do not contain themselves)—creates a logical contradiction ($T \in T \iff T \notin T$). Requiring sets to be _well-defined_ prevents paradoxes.
+>     
+> - **Bags (Multisets)**: Unlike standard sets, a **bag** (denoted with square brackets, e.g., $[2, 2, 3]$) ==permits repeated elements== while still ignoring order, making it useful for prime factorisations such as $p(12) = [2, 2, 3]$.
+>     
 
 #### 🪆 2. Subsets & Power Sets
 
 - ⤷ **Subset ($A \subseteq B$)**: Set $A$ is a subset of $B$ if ==every single element in $A$ is also inside $B$== ($\forall x (x \in A \rightarrow x \in B)$). ^def-subset
     
-    - ↳ **Universal Empty Subset Axiom**: The [[#^def-empty-set|empty set]] is automatically a subset of every set ($\emptyset \subseteq A$), because there is no element inside $\emptyset$ that could possibly violate the rule.
+    - ↳ **Universal Empty Subset Axiom**: The [[#^def-empty-set|empty set]] is vacuously a subset of every set ($\emptyset \subseteq A$), because there is no element inside $\emptyset$ that could possibly violate the condition.
         
     - ↳ **Reflexive Subset Property**: Every set is a subset of itself ($A \subseteq A$).
+        
+    - ↳ **Double-Inclusion Proof Strategy**: To prove two sets are equal ($A = B$), prove both $A \subseteq B$ and $B \subseteq A$.
         
 - ⤷ **Proper Subset ($A \subset B$)**: Set $A$ is a subset of $B$, AND ==$B$ contains at least one extra element== not found in $A$ ($A \subseteq B$ and $A \neq B$). ^def-proper-subset
     
 
-SVG
+
 
 - ⤷ **Power Set ($\mathcal{P}(A)$)**: The ==collection of all possible subsets== of set $A$. ^def-power-set
     
 
-$$\vert{}\mathcal{P}(A)\vert{} = 2^n \qquad \text{and} \qquad \text{Proper Subsets} = 2^n - 1$$
+$$\lvert \mathcal{P}(A) \rvert = 2^n \qquad \text{and} \qquad \text{Proper Subsets} = 2^n - 1$$
 
 ^formula-powerset
 
@@ -549,7 +569,7 @@ Let $U = \{1, 2, 3, 4, 5, 6, 7\}$, $A = \{1, 2, 3, 4\}$, and $B = \{3, 4, 5, 6\}
 
   
 
-|**Operation**|**Symbol**|**Formal Definition**|**Worked Result (A,BA, BA,B above)**|**Logic Bridge**|
+|**Operation**|**Symbol**|**Formal Definition**|**Worked Result (A,B above)**|**Logic Bridge**|
 |---|---|---|---|---|
 |**Union**|$A \cup B$|$\{x \mid x \in A \text{ or } x \in B\}$ (all items combined)|$\{1, 2, 3, 4, 5, 6\}$|Inclusive **OR** ($\vee$)|
 |**Intersection**|$A \cap B$|$\{x \mid x \in A \text{ and } x \in B\}$ (shared overlap only)|$\{3, 4\}$|Strict **AND** ($\wedge$)|
@@ -557,43 +577,57 @@ Let $U = \{1, 2, 3, 4, 5, 6, 7\}$, $A = \{1, 2, 3, 4\}$, and $B = \{3, 4, 5, 6\}
 |**Complement**|$A'$ or $\overline{A}$|$\{x \in U \mid x \notin A\}$ (everything outside $A$)|$\{5, 6, 7\}$|Negation **NOT** ($\neg$)|
 |**Symmetric Difference**|$A \oplus B$|$(A - B) \cup (B - A)$ (in one set only, not both)|$\{1, 2, 5, 6\}$|Exclusive **XOR** ($\oplus$)|
 
+- ⤷ **Union ($A \cup B$)**: Combines every distinct element belonging to ==either $A$, $B$, or both==. ^def-union
+    
+- ⤷ **Intersection ($A \cap B$)**: Extracts only the elements ==shared simultaneously by both $A$ and $B$==. ^def-intersection
+    
 - ⤷ **Disjoint Sets**: Two sets with ==zero elements in common== ($A \cap B = \emptyset$). ^def-disjoint
     
 
-> [!info] 📖 Set-Theoretic De Morgan's Laws
+> [!info] 📖 Fundamental Set Identities (Boolean Algebra Bridge)
 > 
-> Just as in propositional logic, taking the complement of a combined set flips the operator:
+> Set operations obey the exact same algebraic laws as propositional logic (replacing $\cup \leftrightarrow \vee$, $\cap \leftrightarrow \wedge$, $' \leftrightarrow \neg$, $U \leftrightarrow \mathbf{T}$, and $\emptyset \leftrightarrow \mathbf{F}$):
 > 
 >   
 > 
-> - $(A \cup B)' = A' \cap B'$ _(outside both $A$ and $B$)_
+> - **Identity Laws**: $A \cup \emptyset = A$ and $A \cap U = A$
 >     
-> - $(A \cap B)' = A' \cup B'$ _(not in the shared overlap)_
+> - **Domination Laws**: $A \cup U = U$ and $A \cap \emptyset = \emptyset$
+>     
+> - **Idempotent & Double Complement**: $A \cup A = A$, $A \cap A = A$, and $(A')' = A$
+>     
+> - **Absorption Laws**: $A \cap (A \cup B) = A$ and $A \cup (A \cap B) = A$
+>     
+> - **Distributive Laws**: $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ and $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$
+>     
+> - **De Morgan's Laws**: $(A \cup B)' = A' \cap B'$ and $(A \cap B)' = A' \cup B'$
 >     
 
 #### 🔢 4. Cardinality & Counting Principles
 
-- ⤷ **Cardinality ($\vert{}S\vert{}$)**: The ==number of distinct elements== inside a finite set $S$. ^def-cardinality
+- ⤷ **Cardinality ($\lvert S \rvert$)**: The ==number of distinct elements== inside a finite set $S$. ^def-cardinality
     
 - ⤷ **Principle of Inclusion-Exclusion (PIE)**: Prevents ==double-counting overlapping elements== when merging sets.
     
 
-$$\vert{}A \cup B\vert{} = \vert{}A\vert{} + \vert{}B\vert{} - \vert{}A \cap B\vert{}$$
+$$\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$$
 
 ^formula-pie-2
 
   
 
-$$\vert{}A \cup B \cup C\vert{} = \vert{}A\vert{} + \vert{}B\vert{} + \vert{}C\vert{} - \vert{}A \cap B\vert{} - \vert{}A \cap C\vert{} - \vert{}B \cap C\vert{} + \vert{}A \cap B \cap C\vert{}$$
+$$\lvert A \cup B \cup C \rvert = \lvert A \rvert + \lvert B \rvert + \lvert C \rvert - \lvert A \cap B \rvert - \lvert A \cap C \rvert - \lvert B \cap C \rvert + \lvert A \cap B \cap C \rvert$$
 
 ^formula-pie-3
 
   
 
+- ⤷ **Minimum Overlap Inequality**: Because $\lvert A \cup B \rvert \le \lvert U \rvert$, rearranging PIE yields a lower bound on shared elements: $\lvert A \cap B \rvert \ge \lvert A \rvert + \lvert B \rvert - \lvert U \rvert$.
+    
 - ⤷ **Set Difference Cardinality Rule**: Counts elements exclusive to $A$ by subtracting the overlap:
     
 
-$$\vert{}A - B\vert{} = \vert{}A\vert{} - \vert{}A \cap B\vert{}$$
+$$\lvert A - B \rvert = \lvert A \rvert - \lvert A \cap B \rvert$$
 
 ^formula-diff-card
 
@@ -601,18 +635,20 @@ $$\vert{}A - B\vert{} = \vert{}A\vert{} - \vert{}A \cap B\vert{}$$
 
 - ⤷ **Infinite Set Cardinalities**:
     
-    - ↳ **Countably Infinite**: Sets such as $\mathbb{N}$ and $\mathbb{Z}$ whose elements ==can be listed one-by-one== in an endless sequence.
+    - ↳ **Countably Infinite**: Sets such as $\mathbb{N}$, $\mathbb{Z}$, and $\mathbb{Q}$ whose elements ==can be listed one-by-one== in a bijection with $\mathbb{N}$.
         
-    - ↳ **Uncountably Infinite**: Sets such as $\mathbb{R}$ that are ==too dense to list one-by-one==.
+    - ↳ **Uncountably Infinite**: Sets such as $\mathbb{R}$ and $\mathcal{P}(\mathbb{N})$ that are ==too dense to list one-by-one== (proven via Cantor's diagonalisation).
         
 
-> [!example] 🧪 Worked Example: Club Survey In a class, $18$ students play Basketball ($\vert{}B\vert{} = 18$), $14$ play Volleyball ($\vert{}V\vert{} = 14$), and $5$ play both ($\vert{}B \cap V\vert{} = 5$).
+> [!example] 🧪 Worked Example: Club Survey
+> 
+> In a class, $18$ students play Basketball ($\lvert B \rvert = 18$), $14$ play Volleyball ($\lvert V \rvert = 14$), and $5$ play both ($\lvert B \cap V \rvert = 5$).
 > 
 >   
 > 
-> - **Total playing either sport**: $\vert{}B \cup V\vert{} = 18 + 14 - 5 = \mathbf{27}$
+> - **Total playing either sport**: $\lvert B \cup V \rvert = 18 + 14 - 5 = \mathbf{27}$
 >     
-> - **Basketball only**: $\vert{}B - V\vert{} = 18 - 5 = \mathbf{13}$
+> - **Basketball only**: $\lvert B - V \rvert = 18 - 5 = \mathbf{13}$
 >     
 
 #### 🧮 5. Matrices & Boolean Set-Membership Tables
@@ -630,7 +666,9 @@ $$\vert{}A - B\vert{} = \vert{}A\vert{} - \vert{}A \cap B\vert{}$$
 > 
 >   
 
-> [!example] 🧪 Worked Example: $2 \times 2$ Matrix Multiplication Given $A = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$ and $B = \begin{bmatrix} 5 & 1 \\ 2 & 6 \end{bmatrix}$:
+> [!example] 🧪 Worked Example: $2 \times 2$ Matrix Multiplication
+> 
+> Given $A = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$ and $B = \begin{bmatrix} 5 & 1 \\ 2 & 6 \end{bmatrix}$:
 > 
 >   
 > 
@@ -638,10 +676,10 @@ $$\vert{}A - B\vert{} = \vert{}A\vert{} - \vert{}A \cap B\vert{}$$
 >     
 > - $\text{Row 2, Col 1} = 1(5) + 4(2) = 13$ | $\text{Row 2, Col 2} = 1(1) + 4(6) = 25$
 >     
->     $$AB = \begin{bmatrix} 16 & 20 \\ 13 & 25 \end{bmatrix}$$
->     
+> 
+> $$AB = \begin{bmatrix} 16 & 20 \\ 13 & 25 \end{bmatrix}$$
 
-- ⤷ **Zero-One (Boolean) Set-Membership Matrix**: Represents sets over a finite [[#^def-universal-set|universe]] $U$ by placing **$1$** if an element belongs to the set and **$0$** if it does not. ^def-boolean-matrix
+- ⤷ **Zero-One (Boolean) Set-Membership Matrix**: Represents subsets over a finite [[#^def-universal-set|universe]] $U$ by placing **$1$** if an element belongs to the set and **$0$** if it does not. ^def-boolean-matrix
     
     - ↳ **Union via Bitwise OR ($\vee$)**: Apply logical OR entry-by-entry across rows ($1 \vee 0 = 1$).
         
@@ -652,9 +690,9 @@ $$\vert{}A - B\vert{} = \vert{}A\vert{} - \vert{}A \cap B\vert{}$$
 
 ##### 💻 Practical Software & Systems Engineering
 
-- ⤷ **Relational Databases & SQL**: Database tables act as sets of records; SQL `UNION`, `INTERSECT`, and `EXCEPT` execute $\cup$, $\cap$, and $-$ directly on query result sets.
+- ⤷ **Relational Databases & SQL**: Database tables act as sets of records; SQL `UNION`, `INTERSECT`, and `EXCEPT` execute [[#^def-union|$\cup$]], [[#^def-intersection|$\cap$]], and $-$ directly on query result sets.
     
-- ⤷ **Search Engines**: Searching `"cats AND dogs"` retrieves the [[#3. Set Operations & Laws|intersection]] ($C \cap D$) of inverted-index document sets matching each keyword.
+- ⤷ **Search Engines**: Searching `"cats AND dogs"` retrieves the [[#^def-intersection|intersection]] ($C \cap D$) of inverted-index document sets matching each keyword.
     
 - ⤷ **Access Control & App Permissions**: Role-based permissions merge allowed privileges via **union** ($\cup$) and strip restricted actions via **set difference** ($-$).
     
@@ -666,20 +704,20 @@ $$\vert{}A - B\vert{} = \vert{}A\vert{} - \vert{}A \cap B\vert{}$$
 - ⤷ **Recommendation Systems (Jaccard Similarity)**: Measures preference overlap between two users' item sets $A$ and $B$ on a $0$ to $1$ scale:
     
 
-$$J(A, B) = \frac{\vert{}A \cap B\vert{}}{\vert{}A \cup B\vert{}}$$
+$$J(A, B) = \frac{\lvert A \cap B \rvert}{\lvert A \cup B \rvert}$$
 
 ^formula-jaccard
 
   
 
-> → _Example_: If User $A = \{\text{Inception, Avatar, Matrix, Dune}\}$ and User $B = \{\text{Avatar, Dune, Interstellar, Tenet}\}$, then $\vert{}A \cap B\vert{} = 2$ and $\vert{}A \cup B\vert{} = 6$, giving $J(A, B) = \frac{2}{6} = \frac{1}{3} \approx 33.3\%$.
+> → _Example_: If User $A = \{\text{Inception, Avatar, Matrix, Dune}\}$ and User $B = \{\text{Avatar, Dune, Interstellar, Tenet}\}$, then $\lvert A \cap B \rvert = 2$ and $\lvert A \cup B \rvert = 6$, giving $J(A, B) = \frac{2}{6} = \frac{1}{3} \approx 33.3\%$.
 > 
 >   
 
 - ⤷ **Computer Vision — Intersection over Union (IoU)**: Evaluates object-detection bounding boxes by dividing the overlapping area of the ground-truth box ($A$) and predicted box ($P$) by their combined area:
     
 
-$$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
+$$\text{IoU} = \frac{\lvert A \cap P \rvert}{\lvert A \cup P \rvert}$$
 
 ^formula-iou
 
@@ -780,11 +818,13 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 >         
 > 5. **Power Set of $T = \{x, y, z\}$ ($n = 3$):**
 >     
->     $$\mathcal{P}(T) = \{\emptyset, \{x\}, \{y\}, \{z\}, \{x, y\}, \{x, z\}, \{y, z\}, \{x, y, z\}\}$$
+> 
+> $$\mathcal{P}(T) = \{\emptyset, \{x\}, \{y\}, \{z\}, \{x, y\}, \{x, z\}, \{y, z\}, \{x, y, z\}\}$$
+> 
+> - **Verification**: $2^3 = \mathbf{8}$ subsets total.
 >     
->     - **Verification**: $2^3 = \mathbf{8}$ subsets total.
->         
-> 6. **Proper Subsets for $n = 5$:**
+> 
+> 3. **Proper Subsets for $n = 5$:**
 >     
 >     - Using [[#^formula-powerset|$2^n - 1$]]: $2^5 - 1 = 32 - 1 = \mathbf{31}$ proper subsets.
 >         
@@ -797,26 +837,26 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 >   
 > 
-> 7. $A \cup B$ and $A \cap B$
+> 4. $A \cup B$ and $A \cap B$
 >     
-> 8. $A - B$ and $B - A$
+> 5. $A - B$ and $B - A$
 >     
-> 9. $A'$ and $(A \cup B)'$
+> 6. $A'$ and $(A \cup B)'$
 >     
-> 10. $A \oplus B$ _(written $A + B$ on the slide: items in $A$ or $B$, but not both)_
+> 7. $A \oplus B$ _(written $A + B$ on the slide: items in $A$ or $B$, but not both)_
 >     
 
 > [!check]- ✅ Answer & Solution (Boardwork 3)
 > 
 >   
 > 
-> 11. $A \cup B = \mathbf{\{1, 2, 3, 4, 5, 7, 9\}}$ and $A \cap B = \mathbf{\{1, 3, 5\}}$
+> 8. $A \cup B = \mathbf{\{1, 2, 3, 4, 5, 7, 9\}}$ and $A \cap B = \mathbf{\{1, 3, 5\}}$
 >     
-> 12. $A - B = \mathbf{\{7, 9\}}$ and $B - A = \mathbf{\{2, 4\}}$
+> 9. $A - B = \mathbf{\{7, 9\}}$ and $B - A = \mathbf{\{2, 4\}}$
 >     
-> 13. $A' = \mathbf{\{2, 4, 6, 8, 10\}}$ and $(A \cup B)' = \mathbf{\{6, 8, 10\}}$
+> 10. $A' = \mathbf{\{2, 4, 6, 8, 10\}}$ and $(A \cup B)' = \mathbf{\{6, 8, 10\}}$
 >     
-> 14. $A \oplus B = (A - B) \cup (B - A) = \mathbf{\{2, 4, 7, 9\}}$
+> 11. $A \oplus B = (A - B) \cup (B - A) = \mathbf{\{2, 4, 7, 9\}}$
 >     
 
 > [!example] 📝 Boardwork 4: Draw & Shade Three-Set Venn Diagrams
@@ -825,11 +865,11 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 >   
 > 
-> 15. $(A \cap B) - C$
+> 12. $(A \cap B) - C$
 >     
-> 16. $A \cap (B \cup C)$
+> 13. $A \cap (B \cup C)$
 >     
-> 17. $(A \cup B \cup C)'$
+> 14. $(A \cup B \cup C)'$
 >     
 
 > [!check]- ✅ Answer & Solution (Boardwork 4)
@@ -850,20 +890,6 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 >   
 > 
-> A
-> 
-> B
-> 
-> C
-> 
-> 18. (A ∩ B) - C
-> 
->   
-> 
->   
-> 
->   
-> 
 >   
 > 
 >   
@@ -878,7 +904,11 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 > C
 > 
-> 19. A ∩ (B ∪ C)
+> 15. (A ∩ B) - C
+> 
+>   
+> 
+>   
 > 
 >   
 > 
@@ -898,7 +928,29 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 > C
 > 
-> 20. (A ∪ B ∪ C)'
+> 16. A ∩ (B ∪ C)
+> 
+>   
+> 
+>   
+> 
+>   
+> 
+>   
+> 
+>   
+> 
+>   
+> 
+>   
+> 
+> A
+> 
+> B
+> 
+> C
+> 
+> 17. (A ∪ B ∪ C)'
 > 
 >   
 > 
@@ -924,21 +976,22 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 >   
 > 
-> - **(a) Python or Java ($\vert{}P \cup J\vert{}$)**: Using [[#^formula-pie-2|Inclusion-Exclusion]], $|P \cup J| = 25 + 19 - 8 = \mathbf{36}$ students.
+> - **(a) Python or Java ($\lvert P \cup J \rvert$)**: Using [[#^formula-pie-2|Inclusion-Exclusion]], $\lvert P \cup J \rvert = 25 + 19 - 8 = \mathbf{36}$ students.
 >     
-> - **(b) Python only ($\vert{}P - J\vert{}$)**: Using [[#^formula-diff-card|Set Difference]], $|P - J| = 25 - 8 = \mathbf{17}$ students.
+> - **(b) Python only ($\lvert P - J \rvert$)**: Using [[#^formula-diff-card|Set Difference]], $\lvert P - J \rvert = 25 - 8 = \mathbf{17}$ students.
 >     
-> - **(c) Neither ($|(P \cup J)'|$)**: $|U| - |P \cup J| = 40 - 36 = \mathbf{4}$ students.
+> - **(c) Neither ($\lvert (P \cup J)' \rvert$)**: $\lvert U \rvert - \lvert P \cup J \rvert = 40 - 36 = \mathbf{4}$ students.
 >     
 > 
 > **Problem 2:**
 > 
 >   
 > 
-> - Because the total combined percentage cannot exceed $100\%$ ($\vert{}M \cup S\vert{} \le 100\%$), rearrange Inclusion-Exclusion:
+> - Because the total combined percentage cannot exceed $100\%$ ($\lvert M \cup S \rvert \le 100\%$), rearrange Inclusion-Exclusion:
 >     
->     $$|M \cap S| = |M| + |S| - |M \cup S| \ge 70\% + 80\% - 100\% = \mathbf{50\%}$$
->     
+> 
+> $$\lvert M \cap S \rvert = \lvert M \rvert + \lvert S \rvert - \lvert M \cup S \rvert \ge 70\% + 80\% - 100\% = \mathbf{50\%}$$
+> 
 > - At least **$50\%$** of students visited both places.
 >     
 
@@ -986,7 +1039,7 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 >     
 > 2. Students who ate only ice cream: **$23$** students.
 >     
-> 3. Students who skipped dessert completely: **$19$** students _(verified via [[#^formula-pie-3|3-set PIE]]: $45 + 38 + 30 - 15 - 12 - 10 + 5 = 81$ ate dessert; $100 - 81 = 19$)_ .
+> 3. Students who skipped dessert completely: **$19$** students _(verified via [[#^formula-pie-3|3-set PIE]]: $45 + 38 + 30 - 15 - 12 - 10 + 5 = 81$ ate dessert; $100 - 81 = 19$)_.
 >     
 
 > [!example] 📝 Boardwork 7: Perform Matrix Operations
@@ -1008,22 +1061,25 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 > 7. **Matrix Addition & Linear Combination:**
 >     
->     $$A + B = \begin{bmatrix} 3+4 & 1+(-1) \\ 0+2 & 2+5 \end{bmatrix} = \mathbf{\begin{bmatrix} 7 & 0 \\ 2 & 7 \end{bmatrix}}$$
->     
->     $$2A - B = \begin{bmatrix} 6 & 2 \\ 0 & 4 \end{bmatrix} - \begin{bmatrix} 4 & -1 \\ 2 & 5 \end{bmatrix} = \mathbf{\begin{bmatrix} 2 & 3 \\ -2 & -1 \end{bmatrix}}$$
->     
+> 
+> $$A + B = \begin{bmatrix} 3+4 & 1+(-1) \\ 0+2 & 2+5 \end{bmatrix} = \mathbf{\begin{bmatrix} 7 & 0 \\ 2 & 7 \end{bmatrix}}$$
+> 
+> $$2A - B = \begin{bmatrix} 6 & 2 \\ 0 & 4 \end{bmatrix} - \begin{bmatrix} 4 & -1 \\ 2 & 5 \end{bmatrix} = \mathbf{\begin{bmatrix} 2 & 3 \\ -2 & -1 \end{bmatrix}}$$
+> 
 > 8. **Products $AB$ vs. $BA$:**
 >     
->     $$AB = \begin{bmatrix} 3(4)+1(2) & 3(-1)+1(5) \\ 0(4)+2(2) & 0(-1)+2(5) \end{bmatrix} = \mathbf{\begin{bmatrix} 14 & 2 \\ 4 & 10 \end{bmatrix}}$$
+> 
+> $$AB = \begin{bmatrix} 3(4)+1(2) & 3(-1)+1(5) \\ 0(4)+2(2) & 0(-1)+2(5) \end{bmatrix} = \mathbf{\begin{bmatrix} 14 & 2 \\ 4 & 10 \end{bmatrix}}$$
+> 
+> $$BA = \begin{bmatrix} 4(3)+(-1)(0) & 4(1)+(-1)(2) \\ 2(3)+5(0) & 2(1)+5(2) \end{bmatrix} = \mathbf{\begin{bmatrix} 12 & 2 \\ 6 & 12 \end{bmatrix}}$$
+> 
+> - **Are they equal?** **No**, $AB \neq BA$ (matrix multiplication is non-commutative).
 >     
->     $$BA = \begin{bmatrix} 4(3)+(-1)(0) & 4(1)+(-1)(2) \\ 2(3)+5(0) & 2(1)+5(2) \end{bmatrix} = \mathbf{\begin{bmatrix} 12 & 2 \\ 6 & 12 \end{bmatrix}}$$
+> 
+> 3. **$2 \times 3$ Product $AC$:**
 >     
->     - **Are they equal?** **No**, $AB \neq BA$ (matrix multiplication is non-commutative).
->         
-> 9. **$2 \times 3$ Product $AC$:**
->     
->     $$AC = \begin{bmatrix} 3(1)+1(3) & 3(2)+1(1) & 3(0)+1(4) \\ 0(1)+2(3) & 0(2)+2(1) & 0(0)+2(4) \end{bmatrix} = \mathbf{\begin{bmatrix} 6 & 7 & 4 \\ 6 & 2 & 8 \end{bmatrix}}$$
->     
+> 
+> $$AC = \begin{bmatrix} 3(1)+1(3) & 3(2)+1(1) & 3(0)+1(4) \\ 0(1)+2(3) & 0(2)+2(1) & 0(0)+2(4) \end{bmatrix} = \mathbf{\begin{bmatrix} 6 & 7 & 4 \\ 6 & 2 & 8 \end{bmatrix}}$$
 
 > [!example] 📝 Boardwork 8: Build a Binary Set-Membership Matrix
 > 
@@ -1108,39 +1164,41 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 >     
 >     - **Alex & Sam**: $\text{Alex} \cap \text{Sam} = \{S3, S4, S5\}$ (size $3$); $\text{Alex} \cup \text{Sam} = \{S1, S2, S3, S4, S5, S6, S7\}$ (size $7$).
 >         
->         $$J(\text{Alex}, \text{Sam}) = \frac{3}{7} \approx \mathbf{42.9\%}$$
->         
->     - **Alex & Taylor**: $\text{Alex} \cap \text{Taylor} = \{S1, S5\}$ (size $2$); $\text{Alex} \cup \text{Taylor} = \{S1, S2, S3, S4, S5, S8\}$ (size $6$).
->         
->         $$J(\text{Alex}, \text{Taylor}) = \frac{2}{6} = \frac{1}{3} \approx \mathbf{33.3\%}$$
->         
-> 5. **Closer Match**: **Sam** ($\frac{3}{7} > \frac{1}{3}$).
+> 
+> $$J(\text{Alex}, \text{Sam}) = \frac{3}{7} \approx \mathbf{42.9\%}$$
+> 
+> - **Alex & Taylor**: $\text{Alex} \cap \text{Taylor} = \{S1, S5\}$ (size $2$); $\text{Alex} \cup \text{Taylor} = \{S1, S2, S3, S4, S5, S8\}$ (size $6$).
 >     
-> 6. **Recommended Songs**: $\text{Sam} - \text{Alex} = \mathbf{\{S6, S7\}}$.
+> 
+> $$J(\text{Alex}, \text{Taylor}) = \frac{2}{6} = \frac{1}{3} \approx \mathbf{33.3\%}$$
+> 
+> 2. **Closer Match**: **Sam** ($\frac{3}{7} > \frac{1}{3}$).
+>     
+> 3. **Recommended Songs**: $\text{Sam} - \text{Alex} = \mathbf{\{S6, S7\}}$.
 >     
 
 > [!example] 📝 Seatwork 11: Computer Vision (IoU) Accuracy
 > 
-> Suppose Actual Pedestrian box $|A| = 150$ grid squares, AI Prediction box $|P| = 170$ grid squares, and their overlap $|A \cap P| = 90$ grid squares.
+> Suppose Actual Pedestrian box $\lvert A \rvert = 150$ grid squares, AI Prediction box $\lvert P \rvert = 170$ grid squares, and their overlap $\lvert A \cap P \rvert = 90$ grid squares.
 > 
 >   
 > 
-> 7. Find the total combined area $|A \cup P|$.
+> 1. Find the total combined area $\lvert A \cup P \rvert$.
 >     
-> 8. Compute [[#^formula-iou|Intersection over Union]]: $\text{IoU} = \frac{|A \cap P|}{|A \cup P|}$.
+> 2. Compute [[#^formula-iou|Intersection over Union]]: $\text{IoU} = \frac{\lvert A \cap P \rvert}{\lvert A \cup P \rvert}$.
 >     
-> 9. If the safety threshold requires $\text{IoU} \ge 0.50$, does this detection pass?
+> 3. If the safety threshold requires $\text{IoU} \ge 0.50$, does this detection pass?
 >     
 
 > [!check]- ✅ Answer & Solution (Seatwork 11)
 > 
 >   
 > 
-> 10. **Combined Area**: $|A \cup P| = 150 + 170 - 90 = \mathbf{230}$ grid squares.
+> 4. **Combined Area**: $\lvert A \cup P \rvert = 150 + 170 - 90 = \mathbf{230}$ grid squares.
 >     
-> 11. **IoU Score**: $\text{IoU} = \frac{90}{230} = \frac{9}{23} \approx \mathbf{0.391}$ ($39.1\%$).
+> 5. **IoU Score**: $\text{IoU} = \frac{90}{230} = \frac{9}{23} \approx \mathbf{0.391}$ ($39.1\%$).
 >     
-> 12. **Safety Pass Check**: **No, it fails** ($0.391 < 0.50$).
+> 6. **Safety Pass Check**: **No, it fails** ($0.391 < 0.50$).
 >     
 
 > [!example] 📝 Boardwork 12: Final Synthesis Challenge — AI Dataset Audit & Matrix Check
@@ -1149,23 +1207,23 @@ $$\text{IoU} = \frac{\vert{}A \cap P\vert{}}{\vert{}A \cup P\vert{}}$$
 > 
 >   
 > 
-> 13. Find the data leakage set $T \cap V$.
+> 7. Find the data leakage set $T \cap V$.
 >     
-> 14. Write the $2 \times 6$ [[#^def-boolean-matrix|binary membership matrix]] for $T$ and $V$.
+> 8. Write the $2 \times 6$ [[#^def-boolean-matrix|binary membership matrix]] for $T$ and $V$.
 >     
-> 15. Find $(T \cup V)'$ to check if any image was left out.
+> 9. Find $(T \cup V)'$ to check if any image was left out.
 >     
 
 > [!check]- ✅ Answer & Solution (Boardwork 12)
 > 
->   
+> 10. **Data Leakage Set**: $T \cap V = \mathbf{\{\text{img4}\}}$ _(the split is invalid because `img4` appears in both sets, leaking validation data into training)_.
+>     
+> 11. **$2 \times 6$ Binary Membership Matrix** (columns ordered $\text{img1}$ through $\text{img6}$):
+>     
 > 
-> 16. **Data Leakage Set**: $T \cap V = \mathbf{\{\text{img4}\}}$ _(the split is invalid because `img4` appears in both sets, leaking validation data into training)_.
+> $$\begin{bmatrix} 1 & 1 & 1 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 & 1 & 1 \end{bmatrix}$$
+> 
+> 12. **Unassigned Images Check**: $T \cup V = U$, so $(T \cup V)' = \mathbf{\emptyset}$ _(zero images were left out)_.
 >     
-> 17. **$2 \times 6$ Binary Membership Matrix** (columns ordered $\text{img1}$ through $\text{img6}$):
->     
->     $$\begin{bmatrix} 1 & 1 & 1 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 & 1 & 1 \end{bmatrix}$$
->     
-> 18. **Unassigned Images Check**: $T \cup V = U$, so $(T \cup V)' = \mathbf{\emptyset}$ _(zero images were left out)_.
->     
+
 
