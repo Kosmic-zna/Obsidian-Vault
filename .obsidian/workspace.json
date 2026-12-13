@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md",
+                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "discrete_structures_co1_lesson_1_expanded_reviewer"
+              "title": "Module 1 (Lesson 1, CS)"
             }
           }
         ],
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md",
+                "file": "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": "proof"
@@ -252,15 +252,23 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-kanban:Create new board": false,
       "obsidian-advanced-slides:Show Slide Preview": true,
-      "project-manager:Project manager": false
+      "project-manager:Project manager": false,
+      "operon:Create New Operon Task": false,
+      "operon:Operon Filter View": false,
+      "operon:Task Finder": false,
+      "operon:Operon Calendar": false,
+      "operon:Operon Kanban": false,
+      "operon:Operon Table": false,
+      "operon:Open Pinned Tasks": false
     }
   },
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
     "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf",
-    "Year 1/Term 2/CS/discrete_structures_co1_lesson_1_expanded_reviewer.md",
-    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability (1).pdf",
     "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+    "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md",
+    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability (1).pdf",
     "Year 1/Term 2/CHEM/Module 1 (Lesson 1-4 CHEM).md",
     "Year 1/Term 2/CHEM/chm015_lesson_4_reviewer.md",
     "Year 1/Term 2/CHEM/chm015_lesson_1_reviewer.md",
@@ -271,7 +279,6 @@
     "Year 1/Term 1/CS/Module 3/Networks and Communications (CS).md",
     "Year 1/Term 1/CS/Module 2/Hardware, Software, Network Systems (CS).md",
     "Year 1/Term 1/CS/Module 1/Number System.md",
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md",
     "Year 1/Term 2/CS/Untitled.md",
     "Unsorted/Pasted image 20261207140620.png",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
