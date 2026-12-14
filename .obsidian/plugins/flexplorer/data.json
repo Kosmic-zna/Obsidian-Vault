@@ -1800,6 +1800,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "chm015_general_chemistry_lesson_1_reviewer.md",
         "Module 1, Lesson 1-4 (CHEM).md"
       ],
       "ctime": 1796180239091,
@@ -1894,6 +1895,12 @@
       "isHidden": false,
       "ctime": 1797148253668,
       "mtime": 1797148253668
+    },
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_1_reviewer.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797223169683,
+      "mtime": 1797223169683
     }
   },
   "showHidden": false,
