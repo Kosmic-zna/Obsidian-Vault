@@ -1800,6 +1800,8 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "chm015_general_chemistry_lesson_3_reviewer_types_of_substances.md",
+        "chm015_general_chemistry_lesson_2_reviewer_components_of_matter.md",
         "chm015_general_chemistry_lesson_1_reviewer.md",
         "Module 1, Lesson 1-4 (CHEM).md"
       ],
@@ -1901,6 +1903,18 @@
       "isHidden": false,
       "ctime": 1797223169683,
       "mtime": 1797223169683
+    },
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_2_reviewer_components_of_matter.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797224242561,
+      "mtime": 1797224242561
+    },
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_3_reviewer_types_of_substances.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797224485671,
+      "mtime": 1797224485671
     }
   },
   "showHidden": false,
