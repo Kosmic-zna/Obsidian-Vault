@@ -1800,6 +1800,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "chm015_general_chemistry_lesson_4_reviewer_chemical_nomenclature.md",
         "chm015_general_chemistry_lesson_3_reviewer_types_of_substances.md",
         "chm015_general_chemistry_lesson_2_reviewer_components_of_matter.md",
         "chm015_general_chemistry_lesson_1_reviewer.md",
@@ -1914,7 +1915,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797224485671,
-      "mtime": 1797224485671
+      "mtime": 1797224664645
+    },
+    "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer_chemical_nomenclature.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797226013764,
+      "mtime": 1797226013764
     }
   },
   "showHidden": false,

@@ -44,6 +44,7 @@
   <text x="414" y="189" fill="#fbbf24" font-size="12" font-weight="bold">Heterogeneous</text>
   <text x="414" y="202" fill="currentColor" opacity="0.75" font-size="10">Non-uniform phases (Oil &amp; water, milk, soil)</text>
 </svg>
+
 ### 🔹 Pure Substances
 
 * ⤷ **Pure Substance**: [[#^def-matter|Matter]] possessing an ==invariant (fixed) chemical composition== and distinct, reproducible physical and chemical properties. ^def-pure-substance
