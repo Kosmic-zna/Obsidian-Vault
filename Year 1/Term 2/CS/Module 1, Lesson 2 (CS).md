@@ -60,16 +60,26 @@
   - ↳ **Venn Diagram** *(Ebook §1.2)*: A visual diagram named after logician John Venn using closed curves inside a rectangle ($U$) to represent sets, containment, and overlap. ^def-venn-diagram
 - ⤷ **Proper Subset ($A \subset B$)**: Set $A$ is a [[#^def-subset|subset]] of $B$, AND $B$ contains at least one extra element not found in $A$ ($A \subseteq B$ and $A \neq B$). ^def-proper-subset
 
-<svg viewBox="0 0 360 190" width="360" xmlns="http://www.w3.org/2000/svg" style="display: block; margin: 12px 0; font-family: sans-serif;">
-  <rect x="6" y="6" width="348" height="178" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="2" />
-  <text x="20" y="28" fill="currentColor" opacity="0.7" font-size="13" font-weight="bold">U</text>
-  <ellipse cx="180" cy="98" rx="135" ry="68" fill="#3b82f6" fill-opacity="0.14" stroke="#60a5fa" stroke-width="2" />
-  <text x="275" y="54" fill="#60a5fa" font-size="14" font-weight="bold">B</text>
-  <circle cx="145" cy="100" r="44" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="2" />
-  <text x="145" y="105" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">A</text>
-  <circle cx="242" cy="104" r="4" fill="#f87171" />
-  <text x="252" y="108" fill="#f87171" font-size="13" font-weight="bold">x ∈ B, x ∉ A</text>
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+  <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">PROPER SUBSET CONTAINMENT (A ⊂ B INSIDE UNIVERSAL SET U)</text>
+  <rect x="24" y="42" width="350" height="142" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.6" />
+  <text x="38" y="62" fill="currentColor" opacity="0.75" font-size="13" font-weight="bold">U</text>
+  <ellipse cx="204" cy="115" rx="142" ry="56" fill="#14b8a6" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="2" />
+  <text x="316" y="76" fill="#2dd4bf" font-size="14" font-weight="bold">B</text>
+  <circle cx="164" cy="115" r="40" fill="#f59e0b" fill-opacity="0.24" stroke="#fbbf24" stroke-width="2" />
+  <text x="164" y="120" fill="#fbbf24" font-size="15" font-weight="bold" text-anchor="middle">A</text>
+  <circle cx="272" cy="118" r="4.5" fill="#f87171" />
+  <text x="282" y="122" fill="#f87171" font-size="12.5" font-weight="bold">x ∈ B, x ∉ A</text>
+  <rect x="392" y="42" width="224" height="142" rx="8" fill="#3b82f6" fill-opacity="0.08" stroke="#60a5fa" stroke-width="1.5" />
+  <text x="504" y="68" fill="#60a5fa" font-size="12.5" font-weight="bold" text-anchor="middle">Two Conditions for A ⊂ B</text>
+  <text x="504" y="96" fill="#34d399" font-size="11.5" font-weight="bold" text-anchor="middle">1. Every item in A is in B</text>
+  <text x="504" y="114" fill="currentColor" opacity="0.8" font-size="11" text-anchor="middle">(A ⊆ B holds)</text>
+  <text x="504" y="142" fill="#f87171" font-size="11.5" font-weight="bold" text-anchor="middle">2. B has ≥ 1 extra item</text>
+  <text x="504" y="160" fill="currentColor" opacity="0.8" font-size="11" text-anchor="middle">(A ≠ B guaranteed)</text>
 </svg>
+
+*Venn diagram illustrating proper subset containment ($A \subset B$) where $A$ sits entirely inside $B$ and $B$ contains at least one extra element outside $A$. Adapted from Discrete Structures [CO1] Topic 2: Sets, Slide 4*
 
 ### 🔹 Proof Strategies for Subsets & Equality *(Ebook §1.2)*
 
@@ -101,6 +111,32 @@ $$\lvert \mathcal{P}(A) \rvert = 2^n \qquad \text{and} \qquad \text{Proper Subse
 ### 🔹 Master Set Operations Reference
 
 Let $U = \{1, 2, 3, 4, 5, 6, 7\}$, $A = \{1, 2, 3, 4\}$, and $B = \{3, 4, 5, 6\}$.
+
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+  <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">SET OPERATIONS IN ACTION: U = {1, 2, 3, 4, 5, 6, 7}</text>
+  <rect x="20" y="42" width="330" height="136" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="34" y="60" fill="currentColor" opacity="0.7" font-size="11.5" font-weight="bold">U</text>
+  <circle cx="148" cy="112" r="52" fill="#3b82f6" fill-opacity="0.16" stroke="#60a5fa" stroke-width="2" />
+  <circle cx="222" cy="112" r="52" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-width="2" />
+  <text x="108" y="62" fill="#60a5fa" font-size="13" font-weight="bold">A</text>
+  <text x="256" y="62" fill="#34d399" font-size="13" font-weight="bold">B</text>
+  <text x="122" y="108" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+  <text x="122" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+  <text x="185" y="108" fill="#fbbf24" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+  <text x="185" y="126" fill="#fbbf24" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+  <text x="248" y="108" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+  <text x="248" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">6</text>
+  <text x="326" y="166" fill="#f87171" font-size="13" font-weight="bold">7</text>
+  <rect x="366" y="42" width="254" height="136" rx="8" fill="#3b82f6" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.4" />
+  <text x="380" y="64" fill="#60a5fa" font-size="11.5" font-weight="bold">A ∪ B = {1, 2, 3, 4, 5, 6}</text>
+  <text x="380" y="86" fill="#fbbf24" font-size="11.5" font-weight="bold">A ∩ B = {3, 4}</text>
+  <text x="380" y="108" fill="#34d399" font-size="11.5" font-weight="bold">A − B = {1, 2}  |  B − A = {5, 6}</text>
+  <text x="380" y="130" fill="#f87171" font-size="11.5" font-weight="bold">A' = {5, 6, 7}</text>
+  <text x="380" y="152" fill="#c084fc" font-size="11.5" font-weight="bold">A ⊕ B = {1, 2, 5, 6}</text>
+</svg>
+
+*Worked Venn partition showing union, intersection, set difference, complement, and symmetric difference for $A = \{1, 2, 3, 4\}$ and $B = \{3, 4, 5, 6\}$ inside $U = \{1, 2, 3, 4, 5, 6, 7\}$. Adapted from Discrete Structures [CO1] Topic 2: Sets, Slides 5–6*
 
 | Operation | Symbol | Formal Definition | Worked Result ($A, B$ above) | Logic Bridge |
 | :--- | :---: | :--- | :--- | :---: |
@@ -214,6 +250,30 @@ $$
 
 - ⤷ **AI Classifier Evaluation (Confusion Matrix Set Regions)**: Every prediction made by a binary classifier (such as a spam filter comparing Actual Spam $A$ against AI Predicted Spam $P$) lands in one of four mutually exclusive set regions: ^ref-confusion-matrix
 
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+  <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">AI CLASSIFIER CONFUSION MATRIX AS SET REGIONS</text>
+  <rect x="20" y="42" width="320" height="142" rx="8" fill="#a855f7" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="34" y="60" fill="#c084fc" font-size="11" font-weight="bold">TN: (A ∪ P)'</text>
+  <circle cx="144" cy="114" r="54" fill="#14b8a6" fill-opacity="0.22" stroke="#2dd4bf" stroke-width="2" />
+  <circle cx="218" cy="114" r="54" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2" />
+  <text x="92" y="64" fill="#2dd4bf" font-size="11.5" font-weight="bold">Actual (A)</text>
+  <text x="218" y="64" fill="#fbbf24" font-size="11.5" font-weight="bold">Predicted (P)</text>
+  <text x="115" y="112" fill="#2dd4bf" font-size="12" font-weight="bold" text-anchor="middle">FN</text>
+  <text x="115" y="126" fill="currentColor" opacity="0.85" font-size="10" text-anchor="middle">A − P</text>
+  <text x="181" y="112" fill="#34d399" font-size="12.5" font-weight="bold" text-anchor="middle">TP</text>
+  <text x="181" y="126" fill="currentColor" opacity="0.9" font-size="10" text-anchor="middle">A ∩ P</text>
+  <text x="247" y="112" fill="#fbbf24" font-size="12" font-weight="bold" text-anchor="middle">FP</text>
+  <text x="247" y="126" fill="currentColor" opacity="0.85" font-size="10" text-anchor="middle">P − A</text>
+  <rect x="356" y="42" width="264" height="142" rx="8" fill="#3b82f6" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.4" />
+  <text x="370" y="66" fill="#34d399" font-size="11.5" font-weight="bold">TP (A ∩ P): Spam caught</text>
+  <text x="370" y="94" fill="#2dd4bf" font-size="11.5" font-weight="bold">FN (A − P): Spam missed (Type II)</text>
+  <text x="370" y="122" fill="#fbbf24" font-size="11.5" font-weight="bold">FP (P − A): False alarm (Type I)</text>
+  <text x="370" y="150" fill="#c084fc" font-size="11.5" font-weight="bold">TN (A ∪ P)': Safe email delivered</text>
+</svg>
+
+*Four mutually exclusive binary classifier evaluation regions mapped onto Actual ($A$) and Predicted ($P$) set circles. Adapted from Discrete Structures [CO1] Topic 2: Sets, Slide 11*
+
 | Metric | Set Region | Plain-English Meaning |
 | :--- | :---: | :--- |
 | **True Positives (TP)** | $A \cap P$ | Actual spam correctly caught by the filter. |
@@ -303,7 +363,7 @@ $$
 > 3. $(A \cup B \cup C)'$
 
 > [!check]- ✅ Answer & Solution (Boardwork 4)
-> <svg viewBox="0 0 660 220" width="660" xmlns="http://www.w3.org/2000/svg" style="display: block; margin: 12px 0; font-family: sans-serif;">
+> <svg viewBox="0 0 660 220" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
 >   <defs>
 >     <clipPath id="bw4-cA"><circle cx="88" cy="78" r="44" /></clipPath>
 >     <clipPath id="bw4-cB"><circle cx="132" cy="78" r="44" /></clipPath>
@@ -400,7 +460,7 @@ $$
 > - **Fruit ($F$) only**: $30 - (7 + 5 + 5) = \mathbf{13}$
 > - **Outside / Skipped dessert ($(I \cup C \cup F)'$)**: $100 - (23 + 18 + 13 + 10 + 7 + 5 + 5) = 100 - 81 = \mathbf{19}$
 >
-> <svg viewBox="0 0 380 260" width="380" xmlns="http://www.w3.org/2000/svg" style="display: block; margin: 12px 0; font-family: sans-serif;">
+> <svg viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
 >   <rect x="6" y="6" width="368" height="248" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="2" />
 >   <text x="20" y="28" fill="currentColor" opacity="0.75" font-size="13" font-weight="bold">U = 100</text>
 >   <circle cx="155" cy="105" r="64" fill="#3b82f6" fill-opacity="0.14" stroke="#60a5fa" stroke-width="2" />
@@ -517,6 +577,26 @@ $$
 > 3. If the safety threshold requires $\text{IoU} \ge 0.50$, does this detection pass?
 
 > [!check]- ✅ Answer & Solution (Seatwork 11)
+> <svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+>   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+>   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">INTERSECTION OVER UNION (IoU) BOUNDING BOX AUDIT</text>
+>   <rect x="44" y="46" width="160" height="106" rx="4" fill="#14b8a6" fill-opacity="0.22" stroke="#2dd4bf" stroke-width="2" />
+>   <text x="108" y="68" fill="#2dd4bf" font-size="11.5" font-weight="bold" text-anchor="middle">Actual Box (A)</text>
+>   <text x="108" y="84" fill="currentColor" opacity="0.85" font-size="10.5" text-anchor="middle">|A| = 150</text>
+>   <rect x="134" y="82" width="176" height="94" rx="4" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2" />
+>   <text x="256" y="142" fill="#fbbf24" font-size="11.5" font-weight="bold" text-anchor="middle">Predicted (P)</text>
+>   <text x="256" y="158" fill="currentColor" opacity="0.85" font-size="10.5" text-anchor="middle">|P| = 170</text>
+>   <rect x="134" y="82" width="70" height="70" fill="#10b981" fill-opacity="0.32" stroke="#34d399" stroke-width="1.8" stroke-dasharray="3 2" />
+>   <text x="169" y="114" fill="#34d399" font-size="11.5" font-weight="bold" text-anchor="middle">|A ∩ P|</text>
+>   <text x="169" y="129" fill="currentColor" font-size="11" font-weight="bold" text-anchor="middle">= 90</text>
+>   <rect x="342" y="46" width="278" height="130" rx="8" fill="#3b82f6" fill-opacity="0.08" stroke="#60a5fa" stroke-width="1.5" />
+>   <text x="481" y="72" fill="#60a5fa" font-size="12" font-weight="bold" text-anchor="middle">Combined Union Area |A ∪ P|</text>
+>   <text x="481" y="92" fill="currentColor" font-size="11.5" text-anchor="middle">150 + 170 − 90 = 230 grid squares</text>
+>   <line x1="362" y1="106" x2="600" y2="106" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.2" />
+>   <text x="481" y="130" fill="#fbbf24" font-size="13" font-weight="bold" text-anchor="middle">IoU = 90 / 230 ≈ 0.391 (39.1%)</text>
+>   <text x="481" y="154" fill="#f87171" font-size="11.5" font-weight="bold" text-anchor="middle">Fails Safety Threshold (0.391 &lt; 0.50)</text>
+> </svg>
+>
 > 1. **Combined Area**: $\lvert A \cup P \rvert = 150 + 170 - 90 = \mathbf{230}$ grid squares (by [[#^formula-pie-2|PIE]]).
 > 2. **[[#^formula-iou|IoU]] Score**: $\text{IoU} = \frac{90}{230} = \frac{9}{23} \approx \mathbf{0.391}$ ($39.1\%$).
 > 3. **Safety Pass Check**: **No, it fails** ($0.391 < 0.50$).

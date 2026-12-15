@@ -83,6 +83,29 @@
 - ⤷ **Inverse ($\neg A \rightarrow \neg B$)**: Negates both $A$ and $B$. ==NOT equivalent== to the original (it is equivalent to the [[#^def-converse|converse]]). ^def-inverse
 - ⤷ **Contrapositive ($\neg B \rightarrow \neg A$)**: Swaps AND negates both. ==ALWAYS logically equivalent== to the original. ^def-contrapositive
 
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+  <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CONDITIONAL TRANSFORMATIONS &amp; LOGICAL EQUIVALENCE SQUARE</text>
+  <rect x="32" y="44" width="230" height="54" rx="8" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-width="1.8" />
+  <text x="147" y="67" fill="#34d399" font-size="13.5" font-weight="bold" text-anchor="middle">Original:  A → B</text>
+  <text x="147" y="85" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">A is sufficient for B</text>
+  <rect x="378" y="44" width="230" height="54" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1.6" />
+  <text x="493" y="67" fill="#fbbf24" font-size="13.5" font-weight="bold" text-anchor="middle">Converse:  B → A</text>
+  <text x="493" y="85" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">Swaps antecedent &amp; consequent</text>
+  <rect x="32" y="134" width="230" height="54" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1.6" />
+  <text x="147" y="157" fill="#fbbf24" font-size="13.5" font-weight="bold" text-anchor="middle">Inverse:  ¬A → ¬B</text>
+  <text x="147" y="175" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">Negates both sides</text>
+  <rect x="378" y="134" width="230" height="54" rx="8" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-width="1.8" />
+  <text x="493" y="157" fill="#34d399" font-size="13.5" font-weight="bold" text-anchor="middle">Contrapositive:  ¬B → ¬A</text>
+  <text x="493" y="175" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">Swaps AND negates both</text>
+  <line x1="262" y1="88" x2="378" y2="144" stroke="#34d399" stroke-width="2" />
+  <line x1="262" y1="144" x2="378" y2="88" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3" />
+  <rect x="276" y="103" width="88" height="22" rx="4" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="1.2" />
+  <text x="320" y="118" fill="#34d399" font-size="10.5" font-weight="bold" text-anchor="middle">≡ Equivalent</text>
+</svg>
+
+*Logical equivalence pairs among the four conditional transformations: Original ≡ Contrapositive (solid green) and Converse ≡ Inverse (dashed amber). Adapted from Discrete Structures [CO1] Lecture 1 & Hein §6.1*
+
 ---
 
 ### 🔹 Biconditional Statements ($P \leftrightarrow Q$)
@@ -135,6 +158,35 @@
   - ↳ **AND Gate ($x \cdot y$)**: Outputs $1$ only when both inputs are $1$.
   - ↳ **OR Gate ($x + y$)**: Outputs $1$ if at least one input is $1$.
   - ↳ **NOT Gate ($\overline{x}$)**: Inverts a single binary signal ($0 \leftrightarrow 1$).
+
+<svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+  <rect x="6" y="6" width="628" height="153" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">ELEMENTARY DIGITAL LOGIC GATES (AND, OR, NOT)</text>
+  <rect x="20" y="42" width="188" height="104" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
+  <text x="114" y="60" fill="#60a5fa" font-size="11.5" font-weight="bold" text-anchor="middle">AND Gate (x · y)</text>
+  <line x1="48" y1="82" x2="80" y2="82" stroke="currentColor" stroke-width="1.8" />
+  <line x1="48" y1="106" x2="80" y2="106" stroke="currentColor" stroke-width="1.8" />
+  <path d="M 80 72 L 106 72 A 22 22 0 0 1 106 116 L 80 116 Z" fill="#3b82f6" fill-opacity="0.25" stroke="#60a5fa" stroke-width="2" />
+  <line x1="128" y1="94" x2="162" y2="94" stroke="currentColor" stroke-width="1.8" />
+  <text x="114" y="136" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">1 only when both = 1</text>
+  <rect x="226" y="42" width="188" height="104" rx="8" fill="#10b981" fill-opacity="0.1" stroke="#34d399" stroke-width="1.5" />
+  <text x="320" y="60" fill="#34d399" font-size="11.5" font-weight="bold" text-anchor="middle">OR Gate (x + y)</text>
+  <line x1="254" y1="82" x2="290" y2="82" stroke="currentColor" stroke-width="1.8" />
+  <line x1="254" y1="106" x2="290" y2="106" stroke="currentColor" stroke-width="1.8" />
+  <path d="M 284 72 Q 314 72 338 94 Q 314 116 284 116 Q 296 94 284 72 Z" fill="#10b981" fill-opacity="0.25" stroke="#34d399" stroke-width="2" />
+  <line x1="338" y1="94" x2="372" y2="94" stroke="currentColor" stroke-width="1.8" />
+  <text x="320" y="136" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">1 if at least one = 1</text>
+  <rect x="432" y="42" width="188" height="104" rx="8" fill="#a855f7" fill-opacity="0.1" stroke="#c084fc" stroke-width="1.5" />
+  <text x="526" y="60" fill="#c084fc" font-size="11.5" font-weight="bold" text-anchor="middle">NOT Gate (x̄)</text>
+  <line x1="464" y1="94" x2="496" y2="94" stroke="currentColor" stroke-width="1.8" />
+  <polygon points="496,74 496,114 534,94" fill="#a855f7" fill-opacity="0.25" stroke="#c084fc" stroke-width="2" />
+  <circle cx="539" cy="94" r="4.5" fill="none" stroke="#c084fc" stroke-width="2" />
+  <line x1="544" y1="94" x2="576" y2="94" stroke="currentColor" stroke-width="1.8" />
+  <text x="526" y="136" fill="currentColor" opacity="0.8" font-size="10.5" text-anchor="middle">Inverts signal (0 ↔ 1)</text>
+</svg>
+
+*Standard IEEE logic gate symbols and input-output truth rules for AND, OR, and NOT gates. Adapted from Discrete Structures [CO1] Lecture 1 & Hein §9.2*
+
 - ⤷ **Adequate (Functionally Complete) Sets of Connectives** *(Ebook §6.2)*: A set of connectives/gates capable of expressing **every** possible truth function. Examples include: ^def-functional-completeness
   - ↳ **3-element**: $\{\text{AND, OR, NOT}\}$
   - ↳ **2-element**: $\{\neg, \vee\}$, $\{\neg, \wedge\}$, $\{\neg, \rightarrow\}$
@@ -453,777 +505,33 @@
 
 > [!check]- ✅ Reveal Answer & Intuitive Walkthrough
 > - **Gate Inventory**: $2$ NOT gates, $2$ AND gates, $1$ OR gate (see [[#^def-logic-gate|Logic Gates]]):
-> ```text
-> x ────┬───────────────[ AND ]───┐
->       │              ┌──┘       │
->       └──[ NOT ]──┐  │          ├───[ OR ]───> F(x,y)
->                   │  │       ┌──┘
-> y ────┬──[ NOT ]──┼──┘       │
->       │           │          │
->       └───────────┴───[ AND ]┘
-> ```
+> <svg viewBox="0 0 600 185" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 12px auto; font-family: sans-serif;">
+>   <rect x="6" y="6" width="588" height="173" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
+>   <text x="36" y="48" fill="#60a5fa" font-size="14" font-weight="bold">x</text>
+>   <text x="36" y="138" fill="#34d399" font-size="14" font-weight="bold">y</text>
+>   <line x1="52" y1="43" x2="310" y2="43" stroke="#60a5fa" stroke-width="1.8" />
+>   <circle cx="96" cy="43" r="3.5" fill="#60a5fa" />
+>   <path d="M 96 43 L 96 112 L 136 112" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+>   <polygon points="136,100 136,124 164,112" fill="#a855f7" fill-opacity="0.25" stroke="#c084fc" stroke-width="1.8" />
+>   <circle cx="168" cy="112" r="3.5" fill="none" stroke="#c084fc" stroke-width="1.8" />
+>   <line x1="172" y1="112" x2="310" y2="112" stroke="#c084fc" stroke-width="1.8" />
+>   <line x1="52" y1="133" x2="310" y2="133" stroke="#34d399" stroke-width="1.8" />
+>   <circle cx="116" cy="133" r="3.5" fill="#34d399" />
+>   <path d="M 116 133 L 116 64 L 186 64" fill="none" stroke="#34d399" stroke-width="1.8" />
+>   <polygon points="186,52 186,76 214,64" fill="#a855f7" fill-opacity="0.25" stroke="#c084fc" stroke-width="1.8" />
+>   <circle cx="218" cy="64" r="3.5" fill="none" stroke="#c084fc" stroke-width="1.8" />
+>   <line x1="222" y1="64" x2="310" y2="64" stroke="#c084fc" stroke-width="1.8" />
+>   <path d="M 310 35 L 336 35 A 19 19 0 0 1 336 73 L 310 73 Z" fill="#3b82f6" fill-opacity="0.22" stroke="#60a5fa" stroke-width="1.8" />
+>   <text x="328" y="58" fill="currentColor" font-size="10" font-weight="bold" text-anchor="middle">AND</text>
+>   <path d="M 310 104 L 336 104 A 19 19 0 0 1 336 142 L 310 142 Z" fill="#3b82f6" fill-opacity="0.22" stroke="#60a5fa" stroke-width="1.8" />
+>   <text x="328" y="127" fill="currentColor" font-size="10" font-weight="bold" text-anchor="middle">AND</text>
+>   <path d="M 355 54 L 395 54 L 395 78 L 430 78" fill="none" stroke="currentColor" stroke-width="1.8" />
+>   <path d="M 355 123 L 395 123 L 395 98 L 430 98" fill="none" stroke="currentColor" stroke-width="1.8" />
+>   <path d="M 424 68 Q 454 68 476 88 Q 454 108 424 108 Q 436 88 424 68 Z" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="1.8" />
+>   <text x="450" y="92" fill="currentColor" font-size="10" font-weight="bold" text-anchor="middle">OR</text>
+>   <line x1="476" y1="88" x2="512" y2="88" stroke="#fbbf24" stroke-width="2" />
+>   <text x="520" y="93" fill="#fbbf24" font-size="13" font-weight="bold">F(x,y)</text>
+> </svg>
 
 ---
-# 🏛️ Discrete Structures [CO1] — Lesson 2: Set Theory, Matrices, & AI Applications
-
-## 📦 1. Foundations & Set Notation
-
-> [!bug] 🚨 Lecture Material Discrepancy
-> 
-> Several slides in the lecture deck drop Unicode mathematical symbols during export (rendering `b V` instead of $b \notin V$, `( )` instead of $\emptyset$, and `A B` instead of $A \cap B$), and Boardwork 3 writes symmetric difference as $A + B$ rather than the standard $A \oplus B$. Use standard symbols ($\notin, \emptyset, \cap, \oplus$) in written proofs and exams unless an instructor explicitly specifies otherwise.
-> 
->   
-
-- ⤷ **Set**: A ==well-defined collection of distinct, unordered objects== where duplicates and sequence carry no significance. ^def-set
-    
-    - ↳ **Element (Member)**: An individual object belonging to a set, denoted $x \in A$ ("$x$ is an element of $A$") or $x \notin A$ ("$x$ is not an element of $A$").
-        
-    - ↳ **Singleton Set**: A set containing ==exactly one element==, such as $\{a\}$ or $\{\emptyset\}$.
-        
-    - ↳ **Set Equality ($A = B$)**: Two sets are equal if and only if they contain ==the exact same distinct elements== ($A \subseteq B$ and $B \subseteq A$), regardless of listing order or repetition.
-        
-    
-    > → _Example_: $\{1, 2, 3\} = \{3, 1, 2\} = \{1, 2, 2, 3\}$ all represent the exact same set of three elements.
-    
-
-📊 `set`: _an unordered bag of unique items where only membership—never order or duplicates—matters_
-
-  
-
-## ✍️ Methods of Representing Sets
-
-|**Representation Form**|**Formal Structure**|**Worked Example**|**Best Used When**|
-|---|---|---|---|
-|**Roster (Listing) Form**|Lists every distinct element explicitly inside curly braces $\{ \dots \}$|$V = \{a, e, i, o, u\}$|The set is ==small and finite==.|
-|**Set-Builder Form**|Specifies a ==defining rule or predicate== $P(x)$ that elements must satisfy: $\{x \mid P(x)\}$|$E = \{x \mid x \text{ is an even integer}\}$|The set is ==large, infinite, or pattern-driven==.|
-
-## 🌐 Special & Standard Number Sets
-
-- ⤷ **Empty Set (Null Set)**: The unique set containing ==zero elements==, denoted $\emptyset$ or $\{\}$. ^def-empty-set
-    
-- ⤷ **Universal Set ($U$)**: The overarching domain containing ==every object under consideration== for a given problem. ^def-universal-set
-    
-- ⤷ **Standard Number Domains**:
-    
-    - ↳ **Natural Numbers ($\mathbb{N}$)**: $\{0, 1, 2, 3, \dots\}$ _(in discrete mathematics and computer science, $0$ is included in $\mathbb{N}$)_.
-        
-    - ↳ **Integers ($\mathbb{Z}$)**: $\{\dots, -2, -1, 0, 1, 2, \dots\}$.
-        
-    - ↳ **Rational Numbers ($\mathbb{Q}$)**: All fractions $\frac{p}{q}$ where $p, q \in \mathbb{Z}$ and $q \neq 0$.
-        
-    - ↳ **Real Numbers ($\mathbb{R}$)**: All rational and irrational numbers along the continuous number line.
-        
-
-> [!warning] ⚠️ Exam Trap: $\emptyset$ vs. $\{\emptyset\}$
-> 
-> The empty set $\emptyset$ has **$0$ elements** (an empty box). By contrast, $\{\emptyset\}$ is a singleton set containing **$1$ element** (a box holding an empty box inside it). Never treat them as identical.
-> 
->   
-
-> [!info] 📖 Textbook Note: Why "Well-Defined" Matters (Russell's Paradox & Multisets)
-> 
->   
-> 
-> - **Russell's Paradox**: Unrestricted self-reference—such as defining $T = \{A \mid A \notin A\}$ (the set of all sets that do not contain themselves)—creates a logical contradiction ($T \in T \iff T \notin T$). Requiring sets to be _well-defined_ prevents paradoxes.
->     
-> - **Bags (Multisets)**: Unlike standard sets, a **bag** (denoted with square brackets, e.g., $[2, 2, 3]$) ==permits repeated elements== while still ignoring order, making it useful for prime factorisations such as $p(12) = [2, 2, 3]$.
->     
-
-#### 🪆 2. Subsets & Power Sets
-
-- ⤷ **Subset ($A \subseteq B$)**: Set $A$ is a subset of $B$ if ==every single element in $A$ is also inside $B$== ($\forall x (x \in A \rightarrow x \in B)$). ^def-subset
-    
-    - ↳ **Universal Empty Subset Axiom**: The [[#^def-empty-set|empty set]] is vacuously a subset of every set ($\emptyset \subseteq A$), because there is no element inside $\emptyset$ that could possibly violate the condition.
-        
-    - ↳ **Reflexive Subset Property**: Every set is a subset of itself ($A \subseteq A$).
-        
-    - ↳ **Double-Inclusion Proof Strategy**: To prove two sets are equal ($A = B$), prove both $A \subseteq B$ and $B \subseteq A$.
-        
-- ⤷ **Proper Subset ($A \subset B$)**: Set $A$ is a subset of $B$, AND ==$B$ contains at least one extra element== not found in $A$ ($A \subseteq B$ and $A \neq B$). ^def-proper-subset
-    
-
-
-
-- ⤷ **Power Set ($\mathcal{P}(A)$)**: The ==collection of all possible subsets== of set $A$. ^def-power-set
-    
-
-$$\lvert \mathcal{P}(A) \rvert = 2^n \qquad \text{and} \qquad \text{Proper Subsets} = 2^n - 1$$
-
-^formula-powerset
-
-  
-
-> → _Example_: Given $A = \{1, 2\}$ ($n = 2$), its power set contains $2^2 = 4$ subsets: $\mathcal{P}(A) = \{\emptyset, \{1\}, \{2\}, \{1, 2\}\}$. Subtracting $A$ itself leaves $2^2 - 1 = 3$ proper subsets.
-> 
->   
-
-> [!tip] 💡 Intuition: The Binary Light-Switch Model
-> 
-> To build a subset of an $n$-element set, walk down the list of items and flip a switch for each: **Include ($1$)** or **Exclude ($0$)**. With $2$ choices per item across $n$ items, there are $2 \times 2 \times \dots \times 2 = 2^n$ possible subsets.
-> 
->   
-
-#### ⚙️ 3. Set Operations & Laws
-
-Let $U = \{1, 2, 3, 4, 5, 6, 7\}$, $A = \{1, 2, 3, 4\}$, and $B = \{3, 4, 5, 6\}$.
-
-  
-
-|**Operation**|**Symbol**|**Formal Definition**|**Worked Result (A,B above)**|**Logic Bridge**|
-|---|---|---|---|---|
-|**Union**|$A \cup B$|$\{x \mid x \in A \text{ or } x \in B\}$ (all items combined)|$\{1, 2, 3, 4, 5, 6\}$|Inclusive **OR** ($\vee$)|
-|**Intersection**|$A \cap B$|$\{x \mid x \in A \text{ and } x \in B\}$ (shared overlap only)|$\{3, 4\}$|Strict **AND** ($\wedge$)|
-|**Difference**|$A - B$|$\{x \mid x \in A \text{ and } x \notin B\}$ ($A$ without $B$)|$\{1, 2\}$ _(while $B - A = \{5, 6\}$)_|$A \wedge \neg B$|
-|**Complement**|$A'$ or $\overline{A}$|$\{x \in U \mid x \notin A\}$ (everything outside $A$)|$\{5, 6, 7\}$|Negation **NOT** ($\neg$)|
-|**Symmetric Difference**|$A \oplus B$|$(A - B) \cup (B - A)$ (in one set only, not both)|$\{1, 2, 5, 6\}$|Exclusive **XOR** ($\oplus$)|
-
-- ⤷ **Union ($A \cup B$)**: Combines every distinct element belonging to ==either $A$, $B$, or both==. ^def-union
-    
-- ⤷ **Intersection ($A \cap B$)**: Extracts only the elements ==shared simultaneously by both $A$ and $B$==. ^def-intersection
-    
-- ⤷ **Disjoint Sets**: Two sets with ==zero elements in common== ($A \cap B = \emptyset$). ^def-disjoint
-    
-
-> [!info] 📖 Fundamental Set Identities (Boolean Algebra Bridge)
-> 
-> Set operations obey the exact same algebraic laws as propositional logic (replacing $\cup \leftrightarrow \vee$, $\cap \leftrightarrow \wedge$, $' \leftrightarrow \neg$, $U \leftrightarrow \mathbf{T}$, and $\emptyset \leftrightarrow \mathbf{F}$):
-> 
->   
-> 
-> - **Identity Laws**: $A \cup \emptyset = A$ and $A \cap U = A$
->     
-> - **Domination Laws**: $A \cup U = U$ and $A \cap \emptyset = \emptyset$
->     
-> - **Idempotent & Double Complement**: $A \cup A = A$, $A \cap A = A$, and $(A')' = A$
->     
-> - **Absorption Laws**: $A \cap (A \cup B) = A$ and $A \cup (A \cap B) = A$
->     
-> - **Distributive Laws**: $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ and $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$
->     
-> - **De Morgan's Laws**: $(A \cup B)' = A' \cap B'$ and $(A \cap B)' = A' \cup B'$
->     
-
-#### 🔢 4. Cardinality & Counting Principles
-
-- ⤷ **Cardinality ($\lvert S \rvert$)**: The ==number of distinct elements== inside a finite set $S$. ^def-cardinality
-    
-- ⤷ **Principle of Inclusion-Exclusion (PIE)**: Prevents ==double-counting overlapping elements== when merging sets.
-    
-
-$$\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$$
-
-^formula-pie-2
-
-  
-
-$$\lvert A \cup B \cup C \rvert = \lvert A \rvert + \lvert B \rvert + \lvert C \rvert - \lvert A \cap B \rvert - \lvert A \cap C \rvert - \lvert B \cap C \rvert + \lvert A \cap B \cap C \rvert$$
-
-^formula-pie-3
-
-  
-
-- ⤷ **Minimum Overlap Inequality**: Because $\lvert A \cup B \rvert \le \lvert U \rvert$, rearranging PIE yields a lower bound on shared elements: $\lvert A \cap B \rvert \ge \lvert A \rvert + \lvert B \rvert - \lvert U \rvert$.
-    
-- ⤷ **Set Difference Cardinality Rule**: Counts elements exclusive to $A$ by subtracting the overlap:
-    
-
-$$\lvert A - B \rvert = \lvert A \rvert - \lvert A \cap B \rvert$$
-
-^formula-diff-card
-
-  
-
-- ⤷ **Infinite Set Cardinalities**:
-    
-    - ↳ **Countably Infinite**: Sets such as $\mathbb{N}$, $\mathbb{Z}$, and $\mathbb{Q}$ whose elements ==can be listed one-by-one== in a bijection with $\mathbb{N}$.
-        
-    - ↳ **Uncountably Infinite**: Sets such as $\mathbb{R}$ and $\mathcal{P}(\mathbb{N})$ that are ==too dense to list one-by-one== (proven via Cantor's diagonalisation).
-        
-
-> [!example] 🧪 Worked Example: Club Survey
-> 
-> In a class, $18$ students play Basketball ($\lvert B \rvert = 18$), $14$ play Volleyball ($\lvert V \rvert = 14$), and $5$ play both ($\lvert B \cap V \rvert = 5$).
-> 
->   
-> 
-> - **Total playing either sport**: $\lvert B \cup V \rvert = 18 + 14 - 5 = \mathbf{27}$
->     
-> - **Basketball only**: $\lvert B - V \rvert = 18 - 5 = \mathbf{13}$
->     
-
-#### 🧮 5. Matrices & Boolean Set-Membership Tables
-
-- ⤷ **Matrix**: A ==rectangular grid of numbers== arranged in $m$ horizontal rows and $n$ vertical columns (an $m \times n$ matrix). ^def-matrix
-    
-    - ↳ **Matrix Addition ($A + B$)**: Add corresponding entries at identical $(i, j)$ positions; ==requires identical dimensions== ($m \times n$).
-        
-    - ↳ **Matrix Multiplication ($AB$)**: Defined only when inner dimensions match ($A_{m \times k} \cdot B_{k \times n} = C_{m \times n}$). Each entry $c_{ij}$ is the ==dot product of Row $i$ of $A$ with Column $j$ of $B$==.
-        
-
-> [!warning] ⚠️ Exam Trap: Non-Commutativity of Matrices
-> 
-> Unlike standard numbers, matrix multiplication is **not commutative**: in general, **$AB \neq BA$**. Always preserve left-to-right multiplication order.
-> 
->   
-
-> [!example] 🧪 Worked Example: $2 \times 2$ Matrix Multiplication
-> 
-> Given $A = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$ and $B = \begin{bmatrix} 5 & 1 \\ 2 & 6 \end{bmatrix}$:
-> 
->   
-> 
-> - $\text{Row 1, Col 1} = 2(5) + 3(2) = 16$ | $\text{Row 1, Col 2} = 2(1) + 3(6) = 20$
->     
-> - $\text{Row 2, Col 1} = 1(5) + 4(2) = 13$ | $\text{Row 2, Col 2} = 1(1) + 4(6) = 25$
->     
-> 
-> $$AB = \begin{bmatrix} 16 & 20 \\ 13 & 25 \end{bmatrix}$$
-
-- ⤷ **Zero-One (Boolean) Set-Membership Matrix**: Represents subsets over a finite [[#^def-universal-set|universe]] $U$ by placing **$1$** if an element belongs to the set and **$0$** if it does not. ^def-boolean-matrix
-    
-    - ↳ **Union via Bitwise OR ($\vee$)**: Apply logical OR entry-by-entry across rows ($1 \vee 0 = 1$).
-        
-    - ↳ **Intersection via Bitwise AND ($\wedge$)**: Apply logical AND entry-by-entry across rows ($1 \wedge 0 = 0$).
-        
-
-#### 🚀 6. Computing, Databases, & AI/ML Applications
-
-##### 💻 Practical Software & Systems Engineering
-
-- ⤷ **Relational Databases & SQL**: Database tables act as sets of records; SQL `UNION`, `INTERSECT`, and `EXCEPT` execute [[#^def-union|$\cup$]], [[#^def-intersection|$\cap$]], and $-$ directly on query result sets.
-    
-- ⤷ **Search Engines**: Searching `"cats AND dogs"` retrieves the [[#^def-intersection|intersection]] ($C \cap D$) of inverted-index document sets matching each keyword.
-    
-- ⤷ **Access Control & App Permissions**: Role-based permissions merge allowed privileges via **union** ($\cup$) and strip restricted actions via **set difference** ($-$).
-    
-
-##### 🤖 Artificial Intelligence & Machine Learning
-
-- ⤷ **Disjoint Train/Test Splits**: Training data ($D_{\text{train}}$) and evaluation data ($D_{\text{test}}$) must be strictly [[#^def-disjoint|disjoint]] ($D_{\text{train}} \cap D_{\text{test}} = \emptyset$) to ==prevent data leakage== and ensure the model generalises rather than memorises answers.
-    
-- ⤷ **Recommendation Systems (Jaccard Similarity)**: Measures preference overlap between two users' item sets $A$ and $B$ on a $0$ to $1$ scale:
-    
-
-$$J(A, B) = \frac{\lvert A \cap B \rvert}{\lvert A \cup B \rvert}$$
-
-^formula-jaccard
-
-  
-
-> → _Example_: If User $A = \{\text{Inception, Avatar, Matrix, Dune}\}$ and User $B = \{\text{Avatar, Dune, Interstellar, Tenet}\}$, then $\lvert A \cap B \rvert = 2$ and $\lvert A \cup B \rvert = 6$, giving $J(A, B) = \frac{2}{6} = \frac{1}{3} \approx 33.3\%$.
-> 
->   
-
-- ⤷ **Computer Vision — Intersection over Union (IoU)**: Evaluates object-detection bounding boxes by dividing the overlapping area of the ground-truth box ($A$) and predicted box ($P$) by their combined area:
-    
-
-$$\text{IoU} = \frac{\lvert A \cap P \rvert}{\lvert A \cup P \rvert}$$
-
-^formula-iou
-
-  
-
-- ⤷ **AI Classifier Evaluation (Confusion Matrix Set Regions)**: Every prediction made by a binary classifier (such as a spam filter comparing Actual Spam $A$ against AI Predicted Spam $P$) lands in one of four mutually exclusive set regions:
-    
-
-|**Metric**|**Set Region**|**Plain-English Meaning**|
-|---|---|---|
-|**True Positives (TP)**|$A \cap P$|Actual spam ==correctly caught== by the filter.|
-|**False Negatives (FN)**|$A - P$|Actual spam ==missed== by the filter (Type II error).|
-|**False Positives (FP)**|$P - A$|Legitimate emails ==wrongly flagged== as spam (Type I error).|
-|**True Negatives (TN)**|$(A \cup P)'$|Legitimate emails ==safely delivered== to the inbox.|
-
-#### ✍️ 7. Worked Boardwork & Seatwork Compendium (1–12)
-
-> [!example] 📝 Boardwork 1: Translate Between Roster & Set-Builder Forms
-> 
-> **Part A — Write in Roster (List) Form:**
-> 
->   
-> 
-> - $A = \{x \mid x \text{ is a positive integer less than } 7\}$
->     
-> - $B = \{x \mid x \text{ is a distinct letter in "MATHEMATICS"}\}$
->     
-> - $C = \{x \mid x \text{ is a positive factor of } 18\}$
->     
-> 
-> **Part B — Write in Set-Builder Form:**
-> 
->   
-> 
-> - $D = \{2, 4, 6, 8, 10\}$
->     
-> - $E = \{1, 4, 9, 16, 25, 36\}$
->     
-> - $F = \{5, 10, 15, 20, 25, \dots\}$
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 1)
-> 
-> **Part A (Roster Form):**
-> 
->   
-> 
-> - $A = \{1, 2, 3, 4, 5, 6\}$ _(Note: $0$ is neither positive nor negative, so positive integers begin at $1$.)_
->     
-> - $B = \{\text{M}, \text{A}, \text{T}, \text{H}, \text{E}, \text{I}, \text{C}, \text{S}\}$ _(Duplicates $\text{M}, \text{A}, \text{T}$ are listed only once; $8$ distinct letters total.)_
->     
-> - $C = \{1, 2, 3, 6, 9, 18\}$
->     
-> 
-> **Part B (Set-Builder Form):**
-> 
->   
-> 
-> - $D = \{x \mid x \text{ is a positive even integer } \le 10\}$ _(or $\{2k \mid k \in \mathbb{Z}, 1 \le k \le 5\}$)_
->     
-> - $E = \{x \mid x = n^2 \text{ for } n \in \mathbb{Z}, 1 \le n \le 6\}$
->     
-> - $F = \{x \mid x = 5k \text{ for } k \in \mathbb{Z}^+\}$ _(all positive multiples of $5$)_
->     
-
-> [!example] 📝 Boardwork 2: Check Membership, Subsets & Power Sets
-> 
->   
-> 
-> 1. **True or False?** Let $S = \{2, 4, 6\}$. Decide if each statement is True or False:
->     
->     - $2 \in S$
->         
->     - $\{2\} \in S$
->         
->     - $\{2, 6\} \subseteq S$
->         
->     - $\emptyset \subseteq S$
->         
-> 2. **List All Subsets:** Write out the complete [[#^def-power-set|power set]] of $T = \{x, y, z\}$ and verify the count using $2^n$.
->     
-> 3. **Proper Subsets:** How many [[#^def-proper-subset|proper subsets]] does a set with $5$ elements have? Explain why.
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 2)
-> 
->   
-> 
-> 4. **Membership & Subset Checks ($S = \{2, 4, 6\}$):**
->     
->     - $2 \in S \rightarrow$ **True** ($2$ is an element inside $S$).
->         
->     - $\{2\} \in S \rightarrow$ **False** ($\{2\}$ is a _set_, not a raw number inside $S$; $\{2\} \subseteq S$ is true, whereas $\{2\} \in \mathcal{P}(S)$).
->         
->     - $\{2, 6\} \subseteq S \rightarrow$ **True** (every element in $\{2, 6\}$ belongs to $S$).
->         
->     - $\emptyset \subseteq S \rightarrow$ **True** (the empty set is a subset of every set).
->         
-> 5. **Power Set of $T = \{x, y, z\}$ ($n = 3$):**
->     
-> 
-> $$\mathcal{P}(T) = \{\emptyset, \{x\}, \{y\}, \{z\}, \{x, y\}, \{x, z\}, \{y, z\}, \{x, y, z\}\}$$
-> 
-> - **Verification**: $2^3 = \mathbf{8}$ subsets total.
->     
-> 
-> 3. **Proper Subsets for $n = 5$:**
->     
->     - Using [[#^formula-powerset|$2^n - 1$]]: $2^5 - 1 = 32 - 1 = \mathbf{31}$ proper subsets.
->         
->     - **Why**: Every set has $32$ total subsets, including the set itself ($A \subseteq A$), which must be excluded because a proper subset requires $B$ to have at least one extra element ($A \neq B$).
->         
-
-> [!example] 📝 Boardwork 3: Evaluate Set Operations
-> 
-> Let $U = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$, $A = \{1, 3, 5, 7, 9\}$, and $B = \{1, 2, 3, 4, 5\}$. Find:
-> 
->   
-> 
-> 4. $A \cup B$ and $A \cap B$
->     
-> 5. $A - B$ and $B - A$
->     
-> 6. $A'$ and $(A \cup B)'$
->     
-> 7. $A \oplus B$ _(written $A + B$ on the slide: items in $A$ or $B$, but not both)_
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 3)
-> 
->   
-> 
-> 8. $A \cup B = \mathbf{\{1, 2, 3, 4, 5, 7, 9\}}$ and $A \cap B = \mathbf{\{1, 3, 5\}}$
->     
-> 9. $A - B = \mathbf{\{7, 9\}}$ and $B - A = \mathbf{\{2, 4\}}$
->     
-> 10. $A' = \mathbf{\{2, 4, 6, 8, 10\}}$ and $(A \cup B)' = \mathbf{\{6, 8, 10\}}$
->     
-> 11. $A \oplus B = (A - B) \cup (B - A) = \mathbf{\{2, 4, 7, 9\}}$
->     
-
-> [!example] 📝 Boardwork 4: Draw & Shade Three-Set Venn Diagrams
-> 
-> Shade the region corresponding to each expression on a three-circle Venn diagram (Top-Left: $A$, Top-Right: $B$, Bottom: $C$):
-> 
->   
-> 
-> 12. $(A \cap B) - C$
->     
-> 13. $A \cap (B \cup C)$
->     
-> 14. $(A \cup B \cup C)'$
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 4)
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
-> A
-> 
-> B
-> 
-> C
-> 
-> 15. (A ∩ B) - C
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
-> A
-> 
-> B
-> 
-> C
-> 
-> 16. A ∩ (B ∪ C)
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
->   
-> 
-> A
-> 
-> B
-> 
-> C
-> 
-> 17. (A ∪ B ∪ C)'
-> 
->   
-> 
-> - **1. $(A \cap B) - C$**: Shade **only the upper petal** where $A$ and $B$ overlap, stopping above the central triple-overlap core shared with $C$.
->     
-> - **2. $A \cap (B \cup C)$**: Shade **all three inner overlap regions inside $A$** ($A \cap B$ only, $A \cap C$ only, and $A \cap B \cap C$)—leaving only the outer "$A$-only" crescent unshaded.
->     
-> - **3. $(A \cup B \cup C)'$**: Shade the **entire rectangular background outside** all three circles.
->     
-
-> [!example] 📝 Boardwork 5: Solve Counting Problems Using Sets
-> 
->   
-> 
-> - **Problem 1 (Coding Languages)**: Out of $40$ students in a lab, $25$ know Python ($P$), $19$ know Java ($J$), and $8$ know both languages. Find: (a) how many know Python or Java; (b) how many know Python only; (c) how many know neither.
->     
-> - **Problem 2 (Minimum Overlap)**: A survey shows $70\%$ of students visited a museum ($M$) and $80\%$ visited a science centre ($S$). At least what percentage of students visited both places?
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 5)
-> 
-> **Problem 1:**
-> 
->   
-> 
-> - **(a) Python or Java ($\lvert P \cup J \rvert$)**: Using [[#^formula-pie-2|Inclusion-Exclusion]], $\lvert P \cup J \rvert = 25 + 19 - 8 = \mathbf{36}$ students.
->     
-> - **(b) Python only ($\lvert P - J \rvert$)**: Using [[#^formula-diff-card|Set Difference]], $\lvert P - J \rvert = 25 - 8 = \mathbf{17}$ students.
->     
-> - **(c) Neither ($\lvert (P \cup J)' \rvert$)**: $\lvert U \rvert - \lvert P \cup J \rvert = 40 - 36 = \mathbf{4}$ students.
->     
-> 
-> **Problem 2:**
-> 
->   
-> 
-> - Because the total combined percentage cannot exceed $100\%$ ($\lvert M \cup S \rvert \le 100\%$), rearrange Inclusion-Exclusion:
->     
-> 
-> $$\lvert M \cap S \rvert = \lvert M \rvert + \lvert S \rvert - \lvert M \cup S \rvert \ge 70\% + 80\% - 100\% = \mathbf{50\%}$$
-> 
-> - At least **$50\%$** of students visited both places.
->     
-
-> [!example] 📝 Seatwork 6: Three-Set Cardinality & Venn Application
-> 
-> A lunch survey of $100$ students recorded dessert choices: $45$ ate ice cream ($I$), $38$ ate cake ($C$), and $30$ ate fruit ($F$). Furthermore, $15$ ate $I \cap C$, $12$ ate $I \cap F$, $10$ ate $C \cap F$, and $5$ ate all three ($I \cap C \cap F$).
-> 
->   
-> 
-> 1. Draw a $3$-circle Venn diagram and label the count in each of the $8$ regions.
->     
-> 2. How many students ate **only ice cream**?
->     
-> 3. How many students **skipped dessert completely**?
->     
-
-> [!check]- ✅ Answer & Solution (Seatwork 6)
-> 
-> **Step 1 — Work Inside-Out to Fill All 8 Regions:**
-> 
->   
-> 
-> - **All three ($I \cap C \cap F$)**: **$5$**
->     
-> - **$I \cap C$ only**: $15 - 5 = \mathbf{10}$
->     
-> - **$I \cap F$ only**: $12 - 5 = \mathbf{7}$
->     
-> - **$C \cap F$ only**: $10 - 5 = \mathbf{5}$
->     
-> - **Ice cream ($I$) only**: $45 - (10 + 7 + 5) = \mathbf{23}$
->     
-> - **Cake ($C$) only**: $38 - (10 + 5 + 5) = \mathbf{18}$
->     
-> - **Fruit ($F$) only**: $30 - (7 + 5 + 5) = \mathbf{13}$
->     
-> - **Outside / Skipped dessert ($(I \cup C \cup F)'$)**: $100 - (23 + 18 + 13 + 10 + 7 + 5 + 5) = 100 - 81 = \mathbf{19}$
->     
-> 
-> **Final Answers:**
-> 
->   
-> 
-> 1. All $8$ region counts are listed above (summing to $100$).
->     
-> 2. Students who ate only ice cream: **$23$** students.
->     
-> 3. Students who skipped dessert completely: **$19$** students _(verified via [[#^formula-pie-3|3-set PIE]]: $45 + 38 + 30 - 15 - 12 - 10 + 5 = 81$ ate dessert; $100 - 81 = 19$)_.
->     
-
-> [!example] 📝 Boardwork 7: Perform Matrix Operations
-> 
-> Given matrices $A = \begin{bmatrix} 3 & 1 \\ 0 & 2 \end{bmatrix}$, $B = \begin{bmatrix} 4 & -1 \\ 2 & 5 \end{bmatrix}$, and $C = \begin{bmatrix} 1 & 2 & 0 \\ 3 & 1 & 4 \end{bmatrix}$:
-> 
->   
-> 
-> 4. Compute $A + B$ and $2A - B$.
->     
-> 5. Compute the products $AB$ and $BA$. Are they equal?
->     
-> 6. Compute the $2 \times 3$ product $AC$.
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 7)
-> 
->   
-> 
-> 7. **Matrix Addition & Linear Combination:**
->     
-> 
-> $$A + B = \begin{bmatrix} 3+4 & 1+(-1) \\ 0+2 & 2+5 \end{bmatrix} = \mathbf{\begin{bmatrix} 7 & 0 \\ 2 & 7 \end{bmatrix}}$$
-> 
-> $$2A - B = \begin{bmatrix} 6 & 2 \\ 0 & 4 \end{bmatrix} - \begin{bmatrix} 4 & -1 \\ 2 & 5 \end{bmatrix} = \mathbf{\begin{bmatrix} 2 & 3 \\ -2 & -1 \end{bmatrix}}$$
-> 
-> 8. **Products $AB$ vs. $BA$:**
->     
-> 
-> $$AB = \begin{bmatrix} 3(4)+1(2) & 3(-1)+1(5) \\ 0(4)+2(2) & 0(-1)+2(5) \end{bmatrix} = \mathbf{\begin{bmatrix} 14 & 2 \\ 4 & 10 \end{bmatrix}}$$
-> 
-> $$BA = \begin{bmatrix} 4(3)+(-1)(0) & 4(1)+(-1)(2) \\ 2(3)+5(0) & 2(1)+5(2) \end{bmatrix} = \mathbf{\begin{bmatrix} 12 & 2 \\ 6 & 12 \end{bmatrix}}$$
-> 
-> - **Are they equal?** **No**, $AB \neq BA$ (matrix multiplication is non-commutative).
->     
-> 
-> 3. **$2 \times 3$ Product $AC$:**
->     
-> 
-> $$AC = \begin{bmatrix} 3(1)+1(3) & 3(2)+1(1) & 3(0)+1(4) \\ 0(1)+2(3) & 0(2)+2(1) & 0(0)+2(4) \end{bmatrix} = \mathbf{\begin{bmatrix} 6 & 7 & 4 \\ 6 & 2 & 8 \end{bmatrix}}$$
-
-> [!example] 📝 Boardwork 8: Build a Binary Set-Membership Matrix
-> 
-> Let $U = \{1, 2, 3, 4, 5\}$, $A = \{1, 3, 5\}$, and $B = \{2, 3, 4\}$.
-> 
->   
-> 
-> - Fill in $1$ (in set) or $0$ (not in set) for Row $A$ and Row $B$.
->     
-> - Write the binary row for $A \cup B$ using entrywise **OR**.
->     
-> - Write the binary row for $A \cap B$ using entrywise **AND**.
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 8)
-> 
->   
-> 
-> |**Set \ Element**|**1**|**2**|**3**|**4**|**5**|**Corresponding Set**|
-> |---|---|---|---|---|---|---|
-> |**Row $A$**|**$1$**|**$0$**|**$1$**|**$0$**|**$1$**|$\{1, 3, 5\}$|
-> |**Row $B$**|**$0$**|**$1$**|**$1$**|**$1$**|**$0$**|$\{2, 3, 4\}$|
-> |**$A \cup B$ (OR)**|**$1$**|**$1$**|**$1$**|**$1$**|**$1$**|$\{1, 2, 3, 4, 5\} = U$|
-> |**$A \cap B$ (AND)**|**$0$**|**$0$**|**$1$**|**$0$**|**$0$**|$\{3\}$|
-
-> [!example] 📝 Seatwork 9: School Club Database Queries
-> 
-> Given club records:
-> 
->   
-> 
-> - **Robotics**: $\{\text{Maya (11)}, \text{Noah (12)}\}$ | **Drama**: $\{\text{Liam (10)}, \text{Maya (11)}\}$ | **Chess**: $\{\text{Chloe (11)}\}$
->     
-> 
-> Find the result set for each query:
-> 
->   
-> 
-> 1. $\text{Robotics} \cap \text{Drama}$ _(students in both clubs)_
->     
-> 2. $(\text{Robotics} \cup \text{Chess}) - \text{Drama}$
->     
-> 3. Students in Grade 11 who are **NOT** in Robotics
->     
-
-> [!check]- ✅ Answer & Solution (Seatwork 9)
-> 
->   
-> 
-> 4. $\text{Robotics} \cap \text{Drama} = \mathbf{\{\text{Maya}\}}$
->     
-> 5. $(\text{Robotics} \cup \text{Chess}) - \text{Drama} = \{\text{Maya}, \text{Noah}, \text{Chloe}\} - \{\text{Liam}, \text{Maya}\} = \mathbf{\{\text{Noah}, \text{Chloe}\}}$
->     
-> 6. $\text{Grade 11} - \text{Robotics} = \{\text{Maya}, \text{Chloe}\} - \{\text{Maya}, \text{Noah}\} = \mathbf{\{\text{Chloe}\}}$
->     
-
-> [!example] 📝 Boardwork 10: Build a Music Recommendation Score
-> 
-> Given listener song sets:
-> 
->   
-> 
-> - $\text{Alex} = \{S1, S2, S3, S4, S5\}$
->     
-> - $\text{Sam} = \{S3, S4, S5, S6, S7\}$
->     
-> - $\text{Taylor} = \{S1, S5, S8\}$
->     
-> 
-> 1. Compute [[#^formula-jaccard|Jaccard Similarity]] $J(\text{Alex}, \text{Sam})$ and $J(\text{Alex}, \text{Taylor})$.
->     
-> 2. Which listener is a closer match to Alex?
->     
-> 3. Using set difference, which songs should the AI recommend to Alex from that closer match?
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 10)
-> 
->   
-> 
-> 4. **Jaccard Similarity Scores:**
->     
->     - **Alex & Sam**: $\text{Alex} \cap \text{Sam} = \{S3, S4, S5\}$ (size $3$); $\text{Alex} \cup \text{Sam} = \{S1, S2, S3, S4, S5, S6, S7\}$ (size $7$).
->         
-> 
-> $$J(\text{Alex}, \text{Sam}) = \frac{3}{7} \approx \mathbf{42.9\%}$$
-> 
-> - **Alex & Taylor**: $\text{Alex} \cap \text{Taylor} = \{S1, S5\}$ (size $2$); $\text{Alex} \cup \text{Taylor} = \{S1, S2, S3, S4, S5, S8\}$ (size $6$).
->     
-> 
-> $$J(\text{Alex}, \text{Taylor}) = \frac{2}{6} = \frac{1}{3} \approx \mathbf{33.3\%}$$
-> 
-> 2. **Closer Match**: **Sam** ($\frac{3}{7} > \frac{1}{3}$).
->     
-> 3. **Recommended Songs**: $\text{Sam} - \text{Alex} = \mathbf{\{S6, S7\}}$.
->     
-
-> [!example] 📝 Seatwork 11: Computer Vision (IoU) Accuracy
-> 
-> Suppose Actual Pedestrian box $\lvert A \rvert = 150$ grid squares, AI Prediction box $\lvert P \rvert = 170$ grid squares, and their overlap $\lvert A \cap P \rvert = 90$ grid squares.
-> 
->   
-> 
-> 1. Find the total combined area $\lvert A \cup P \rvert$.
->     
-> 2. Compute [[#^formula-iou|Intersection over Union]]: $\text{IoU} = \frac{\lvert A \cap P \rvert}{\lvert A \cup P \rvert}$.
->     
-> 3. If the safety threshold requires $\text{IoU} \ge 0.50$, does this detection pass?
->     
-
-> [!check]- ✅ Answer & Solution (Seatwork 11)
-> 
->   
-> 
-> 4. **Combined Area**: $\lvert A \cup P \rvert = 150 + 170 - 90 = \mathbf{230}$ grid squares.
->     
-> 5. **IoU Score**: $\text{IoU} = \frac{90}{230} = \frac{9}{23} \approx \mathbf{0.391}$ ($39.1\%$).
->     
-> 6. **Safety Pass Check**: **No, it fails** ($0.391 < 0.50$).
->     
-
-> [!example] 📝 Boardwork 12: Final Synthesis Challenge — AI Dataset Audit & Matrix Check
-> 
-> An image dataset $U = \{\text{img1}, \text{img2}, \text{img3}, \text{img4}, \text{img5}, \text{img6}\}$ is split into Training set $T = \{\text{img1}, \text{img2}, \text{img3}, \text{img4}\}$ and Validation set $V = \{\text{img4}, \text{img5}, \text{img6}\}$.
-> 
->   
-> 
-> 7. Find the data leakage set $T \cap V$.
->     
-> 8. Write the $2 \times 6$ [[#^def-boolean-matrix|binary membership matrix]] for $T$ and $V$.
->     
-> 9. Find $(T \cup V)'$ to check if any image was left out.
->     
-
-> [!check]- ✅ Answer & Solution (Boardwork 12)
-> 
-> 10. **Data Leakage Set**: $T \cap V = \mathbf{\{\text{img4}\}}$ _(the split is invalid because `img4` appears in both sets, leaking validation data into training)_.
->     
-> 11. **$2 \times 6$ Binary Membership Matrix** (columns ordered $\text{img1}$ through $\text{img6}$):
->     
-> 
-> $$\begin{bmatrix} 1 & 1 & 1 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 & 1 & 1 \end{bmatrix}$$
-> 
-> 12. **Unassigned Images Check**: $T \cup V = U$, so $(T \cup V)' = \mathbf{\emptyset}$ _(zero images were left out)_.
->     
-
 
