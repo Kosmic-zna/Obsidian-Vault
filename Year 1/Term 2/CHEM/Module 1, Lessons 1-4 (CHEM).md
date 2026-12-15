@@ -13,7 +13,7 @@
 * ⤷ **Macroscopic World**: Phenomena and properties directly observable to the naked eye (e.g., water in a lake, hardware durability, electrical current). ^def-macroscopic
 * ⤷ **Microscopic World**: The sub-visual realm composed of [[#^def-atom|atoms]], [[#^def-molecule|molecules]], and [[#⚛️ The Three Subatomic Particles|subatomic particles]] too small to observe directly. ^def-microscopic
 
-<svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="198" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">MACROSCOPIC VS. MICROSCOPIC PERSPECTIVE</text>
   <rect x="24" y="44" width="230" height="142" rx="8" fill="#3b82f6" fill-opacity="0.14" stroke="#60a5fa" stroke-width="1.8" />
@@ -81,7 +81,7 @@
     * Moving the decimal **left** (large numbers $> 1$) $\rightarrow$ ==**Positive exponent** ($+$)==.
     * Moving the decimal **right** (small numbers $< 1$) $\rightarrow$ ==**Negative exponent** ($-$)==.
 
-<svg viewBox="0 0 640 175" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 175" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="163" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">SCIENTIFIC NOTATION DECIMAL SHIFT RULES</text>
   <rect x="20" y="42" width="290" height="112" rx="8" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-width="1.5" />
@@ -114,7 +114,7 @@
     * Thermometer marked every $0.1^\circ\text{C}$ $\rightarrow$ estimate to $0.01^\circ\text{C}$ (e.g., $24.32 \pm 0.01^\circ\text{C}$).
 * ⤷ **Significant Figures (Sig Figs)**: All digits in a [[#^def-measurement|measurement]] known with certainty plus the first uncertain (estimated) digit. ^def-sig-figs
 
-<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="218" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">INSTRUMENT GRADUATIONS &amp; ESTIMATED UNCERTAIN DIGIT</text>
   <rect x="24" y="42" width="286" height="168" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -153,7 +153,7 @@
 5. **Leading Zeroes**: Zeroes appearing before the first nonzero digit are ==never significant==—they act purely as placeholders (e.g., $0.00321$ has 3 sig figs; $0.0005650850$ has 7 sig figs). ^rule-leading-zeroes
 6. **Trailing Zeroes WITHOUT a Decimal Point**: Ambiguous and treated as ==not significant== (e.g., $6920$ has 3 sig figs). *Use [[#🔢 Scientific Notation|scientific notation]] to remove ambiguity.*
 
-<svg viewBox="0 0 640 190" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 190" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="178" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">DIGIT-BY-DIGIT SIGNIFICANT FIGURE AUDIT: 0.0005650850</text>
   <rect x="28" y="46" width="166" height="58" rx="8" fill="#ef4444" fill-opacity="0.16" stroke="#f87171" stroke-width="1.8" />
@@ -177,14 +177,14 @@
 
 ### ⛳ Accuracy vs. Precision
 
-| Dimension | Definition | Core Requirement / Indicator | Golfer Analogy |
-| :--- | :--- | :--- | :--- |
-| **Accuracy** | How close a measurement is to the ==true or accepted reference value==. | Requires proper instrument calibration against a standard. | Balls land directly inside or right next to the hole. |
-| **Precision** | How closely repeated measurements ==agree with one another==. | Reflected by tighter clustering and a higher number of sig figs. | Balls cluster tightly together in one spot (even if far from the hole). |
+| Dimension     | Definition                                                              | Core Requirement / Indicator                                     | Golfer Analogy                                                          |
+| :------------ | :---------------------------------------------------------------------- | :--------------------------------------------------------------- | :---------------------------------------------------------------------- |
+| **Accuracy**  | How close a measurement is to the ==true or accepted reference value==. | Requires proper instrument calibration against a standard.       | Balls land directly inside or right next to the hole.                   |
+| **Precision** | How closely repeated measurements ==agree with one another==.           | Reflected by tighter clustering and a higher number of sig figs. | Balls cluster tightly together in one spot (even if far from the hole). |
 
 ^def-accuracy-precision
 
-<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="203" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">ACCURACY VS. PRECISION: THE THREE GOLFERS ANALOGY</text>
   <rect x="20" y="42" width="190" height="152" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.5" />
@@ -233,7 +233,7 @@
   > → *Example*: $12.9753 \text{ (4 dp)} + 319.5 \text{ (1 dp)} + 4.398 \text{ (3 dp)} = 336.8733 \rightarrow 336.9 \text{ (1 dp)}$
   > → *Example*: $397 \text{ (0 dp)} - 273.15 \text{ (2 dp)} = 123.85 \rightarrow 124 \text{ (0 dp)}$
 
-<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: monospace;">
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: monospace;">
   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-family="sans-serif" font-size="12" font-weight="bold">ADDITION &amp; SUBTRACTION: DECIMAL-PLACE TRUNCATION WALL</text>
   <rect x="115" y="42" width="115" height="128" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="1.5" />
@@ -292,7 +292,7 @@
 
 ^ref-metric-prefixes
 
-<svg viewBox="0 0 640 135" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 135" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="123" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">METRIC PREFIX MAGNITUDE SPECTRUM</text>
   <line x1="36" y1="68" x2="604" y2="68" stroke="currentColor" stroke-opacity="0.4" stroke-width="2.5" />
@@ -328,7 +328,7 @@
   * **Mass**: $1\text{ kg} = 2.2046\text{ lb}$ (Lecture lists $2.2015\text{ lb}$) $\mid$ $1\text{ kg} = 1000\text{ g}$
   * **Volume**: $1\text{ L} = 1000\text{ mL} = 1000\text{ cm}^3$ $\mid$ ==$1\text{ mL} = 1\text{ cm}^3$== $\mid$ $1\text{ L} = 1.057\text{ qt}$
 
-<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">DIMENSIONAL ANALYSIS: SOLUTION MAP &amp; DIAGONAL CANCELLATION</text>
   <text x="24" y="58" fill="currentColor" opacity="0.75" font-size="11.5" font-weight="bold">SOLUTION MAP:</text>
@@ -371,7 +371,7 @@
 
 ^trap-cubed-units
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CUBED UNIT TRAP: 1D LINEAR VS. 3D CUBIC SCALING</text>
   <rect x="20" y="42" width="245" height="142" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -406,7 +406,7 @@
 * ⤷ **Volume**: The three-dimensional space occupied by [[#^def-matter|matter]] (SI unit: $\text{m}^3$; common lab units: $\text{L}$, $\text{mL}$, $\text{cm}^3$). ^def-volume
   * ↳ **Laboratory Glassware**: Graduated cylinder, volumetric flask, buret, pipet, and syringe.
 
-<svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="198" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">LABORATORY VOLUME MEASUREMENT GLASSWARE</text>
   <rect x="62" y="54" width="24" height="106" rx="2" fill="none" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.8" />
@@ -469,7 +469,7 @@
   $$\text{K} = ^\circ\text{C} + 273.15$$
   $$^\circ\text{F} = \frac{9}{5}(^\circ\text{C}) + 32 \quad \Longleftrightarrow \quad ^\circ\text{C} = \frac{5}{9}(^\circ\text{F} - 32)$$
 
-<svg viewBox="0 0 640 245" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 245" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="233" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">PARALLEL TEMPERATURE SCALES &amp; BENCHMARKS</text>
   <line x1="165" y1="74" x2="585" y2="74" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="4 3" />
@@ -510,7 +510,7 @@
 * ⤷ **Specific Gravity ($\text{sp gr}$)**: The ==unitless ratio== comparing the [[#^def-density|density]] of a substance to the density of water at the same [[#^def-temperature|temperature]]: ^def-specific-gravity
   $$\text{Specific Gravity} = \frac{d_{\text{substance}}}{d_{\text{water}}}$$
 
-<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="203" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">DENSITY ILLUSTRATION: EQUAL VOLUME VS. EQUAL MASS</text>
   <rect x="20" y="42" width="290" height="154" rx="8" fill="#3b82f6" fill-opacity="0.08" stroke="#60a5fa" stroke-width="1.5" />
@@ -694,7 +694,7 @@
 > * D. $1.68 \times 10^{2}\text{ g}$
 > * E. $3.29\text{ g}$
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">WATER DISPLACEMENT VOLUME MEASUREMENT</text>
   <rect x="86" y="54" width="38" height="114" rx="2" fill="none" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.8" />
@@ -763,7 +763,7 @@
 * ⤷ **Element**: A fundamental [[#^def-pure-substance|pure substance]] that ==cannot be broken down into simpler substances by ordinary chemical means==. ^def-element
   * ↳ **Origin**: Can occur naturally in the environment or be synthesised artificially in laboratories.
 
-<svg viewBox="0 0 640 185" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 185" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="173" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">EVOLUTION OF ATOMIC MODELS TIMELINE</text>
   <line x1="65" y1="90" x2="575" y2="90" stroke="currentColor" stroke-opacity="0.35" stroke-width="2" />
@@ -814,7 +814,7 @@
 
 ^ref-subatomic-particles
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CARBON-12 ATOMIC STRUCTURE &amp; ELECTROSTATIC FORCES</text>
   <circle cx="155" cy="112" r="64" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5" />
@@ -870,7 +870,7 @@
   * $A$ = [[#^def-mass-number|Mass number]] (superscript, ==top-left==)
   * $Z$ = [[#^def-atomic-number|Atomic number]] (subscript, ==bottom-left==)
 
-<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">DECODING ISOTOPIC NOTATION &amp; CARBON ISOTOPES</text>
   <rect x="24" y="42" width="265" height="134" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -935,7 +935,7 @@
   5. **Calcium ($\text{Ca}$)**: $3.4\%$
      *(Followed by Sodium $2.6\%$, Potassium $2.4\%$, Magnesium $1.9\%$, Hydrogen $0.9\%$, and Titanium $0.6\%$.)*
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">EARTH'S CRUST, OCEANS &amp; ATMOSPHERE: TOP ELEMENTS BY MASS %</text>
   <text x="112" y="58" fill="#60a5fa" font-size="12" font-weight="bold" text-anchor="end">Oxygen (O)</text>
@@ -976,7 +976,7 @@
   * ↳ **Transition Elements (`B` Groups)**: The shorter central block of metals (`3B` through `2B`, Groups `3–12`) starting in **Period 4**. Notice that columns `8, 9, and 10` all share the `8B` designation.
   * ↳ **Inner Transition Elements**: The two detached rows placed at the bottom to keep the table compact (Lanthanides and Actinides).
 
-<svg viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="213" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">PERIODIC TABLE BLOCK ARCHITECTURE &amp; CHEMICAL FAMILIES</text>
   <rect x="52" y="46" width="24" height="122" fill="#ef4444" fill-opacity="0.25" stroke="#f87171" stroke-width="1.5" />
@@ -1039,7 +1039,7 @@
 
 ^ref-elemental-categories
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">METALLOID DIAGONAL STAIRCASE BOUNDARY</text>
   <rect x="28" y="46" width="230" height="136" rx="8" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="1.5" />
@@ -1096,7 +1096,7 @@
 
 ^def-periodic-trends
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">PERIODIC TRENDS DIRECTIONAL COMPASS</text>
   <rect x="24" y="44" width="286" height="140" rx="8" fill="#f59e0b" fill-opacity="0.1" stroke="#fbbf24" stroke-width="1.5" />
@@ -1247,7 +1247,7 @@
 
 ### 🌳 Master Taxonomy of Matter
 
-<svg viewBox="0 0 640 235" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 235" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="223" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CLASSIFICATION OF MATTER HIERARCHY</text>
   <rect x="20" y="96" width="110" height="46" rx="8" fill="#6366f1" fill-opacity="0.22" stroke="#818cf8" stroke-width="1.8" />
@@ -1288,7 +1288,7 @@
   * ↳ **Compound**: A substance composed of ==two or more different [[#^def-element|elements]] chemically combined in fixed, whole-number mass proportions==; can be decomposed into simpler substances ==only by chemical methods==. ^def-compound
     > → *Example*: Water ($\text{H}_2\text{O}$) decomposes chemically into hydrogen ($\text{H}_2$) and oxygen ($\text{O}_2$) [[#^def-molecule|molecules]].
 
-<svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="153" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CHEMICAL DECOMPOSITION OF A COMPOUND: 2 H₂O → O₂ + 2 H₂</text>
   <rect x="24" y="42" width="180" height="104" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -1340,7 +1340,7 @@
 
 ### 📊 Molecular vs. Ionic Compounds
 
-<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="203" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">MOLECULAR (COVALENT) VS. IONIC COMPOUND ARCHITECTURE</text>
   <rect x="20" y="42" width="290" height="154" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -1404,7 +1404,7 @@
 
 ^rules-chemical-formulas
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">ANATOMY OF CHEMICAL FORMULAS &amp; PARENTHESES MULTIPLIERS</text>
   <rect x="20" y="42" width="286" height="142" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -1446,7 +1446,7 @@
 * ⤷ **Noble Gas Configuration Rule**: When representative (`s`- and `p`-block) [[#^def-element|elements]] form [[#^def-ion|ions]], they ==gain or lose electrons to achieve the exact electron configuration of the nearest Noble Gas== ($8$ valence electrons in the highest $n$ shell, or $2$ electrons for Helium). ^rule-noble-gas-config
   * ↳ **Thermodynamic Purpose**: Completing a full valence shell lowers the total potential energy of the atom, stabilising the resulting compound.
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">IONIC ELECTRON TRANSFER &amp; NOBLE GAS OCTET STABILITY</text>
   <rect x="24" y="44" width="176" height="62" rx="8" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-width="1.5" />
@@ -1617,7 +1617,7 @@
 
 ^def-molecular-representations
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">THREE WAYS OF DEPICTING METHANE (CH₄)</text>
   <rect x="20" y="42" width="190" height="142" rx="8" fill="#3b82f6" fill-opacity="0.08" stroke="#60a5fa" stroke-width="1.5" />
@@ -1677,7 +1677,7 @@
 
 ^rules-atom-counting
 
-<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">HYDRATE &amp; PARENTHESES ATOM ACCOUNTING: CoCl₂ · 6H₂O</text>
   <rect x="24" y="44" width="265" height="130" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />
@@ -1757,7 +1757,7 @@
 
 ^rules-ionic-formulas
 
-<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">THE CRISS-CROSS METHOD &amp; LOWEST-RATIO REDUCTION CHECK</text>
   <rect x="20" y="42" width="290" height="135" rx="8" fill="#3b82f6" fill-opacity="0.08" stroke="#60a5fa" stroke-width="1.5" />
@@ -1795,7 +1795,7 @@
 
 ### 🔀 Two Classes of Binary Ionic Compounds
 
-<svg viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="213" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">BINARY COMPOUND NOMENCLATURE DECISION TREE</text>
   <rect x="20" y="96" width="132" height="44" rx="8" fill="#6366f1" fill-opacity="0.2" stroke="#818cf8" stroke-width="1.8" />
@@ -1903,7 +1903,7 @@
 
   * `hypo-[root]-ite` $\rightarrow$ **$-1\text{ O}$** fewer than `-ite` (e.g., $\text{ClO}^-$ = **hypochlorite**)
 
-<svg viewBox="0 0 640 185" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 185" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="173" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CHLORINE OXYANION OXYGEN-COUNT LADDER (ALL CARRY −1 CHARGE)</text>
   <rect x="20" y="46" width="132" height="104" rx="8" fill="#ef4444" fill-opacity="0.14" stroke="#f87171" stroke-width="1.6" />
@@ -1949,7 +1949,7 @@
 
 ### 🧭 Acid Decision Flowchart
 
-<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="208" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">ACID NOMENCLATURE DECISION FLOWCHART (BINARY VS. OXY-ACIDS)</text>
   <rect x="20" y="94" width="136" height="44" rx="8" fill="#6366f1" fill-opacity="0.2" stroke="#818cf8" stroke-width="1.8" />

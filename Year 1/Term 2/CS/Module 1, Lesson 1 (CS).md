@@ -83,7 +83,7 @@
 - ⤷ **Inverse ($\neg A \rightarrow \neg B$)**: Negates both $A$ and $B$. ==NOT equivalent== to the original (it is equivalent to the [[#^def-converse|converse]]). ^def-inverse
 - ⤷ **Contrapositive ($\neg B \rightarrow \neg A$)**: Swaps AND negates both. ==ALWAYS logically equivalent== to the original. ^def-contrapositive
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">CONDITIONAL TRANSFORMATIONS &amp; LOGICAL EQUIVALENCE SQUARE</text>
   <rect x="32" y="44" width="230" height="54" rx="8" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-width="1.8" />
@@ -159,7 +159,7 @@
   - ↳ **OR Gate ($x + y$)**: Outputs $1$ if at least one input is $1$.
   - ↳ **NOT Gate ($\overline{x}$)**: Inverts a single binary signal ($0 \leftrightarrow 1$).
 
-<svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 165" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="153" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">ELEMENTARY DIGITAL LOGIC GATES (AND, OR, NOT)</text>
   <rect x="20" y="42" width="188" height="104" rx="8" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-width="1.5" />

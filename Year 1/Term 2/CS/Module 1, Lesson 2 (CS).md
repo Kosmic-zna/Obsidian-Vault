@@ -60,7 +60,7 @@
   - ↳ **Venn Diagram** *(Ebook §1.2)*: A visual diagram named after logician John Venn using closed curves inside a rectangle ($U$) to represent sets, containment, and overlap. ^def-venn-diagram
 - ⤷ **Proper Subset ($A \subset B$)**: Set $A$ is a [[#^def-subset|subset]] of $B$, AND $B$ contains at least one extra element not found in $A$ ($A \subseteq B$ and $A \neq B$). ^def-proper-subset
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">PROPER SUBSET CONTAINMENT (A ⊂ B INSIDE UNIVERSAL SET U)</text>
   <rect x="24" y="42" width="350" height="142" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.6" />
@@ -112,7 +112,7 @@ $$\lvert \mathcal{P}(A) \rvert = 2^n \qquad \text{and} \qquad \text{Proper Subse
 
 Let $U = \{1, 2, 3, 4, 5, 6, 7\}$, $A = \{1, 2, 3, 4\}$, and $B = \{3, 4, 5, 6\}$.
 
-<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 195" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="183" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">SET OPERATIONS IN ACTION: U = {1, 2, 3, 4, 5, 6, 7}</text>
   <rect x="20" y="42" width="330" height="136" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
@@ -250,7 +250,7 @@ $$
 
 - ⤷ **AI Classifier Evaluation (Confusion Matrix Set Regions)**: Every prediction made by a binary classifier (such as a spam filter comparing Actual Spam $A$ against AI Predicted Spam $P$) lands in one of four mutually exclusive set regions: ^ref-confusion-matrix
 
-<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 80%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
+<svg viewBox="0 0 640 205" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 98%; max-width: 100%; height: auto; margin: 14px auto; font-family: sans-serif;">
   <rect x="6" y="6" width="628" height="193" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" />
   <text x="20" y="28" fill="currentColor" opacity="0.8" font-size="12" font-weight="bold">AI CLASSIFIER CONFUSION MATRIX AS SET REGIONS</text>
   <rect x="20" y="42" width="320" height="142" rx="8" fill="#a855f7" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />

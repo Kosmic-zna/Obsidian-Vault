@@ -1,5 +1,5 @@
 {
-  "folder": "fonts",
+  "folder": ".fonts",
   "roles": {
     "text": null,
     "interface": null,
@@ -10,7 +10,60 @@
   "hardOverride": false,
   "cache": {
     "version": 2,
-    "folder": "fonts",
-    "faces": []
+    "folder": ".fonts",
+    "faces": [
+      {
+        "path": ".fonts/Lora-Italic-VariableFont_wght.ttf",
+        "format": "ttf",
+        "size": 219120,
+        "mtime": 1797326699859,
+        "family": "Lora",
+        "weight": 400,
+        "italic": true,
+        "colorFormats": [],
+        "scripts": [
+          "latin",
+          "cyrillic",
+          "greek",
+          "vietnamese"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "default": 400,
+            "max": 700
+          }
+        ],
+        "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+        "source": "name-table"
+      },
+      {
+        "path": ".fonts/Lora-VariableFont_wght.ttf",
+        "format": "ttf",
+        "size": 210884,
+        "mtime": 1797326699852,
+        "family": "Lora",
+        "weight": 400,
+        "italic": false,
+        "colorFormats": [],
+        "scripts": [
+          "latin",
+          "cyrillic",
+          "greek",
+          "vietnamese"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "default": 400,
+            "max": 700
+          }
+        ],
+        "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+        "source": "name-table"
+      }
+    ]
   }
 }

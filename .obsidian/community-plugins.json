@@ -3,8 +3,6 @@
   "pdf-plus",
   "omnisearch",
   "word-reader",
-  "fontsource",
-  "local-fonts",
   "obsidian-excalidraw-plugin",
   "templater-obsidian",
   "table-editor-obsidian",
@@ -19,5 +17,6 @@
   "base-board",
   "project-manager",
   "obsidian-hover-editor",
-  "obsidian-emoji-toolbar"
+  "obsidian-emoji-toolbar",
+  "fontsource"
 ]
