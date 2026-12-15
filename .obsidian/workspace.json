@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
+                "file": "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Module 1, Lesson 2 (CS)"
+              "title": "Module 1, Lessons 1-4 (CHEM)"
             }
           }
         ],
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
+                "file": "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -264,9 +264,9 @@
   },
   "active": "aa8ef919723c3715",
   "lastOpenFiles": [
+    "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
     "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md",
     "New folder",
-    "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
     "Year 1/Term 2/CS/Module 1, Lesson 1 (CS).md",
     "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf",
     "Year 1/Term 2/CHEM/chm015_general_chemistry_lesson_4_reviewer_chemical_nomenclature.md",
