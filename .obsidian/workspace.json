@@ -59,7 +59,7 @@
               "type": "markdown",
               "state": {
                 "file": "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -262,7 +262,7 @@
       "operon:Open Pinned Tasks": false
     }
   },
-  "active": "aa8ef919723c3715",
+  "active": "a29bdf29231c874d",
   "lastOpenFiles": [
     "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf",
     "Year 1/Term 2/CS/Module 1, Lesson 1 (CS).md",
