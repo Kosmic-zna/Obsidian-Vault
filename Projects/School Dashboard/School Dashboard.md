@@ -9,7 +9,7 @@ customFields: []
 teamMembers: []
 savedViews: []
 createdAt: "2026-10-31T02:12:23.623Z"
-updatedAt: "2026-12-04T01:54:01.913Z"
+updatedAt: "2026-12-16T11:50:27.992Z"
 config:
   statuses:
     - id: "todo"
@@ -53,5 +53,5 @@ Things to do at school
 - [x] [[review-for-departmental-exam 1|Review for Departmental Exam]]
 - [x] [[flowchart-grouping|Flowchart Grouping]]
 - [x] [[make-a-reviewer-|Make a reviewer ]]
-- [ ] [[advanced-review|Advanced Review]]
-- [ ] [[advanced-review 1|Advanced Review]]
+- [x] [[advanced-review|Advanced Review]]
+- [x] [[advanced-review 1|Advanced Review]]

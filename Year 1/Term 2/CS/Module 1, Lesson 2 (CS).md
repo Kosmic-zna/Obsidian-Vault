@@ -324,7 +324,7 @@ $$\lvert A - B \rvert = \lvert A \rvert - \lvert A \cap B \rvert$$
 
 ### 💻 Practical Software & Systems Engineering
 
-* ⤷ **Relational Databases & SQL**: Database tables act as sets of records; SQL `UNION`, `INTERSECT`, and `EXCEPT` execute [[#^def-union|$\cup$]], [[#^def-intersection|$\cap$]], and [[#^def-difference|$-$]] directly on query result sets.
+* ⤷ **Relational Databases & SQL**: Database tables act as sets of records; SQL `UNION`, `INTERSECT`, and `EXCEPT` execute [[#^def-union|∪]], [[#^def-intersection|∩]], and [[#^def-difference|−]] directly on query result sets.
 * ⤷ **Search Engines**: Searching `"cats AND dogs"` retrieves the [[#^def-intersection|intersection]] ($C \cap D$) of inverted-index document sets matching each keyword.
 * ⤷ **Access Control & App Permissions**: Role-based permissions merge allowed privileges via [[#^def-union|union]] ($\cup$) and strip restricted actions via [[#^def-difference|set difference]] ($-$).
 
