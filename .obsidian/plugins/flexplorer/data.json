@@ -1789,6 +1789,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "IT",
         "CS",
         "CHEM"
       ],
@@ -1894,6 +1895,20 @@
       "isHidden": false,
       "ctime": 1797260584412,
       "mtime": 1797325877234
+    },
+    "Year 1/Term 2/IT": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "it101_2_reviewer_python_date_time_collections_strings.md"
+      ]
+    },
+    "Year 1/Term 2/IT/it101_2_reviewer_python_date_time_collections_strings.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797386366266,
+      "mtime": 1797386366980
     }
   },
   "showHidden": false,
