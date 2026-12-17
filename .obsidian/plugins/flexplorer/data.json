@@ -1537,6 +1537,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "region_1_master_build_checklist.md",
         "Map Specifics.md",
         "World Setting.md",
         "Graphics.md",
@@ -1916,6 +1917,12 @@
       "isHidden": false,
       "ctime": 1797431139299,
       "mtime": 1797431139299
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/region_1_master_build_checklist.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797503796730,
+      "mtime": 1797503796730
     }
   },
   "showHidden": false,
