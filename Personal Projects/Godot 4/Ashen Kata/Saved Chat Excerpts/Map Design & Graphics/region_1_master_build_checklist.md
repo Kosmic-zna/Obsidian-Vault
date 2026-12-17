@@ -281,3 +281,138 @@ engine: Godot 4.7 (Terrain3D + Sky3D + LightmapGI)
 - [ ] Keep `Spawn_Start` and `Entrance_From_RegionX` as named **`Marker3D`** anchors.
 - [ ] Connect neighbouring basins via a **30–50 m S-Bend Fog Chokepoint** (curved canyon, ruined viaduct tunnel, or vertical lift).
 - [ ] Ramp `fog_density` (`0.035 → 0.14`) inside the chokepoint, load next basin with `ResourceLoader.load_threaded_request()`, `queue_free()` old basin **before** adding new one (8 GB RAM safety), then part fog (`0.14 → 0.030`).
+---
+# ✅ **I cannot embed Google Images screenshots directly inside this chat because there is no live image-retrieval tool active here—so rather than faking broken image links, below are verified developer portfolios, in-game wiki galleries, and** **`Terrain3D`** **texture-brush guides mapped straight to each biome in** **`region_1_master_build_checklist.md`****.**
+
+  
+
+Open the links side by side and drag your favourites straight into PureRef or your Obsidian board; where a gallery is fan-made or concept art rather than a raw gameplay capture, I have flagged it clearly.
+
+  
+
+---
+
+### 🏔️ A. Mountains, Passes & Outer Vista
+
+- **[_Ghost of Tsushima_](https://johngermann.artstation.com/projects)** **[&](https://johngermann.artstation.com/projects)** **[_Ghost of Yōtei_](https://johngermann.artstation.com/projects)** **[World Portfolio — John Germann (ArtStation)](https://johngermann.artstation.com/projects)** → Lead terrain artist's breakdown covering _Izuhara_, _Toyotama_, _Kamiagata_, and _Arrow Peak Shrine_, plus _Ghost of Yōtei_ world/rock studies.
+    
+- **[_Sekiro_](https://www.nexusmods.com/sekiro/mods/1572?tab=images)** **[Labelled Zone Screenshot Set — Nexus Mods Gallery](https://www.nexusmods.com/sekiro/mods/1572?tab=images)** → User-captured screenshots organised by area, including _Ashina Outskirts_, _Sunken Valley_, _Senpou Temple_, and _Fountainhead Palace_ (note: taken with a lighting-rework mod, so study silhouettes and mountain framing rather than base colour values).
+    
+- **[_Senpou Temple_](https://www.reddit.com/r/Sekiro/comments/tv72ky/never_noticed_you_could_see_ashina_castle_correct/)** **[to](https://www.reddit.com/r/Sekiro/comments/tv72ky/never_noticed_you_could_see_ashina_castle_correct/)** **[_Ashina Castle_](https://www.reddit.com/r/Sekiro/comments/tv72ky/never_noticed_you_could_see_ashina_castle_correct/)** **[Sightline Post — r/Sekiro](https://www.reddit.com/r/Sekiro/comments/tv72ky/never_noticed_you_could_see_ashina_castle_correct/)** → In-game community screenshot demonstrating cross-valley landmark sightlines between distant regions.
+    
+- **[_Ghost of Tsushima_](https://www.artstation.com/artwork/kDN1Nx)** **[— Kamiagata Warcamp Concept — Ian Jun Wei Chiew (ArtStation)](https://www.artstation.com/artwork/kDN1Nx)** → Official concept art showing bleak highland mood and encampment framing.
+    
+
+---
+
+### 💧 B. Lakes, Ponds & Riverbanks
+
+- **[_Elden Ring_](https://www.artstation.com/artwork/WBl0JE)** **[— Liurnia of the Lakes (Landscape Series) (ArtStation)](https://www.artstation.com/artwork/WBl0JE)** → PS4 in-game captures edited for colour grading, handy for studying lakeside scale and misty horizons.
+    
+- **[_Elden Ring_](https://www.artstation.com/artwork/WmEy8X)** **[— Liurnia Photo Mode (ArtStation)](https://www.artstation.com/artwork/WmEy8X)** → Direct _Elden Ring_ photo-mode screenshots of flooded terrain and distant spires.
+    
+- **[_Elden Ring_](https://www.artstation.com/artwork/X1Vnv3)** **[— Liurnia Environment Study (ArtStation)](https://www.artstation.com/artwork/X1Vnv3)** → Fan environment study focusing on how heavy fog simplifies distant bridge and academy silhouettes.
+    
+
+---
+
+### 🌊 C. Waterfall Basin & Gorge
+
+- **[_Ghost of Tsushima_](https://tsmith3d.artstation.com/projects/48NPak)****[: World & Waterfall Shots — Tyler Smith (ArtStation)](https://tsmith3d.artstation.com/projects/48NPak)** → Official world-team artist portfolio showing sculpted terrain, custom cliff/rock arrangements, rivers, streams, and waterfalls—probably the single closest AAA match to your `Terrain3D` workflow.
+    
+- **[_Ghost of Yōtei_](https://johngermann.artstation.com/projects)** **[Waterfalls & Rocks — John Germann (ArtStation)](https://johngermann.artstation.com/projects)** → Separate project folders specifically for waterfall and rock dressing.
+    
+
+---
+
+### 🌲 D. Gloomy Forests & Mountain Trails
+
+- **[_Bloodborne_](https://www.bloodborne-wiki.com/2024/08/hemwick-charnel-lane-gallery.html)** **[— Hemwick Charnel Lane In-Game Gallery (Bloodborne Wiki)](https://www.bloodborne-wiki.com/2024/08/hemwick-charnel-lane-gallery.html)** → Dedicated scenic and aerial in-game screenshots, great for studying muddy curving paths, twilight contrast, and cramped hilltop huts.
+    
+- **[_Bloodborne_](https://www.bloodborne-wiki.com/2024/08/forbidden-woods-gallery.html)** **[— Forbidden Woods In-Game Gallery (Bloodborne Wiki)](https://www.bloodborne-wiki.com/2024/08/forbidden-woods-gallery.html)** → Scenic in-game captures showing dense dark canopies, winding forest trails, and fog separation.
+    
+- **[_Senpou Temple, Mount Kongo_](https://www.artstation.com/artwork/bKY5Wg)** **[3D Recreation WIP (ArtStation)](https://www.artstation.com/artwork/bKY5Wg)** → Environment-art WIP built from _Sekiro_ in-game reference.
+    
+
+---
+
+### 🏚️ E. Impoverished Valley Village (`house,small` Hamlet)
+
+- **[_Dark Souls III_](https://www.artstation.com/artwork/G8rz4a)** **[— Undead Settlement 3D Scene (ArtStation)](https://www.artstation.com/artwork/G8rz4a)** → Fan-art 3D environment inspired by _Dark Souls III_'s grim starting settlement.
+    
+- **[_Ghost of Tsushima_](https://www.artstation.com/artwork/ZGllDx)** **[— Burnt Architecture — Amy Payne (ArtStation)](https://www.artstation.com/artwork/ZGllDx)** → Official senior materials artist breakdown showing burnt timber modelling, vertex painting, shader setup, and set dressing.
+    
+- **[_Ghost of Tsushima_](https://www.artstation.com/artwork/q9o6Oy)** **[— Kin (Ravaged Village) — Romain Jouandeau (ArtStation)](https://www.artstation.com/artwork/q9o6Oy)** → Official concept art of a Japanese village ravaged by fire with lingering embers—useful for both your hamlet and your distant burning-village vista.
+    
+- **[_Ghost of Tsushima_](https://www.artstation.com/artwork/KrzJyR)** **[— Yarikawa Concept (ArtStation)](https://www.artstation.com/artwork/KrzJyR)** → Official concept art showing a fortified Japanese settlement under siege.
+    
+- **[_Hirata Estate_](https://www.artstation.com/artwork/WK9wO2)****[, Bamboo Thicket —](https://www.artstation.com/artwork/WK9wO2)** **[_Sekiro_](https://www.artstation.com/artwork/WK9wO2)** **[Recreation WIP (ArtStation)](https://www.artstation.com/artwork/WK9wO2)** → Fan 3D recreation based on _Sekiro_ reference captures.
+    
+
+---
+
+### 🏰 F. Castles, Watchtowers & Bridges
+
+- **[_Dark Souls III_](https://www.artstation.com/artwork/5akN1)** **[— Senior Environment Artist Showcase (ArtStation)](https://www.artstation.com/artwork/5akN1)** → Production environment artwork straight from _Dark Souls III_.
+    
+- **[_Dark Souls III_](https://jesserogers.artstation.com/projects/ye8YO)** **[— Irithyll Modular Kit & Reference (ArtStation)](https://jesserogers.artstation.com/projects/ye8YO)** → Modular fences, lamps, stairs, and in-game reference screenshots from Irithyll.
+    
+- **[_Sekiro_](https://www.artstation.com/artwork/W2naoQ)** **[— Ashina Castle Artwork (ArtStation)](https://www.artstation.com/artwork/W2naoQ)** → Concept/background study of Ashina Castle's tiered silhouette.
+    
+- **[_Sekiro_](https://www.artstation.com/artwork/rlW8Q6)** **[— Ashina Castle 3D Study (ArtStation)](https://www.artstation.com/artwork/rlW8Q6)** → Fan study built in Blender and Photoshop.
+    
+
+---
+
+### 🌾 Bonus: Steppe Plains & Colour-Zoning Reference
+
+- **[_Ghost of Tsushima_](https://www.artstation.com/artwork/ZGl95G)** **[— Toyotama Fields — Ian Jun Wei Chiew (ArtStation)](https://www.artstation.com/artwork/ZGl95G)** → Official concept art for broad, open Japanese fields and sightline pacing.
+    
+- **[_Elden Ring_](https://www.artstation.com/retrostyle-games1/blog/642eA/elden-ring-concept-art-inside-fromsoftware-s-visual-pipeline)** **[Visual Pipeline Blog (ArtStation)](https://www.artstation.com/retrostyle-games1/blog/642eA/elden-ring-concept-art-inside-fromsoftware-s-visual-pipeline)** → Short breakdown of how _Elden Ring_ assigns restrained colour spectra per region (warm amber-green in Limgrave vs. desaturated blue-grey in Liurnia).
+    
+
+---
+
+### 🖌️ Texture Brushes, Blending & `Terrain3D` Visual Guides
+
+One practical catch spotted against your checklist: `region_1_master_build_checklist.md` relies mainly on low-opacity `Paint Texture` passes and forcing `Alpha = 1.0`, whereas the official `Terrain3D` workflow pairs **four separate tools** to stop dirt-to-grass-to-rock transitions looking airbrushed.
+
+  
+
+🎨 `channel-packed height blending`: _storing a greyscale height map inside the albedo texture's alpha channel so dirt settles realistically into deep rock cracks first instead of cross-fading smoothly like Photoshop layers._
+
+  
+
+- **[`Terrain3D`](https://terrain3d.readthedocs.io/en/latest/docs/texture_painting.html)** **[Official — Texturing & Spray Brush Docs](https://terrain3d.readthedocs.io/en/latest/docs/texture_painting.html)** → Walks through painting large bases with `Paint Texture`, feathering edges by alternating `Spray Texture` back and forth between grass and dirt, combining manual path painting with `Autoshader`, darkening contours with `Paint Color` (multiplicative tinting), and brushing glossy shoreline mud using `Painting Wetness` (e.g., `-30%` roughness) right over the autoshader.
+    
+- **[`Terrain3D`](https://terrain3d.readthedocs.io/en/stable/docs/texture_prep.html)** **[Official — Preparing & Channel-Packing Textures](https://terrain3d.readthedocs.io/en/stable/docs/texture_prep.html)** → Explains `Terrain3D`'s built-in `Pack Textures` menu for packing `RGB: Albedo, A: Height` and `RGB: NormalGL, A: Roughness` (including AO) so height blending actually fires.
+    
+- **[Landscape Textures Breakdown — ArtStation Blog](https://www.artstation.com/blogs/jadenchhatralia/DV4ja/landscape-textures-10)** → Step-by-step look at layering stone/twig normals and building dirt-to-grass blending masks.
+    
+- **[Open-World Terrain Layers Deep-Dive — ArtStation Blog](https://www.artstation.com/blogs/anna-lofberg/wBr2A/a-deep-dive-into-stylized-open-world-game-environment-creation)** → Visual example of combining grass variations, path, dirt, and cliff rock across 8 terrain layers.
+    
+- **[Verdant Realms Environment Breakdown — Games Artist](https://gamesartist.co.uk/verdant-realms/)** → Demonstrates material blending (moss/ground onto rock) and scattering foliage and small stones over terrain seams.
+    
+- **[Four Games —](http://www.youtube.com/watch?v=ejlD8cM9kk4)** **[_Terrain 3D for Beginners_](http://www.youtube.com/watch?v=ejlD8cM9kk4)** **[(YouTube, 11 min)](http://www.youtube.com/watch?v=ejlD8cM9kk4)** & **[Ragdev —](http://www.youtube.com/watch?v=i_IHnmf0pkk)** **[_3D Terrain in Godot 4_](http://www.youtube.com/watch?v=i_IHnmf0pkk)** **[(YouTube, 8 min)](http://www.youtube.com/watch?v=i_IHnmf0pkk)** → Short live demonstrations of `Terrain3D` sculpting and brush painting inside Godot 4 using ambientCG assets.
+    
+
+---
+
+### 🔍 Fast Google Image Search Queries (For Your Own PureRef Drag-and-Drop)
+
+If you want raw image walls to drag straight into PureRef without opening articles, paste these verbatim into Google Images:
+
+  
+
+- `"Ghost of Tsushima" waterfall cliff rock terrain environment art`
+    
+- `"Sekiro" "Ashina Outskirts" OR "Sunken Valley" vista screenshot`
+    
+- `"Bloodborne" "Hemwick Charnel Lane" muddy path screenshot`
+    
+- `"Dark Souls 3" "Undead Settlement" village rooftops screenshot`
+    
+- `"Terrain3D" godot "spray texture" OR "height blend" grass dirt`
+    
+
+If you want visual target images right here in chat, say the word and I can generate compact **1K concept/reference diagrams** (for example, a top-down dirt-to-rock `Spray Texture` brush diagram or a mood frame for your valley village). Otherwise, I can fold these verified links directly into `region_1_master_build_checklist.md` for you.

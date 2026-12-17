@@ -1537,6 +1537,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Youtube Example.md",
         "region_1_master_build_checklist.md",
         "Map Specifics.md",
         "World Setting.md",
@@ -1922,7 +1923,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797503796730,
-      "mtime": 1797503796730
+      "mtime": 1797508806338
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797508978789,
+      "mtime": 1797508978789
     }
   },
   "showHidden": false,

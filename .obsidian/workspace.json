@@ -44,12 +44,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/region_1_master_build_checklist.md",
-                "mode": "preview",
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "region_1_master_build_checklist"
+              "title": "Youtube Example"
             }
           },
           {
@@ -217,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/region_1_master_build_checklist.md",
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -264,8 +264,9 @@
   },
   "active": "c8ec36727857404e",
   "lastOpenFiles": [
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/region_1_master_build_checklist.md",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md",
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
     "Year 1/Term 2/CS/Module 1, Lesson 1 (CS).md",
     "Year 1/Term 2/IT/Module 1, Lesson 1-2 (IT).md",
