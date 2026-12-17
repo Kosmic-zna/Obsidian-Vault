@@ -5,6 +5,12 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Pasted image 20261218000237.png",
+        "Pasted image 20261218000233.png",
+        "Pasted image 20261218000229.png",
+        "Pasted image 20261218000224.png",
+        "Pasted image 20261218000219.png",
+        "Pasted image 20261218000211.png",
         "Pasted image 20261216222539.png",
         "Operon",
         "Projects",
@@ -1538,7 +1544,7 @@
       "sortOrder": "custom",
       "customOrder": [
         "Youtube Example.md",
-        "region_1_master_build_checklist.md",
+        "Build Checklist.md",
         "Map Specifics.md",
         "World Setting.md",
         "Graphics.md",
@@ -1623,7 +1629,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1794984274044,
-      "mtime": 1796623600149
+      "mtime": 1797523353931
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md": {
       "isPinned": false,
@@ -1919,17 +1925,53 @@
       "ctime": 1797431139299,
       "mtime": 1797431139299
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/region_1_master_build_checklist.md": {
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797508978789,
+      "mtime": 1797508989897
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Build Checklist.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797503796730,
       "mtime": 1797508806338
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md": {
+    "Pasted image 20261218000211.png": {
       "isPinned": false,
       "isHidden": false,
-      "ctime": 1797508978789,
-      "mtime": 1797508978789
+      "ctime": 1797523331700,
+      "mtime": 1797523331700
+    },
+    "Pasted image 20261218000219.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797523339020,
+      "mtime": 1797523339020
+    },
+    "Pasted image 20261218000224.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797523344950,
+      "mtime": 1797523344950
+    },
+    "Pasted image 20261218000229.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797523349129,
+      "mtime": 1797523349129
+    },
+    "Pasted image 20261218000233.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797523353484,
+      "mtime": 1797523353484
+    },
+    "Pasted image 20261218000237.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797523357561,
+      "mtime": 1797523357561
     }
   },
   "showHidden": false,
