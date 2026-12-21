@@ -823,3 +823,328 @@ scene "Four Rules That Run Modern Tech" transition:fade
   beat "And despite seeming bizarre, those rules power everyday tech — from lasers and MRI scanners to the silicon chips running the screen in front of you."
     @0%:   pay_line pop | fx burst pay_line #4ade80 | sfx chime
 ```
+
+```motion
+# Match Point — Championship Badminton Final
+theme kurzgesagt | backdrop clear-black | grade film | hud off | music tense | light 315 | coords px | ratio 16:9
+
+def player_red
+  ellipse floor_sh 0,48 w:38 h:8 #020617 op:0.45 flat
+  group leg_back pivot:(-4,16)
+    path lb_thigh "M-4,16 L-18,32 L-16,46" sw:9 #1e293b stroke:#0f172a
+    path lb_shoe "M-23,46 L-10,46 L-9,42 L-22,42 Z" #ef4444 stroke:#0f172a
+  end
+  group leg_front pivot:(4,16)
+    path lf_thigh "M4,16 L14,32 L22,46" sw:9 #1e293b stroke:#0f172a
+    path lf_shoe "M16,46 L30,46 L29,41 L17,42 Z" #f8fafc stroke:#0f172a
+  end
+  path shorts "M-13,8 L13,8 L16,22 L2,22 L0,15 L-2,22 L-16,22 Z" #0f172a stroke:#020617
+  path torso "M-11,-18 L12,-18 L14,9 L-12,9 Z" #dc2626 stroke:#7f1d1d
+  rect jersey_stripe -1,-10 w:22 h:4 #f8fafc flat
+  group off_arm pivot:(-10,-14)
+    path oa "M-10,-14 L-24,-6 L-28,6" sw:6.5 #f1c27d stroke:#7c2d12
+  end
+  group head pivot:(1,-24)
+    circle skull 2,-29 r:10 #f1c27d stroke:#7c2d12
+    path hair "M-9,-31 C-9,-41 7,-42 12,-33 C7,-35 -2,-35 -9,-31 Z" #0f172a
+    rect headband -8,-33 w:20 h:3.2 #f8fafc flat
+    circle eye 7,-29 r:1.4 #0f172a
+  end
+  group rack_arm pivot:(8,-14)
+    path ra "M8,-14 L22,-24 L30,-10" sw:6.5 #f1c27d stroke:#7c2d12
+    line shaft 30,-10 to:48,-36 #e2e8f0 sw:2.4
+    ellipse frame 53,-44 w:16 h:22 #f8fafc fill:none stroke:#ef4444 sw:2.8 rot:-32
+    line str1 48,-49 to:58,-39 #e2e8f0 sw:0.8 op:0.65
+    line str2 48,-39 to:58,-49 #e2e8f0 sw:0.8 op:0.65
+  end
+end
+
+def player_cyan
+  ellipse floor_sh 0,48 w:38 h:8 #020617 op:0.45 flat
+  group leg_back pivot:(4,16)
+    path lb_thigh "M4,16 L18,32 L16,46" sw:9 #0f172a stroke:#020617
+    path lb_shoe "M10,46 L23,46 L22,42 L9,42 Z" #38bdf8 stroke:#0c4a6e
+  end
+  group leg_front pivot:(-4,16)
+    path lf_thigh "M-4,16 L-15,32 L-22,46" sw:9 #0f172a stroke:#020617
+    path lf_shoe "M-30,46 L-16,46 L-17,42 L-29,41 Z" #f8fafc stroke:#0c4a6e
+  end
+  path shorts "M-13,8 L13,8 L16,22 L2,22 L0,15 L-2,22 L-16,22 Z" #020617
+  path torso "M-12,-18 L11,-18 L12,9 L-14,9 Z" #0284c7 stroke:#0c4a6e
+  path collar "M-10,-18 L2,-8 L10,-18 Z" #f8fafc flat
+  group off_arm pivot:(10,-14)
+    path oa "M10,-14 L24,-6 L29,4" sw:6.5 #e0ac69 stroke:#78350f
+  end
+  group head pivot:(-1,-24)
+    circle skull -2,-29 r:10 #e0ac69 stroke:#78350f
+    path hair "M-12,-32 C-7,-42 10,-42 10,-30 C4,-35 -5,-35 -12,-32 Z" #1e293b
+    circle eye -7,-29 r:1.4 #0f172a
+  end
+  group rack_arm pivot:(-8,-14)
+    path ra "M-8,-14 L-22,-22 L-30,-8" sw:6.5 #e0ac69 stroke:#78350f
+    line shaft -30,-8 to:-48,-36 #cbd5e1 sw:2.4
+    ellipse frame -53,-44 w:16 h:22 #f8fafc fill:none stroke:#38bdf8 sw:2.8 rot:32
+    line str1 -48,-49 to:-58,-39 #e2e8f0 sw:0.8 op:0.65
+    line str2 -48,-39 to:-58,-49 #e2e8f0 sw:0.8 op:0.65
+  end
+end
+
+def shuttle
+  path feathers "M-10,-11 L2,-3 L2,3 L-10,11 L-12,0 Z" #f8fafc stroke:#cbd5e1
+  line rib1 -11,-5 to:2,-2 #94a3b8 sw:1
+  line rib2 -11,5 to:2,2 #94a3b8 sw:1
+  circle cork 4,0 r:5 #facc15 stroke:#78350f
+  rect band 0,-3.5 w:2.2 h:7 #ef4444 flat
+end
+
+def net_post
+  rect base -8,76 w:16 h:10 #1e293b stroke:#0f172a
+  rect pole -4,-74 w:8 h:152 #475569 stroke:#0f172a
+  rect tape -6,-74 w:12 h:12 #f8fafc flat
+  path mesh_body "M-2,-62 L2,-62 L2,32 L-2,32 Z" #cbd5e1 op:0.35 flat
+end
+
+scene "Deciding Point: 20 - 20" transition:fade
+  rect arena_wall 800,320 w:1680 h:660 #050b16 flat layer:bg
+  rect upper_tier 800,195 w:1680 h:220 #0b1629 flat layer:bg
+  rect lower_tier 800,385 w:1680 h:190 #0f1d33 flat layer:bg
+  rect ad_board 800,502 w:1680 h:38 #1e293b stroke:#334155 flat layer:bg
+  text ad_l "WORLD TOUR FINALS" @(330,502) size:16 #94a3b8 layer:bg
+  text ad_r "MATCH POINT" @(1280,502) size:16 #ef4444 layer:bg
+
+  swarm crowd_top @(800,220) w:1560 h:160 count:55 #334155 layout:grid shape:dot layer:bg op:0.45
+  swarm crowd_low @(800,380) w:1540 h:140 count:48 #1e293b layout:grid shape:dot layer:bg op:0.65
+  swarm flashes @(800,300) w:1480 h:220 count:14 #e0f2fe layout:cluster shape:diamond layer:bg op:0.25
+
+  beam light_l from:@(260,0) to:@(460,645) spread:270 #e0f2fe op:0.16 layer:bg
+  beam light_c from:@(800,0) to:@(800,660) spread:380 #bae6fd op:0.12 layer:bg
+  beam light_r from:@(1340,0) to:@(1140,645) spread:270 #e0f2fe op:0.16 layer:bg
+
+  poly apron 0,520 1600,520 1600,900 0,900 #0c1f2e flat layer:bg
+  poly mat_surface 240,565 1360,565 1510,730 90,730 #0f766e stroke:#f8fafc sw:3 flat layer:bg
+  poly court_in 285,578 1315,578 1445,714 155,714 #0d9488 stroke:#f8fafc sw:2 flat layer:bg
+
+  line far_side 240,565 to:1360,565 #f8fafc sw:3 layer:bg
+  line near_side 90,730 to:1510,730 #f8fafc sw:3.5 layer:bg
+  line back_l 240,565 to:90,730 #f8fafc sw:3 layer:bg
+  line back_r 1360,565 to:1510,730 #f8fafc sw:3 layer:bg
+  line srv_l 630,565 to:590,730 #f8fafc sw:2.5 layer:bg
+  line srv_r 970,565 to:1010,730 #f8fafc sw:2.5 layer:bg
+  line mid_l 205,647 to:610,647 #f8fafc sw:2 layer:bg
+  line mid_r 990,647 to:1395,647 #f8fafc sw:2 layer:bg
+  line ctr_l 800,565 to:800,730 #e2e8f0 sw:2 dashed layer:bg
+
+  rect score_bg 800,72 w:540 h:66 #020617 op:0.88 stroke:#334155 sw:2 flat layer:fg
+  rect score_r_bar 635,72 w:195 h:48 #991b1b flat layer:fg
+  rect score_c_bar 965,72 w:195 h:48 #075985 flat layer:fg
+  text lbl_r "LIN (CHN)  20" @(635,72) size:22 #f8fafc layer:fg
+  text lbl_c "GINTING (INA)  20" @(965,72) size:22 #f8fafc layer:fg
+  text lbl_g "G3" @(800,72) size:20 #facc15 layer:fg
+
+  shape p_red use:player_red @(545,602) w:135 h:195 shadow layer:mid
+  shape p_cyan use:player_cyan @(1295,610) w:135 h:195 shadow layer:mid
+  shape bird use:shuttle @(612,592) w:30 h:24 layer:fg
+  shape net_far use:net_post @(800,518) w:30 h:165 layer:mid op:0.65
+  line net_cord 800,450 to:800,660 #f8fafc sw:4 layer:mid
+  line net_mesh1 798,480 to:802,660 #cbd5e1 sw:2 op:0.5 layer:mid
+  rect net_post_fg 800,656 w:14 h:155 #334155 stroke:#0f172a layer:fg
+  rect net_tape_fg 800,582 w:16 h:14 #f8fafc flat layer:fg
+
+  path p_serve @(612,592) @(790,468) @(988,542) @(1045,582) smooth style:dotted w:2 #38bdf8 op:0 hidden
+
+  kinetic k_open "DEUCE · 20–20" @(800,260) size:72 #facc15 layer:fg
+
+  beat "Game three. Twenty all. One rally decides the championship."
+    @0%:   k_open pop ease:spring | p_red.rack_arm rotate -18 | p_cyan cycle bob period:1.1s amp:4
+    @30%:  k_open fade 0 dur:0.7s | cam @(820,565) zoom:1.18 dur:1.4s ease:smooth
+    @65%:  p_red.rack_arm rotate 34 | sfx pop pitch:+3 | bird follow p_serve dur:0.95s ease:out orient trail
+    @90%:  p_cyan move @(1095,618) dur:0.65s ease:out
+
+scene "High-Tempo Exchange" transition:none
+  rect arena_wall 800,320 w:1680 h:660 #050b16 flat layer:bg
+  rect upper_tier 800,195 w:1680 h:220 #0b1629 flat layer:bg
+  rect lower_tier 800,385 w:1680 h:190 #0f1d33 flat layer:bg
+  rect ad_board 800,502 w:1680 h:38 #1e293b stroke:#334155 flat layer:bg
+  text ad_l "WORLD TOUR FINALS" @(330,502) size:16 #94a3b8 layer:bg
+  text ad_r "MATCH POINT" @(1280,502) size:16 #ef4444 layer:bg
+
+  swarm crowd_top @(800,220) w:1560 h:160 count:55 #334155 layout:grid shape:dot layer:bg op:0.45
+  swarm crowd_low @(800,380) w:1540 h:140 count:48 #1e293b layout:grid shape:dot layer:bg op:0.65
+
+  beam light_l from:@(260,0) to:@(460,645) spread:270 #e0f2fe op:0.18 layer:bg
+  beam light_c from:@(800,0) to:@(800,660) spread:380 #bae6fd op:0.12 layer:bg
+  beam light_r from:@(1340,0) to:@(1140,645) spread:270 #e0f2fe op:0.18 layer:bg
+
+  poly apron 0,520 1600,520 1600,900 0,900 #0c1f2e flat layer:bg
+  poly mat_surface 240,565 1360,565 1510,730 90,730 #0f766e stroke:#f8fafc sw:3 flat layer:bg
+  poly court_in 285,578 1315,578 1445,714 155,714 #0d9488 stroke:#f8fafc sw:2 flat layer:bg
+
+  line far_side 240,565 to:1360,565 #f8fafc sw:3 layer:bg
+  line near_side 90,730 to:1510,730 #f8fafc sw:3.5 layer:bg
+  line back_l 240,565 to:90,730 #f8fafc sw:3 layer:bg
+  line back_r 1360,565 to:1510,730 #f8fafc sw:3 layer:bg
+  line srv_l 630,565 to:590,730 #f8fafc sw:2.5 layer:bg
+  line srv_r 970,565 to:1010,730 #f8fafc sw:2.5 layer:bg
+  line mid_l 205,647 to:610,647 #f8fafc sw:2 layer:bg
+  line mid_r 990,647 to:1395,647 #f8fafc sw:2 layer:bg
+  line ctr_l 800,565 to:800,730 #e2e8f0 sw:2 dashed layer:bg
+
+  rect score_bg 800,72 w:540 h:66 #020617 op:0.88 stroke:#334155 sw:2 flat layer:fg
+  rect score_r_bar 635,72 w:195 h:48 #991b1b flat layer:fg
+  rect score_c_bar 965,72 w:195 h:48 #075985 flat layer:fg
+  text lbl_r "LIN (CHN)  20" @(635,72) size:22 #f8fafc layer:fg
+  text lbl_c "GINTING (INA)  20" @(965,72) size:22 #f8fafc layer:fg
+  text lbl_g "G3" @(800,72) size:20 #facc15 layer:fg
+
+  shape p_red use:player_red @(545,602) w:135 h:195 shadow layer:mid
+  shape p_cyan use:player_cyan @(1095,618) w:135 h:195 shadow layer:mid
+  shape bird use:shuttle @(1045,582) w:30 h:24 layer:fg
+  shape net_far use:net_post @(800,518) w:30 h:165 layer:mid op:0.65
+  line net_cord 800,450 to:800,660 #f8fafc sw:4 layer:mid
+  rect net_post_fg 800,656 w:14 h:155 #334155 stroke:#0f172a layer:fg
+  rect net_tape_fg 800,582 w:16 h:14 #f8fafc flat layer:fg
+
+  path p_lift @(1045,582) @(810,210) @(420,165) @(275,350) smooth style:glow w:2 #38bdf8 op:0 hidden
+  path p_drop @(275,350) @(610,335) @(812,442) @(895,532) smooth style:glow w:2 #ef4444 op:0 hidden
+  path p_net @(895,532) @(805,436) @(715,498) @(675,546) smooth style:glow w:2 #38bdf8 op:0 hidden
+  path p_flick @(675,546) @(835,280) @(1225,175) @(1375,320) smooth style:glow w:2 #ef4444 op:0 hidden
+
+  text spd_tag "RALLY SPEED: 0 km/h" @(1345,145) size:20 #facc15 layer:fg op:0
+
+  beat "Deep lift sends Red scrambling to the backhand corner."
+    @0%:   p_cyan.rack_arm rotate -48 | sfx mix(paper + pop) pitch:+5 | bird follow p_lift dur:1.05s ease:out orient trail
+    @15%:  cam @(660,470) zoom:1.12 dur:1.1s ease:smooth | spd_tag fade 1 dur:0.4s
+    @30%:  p_red move @(295,595) dur:0.95s ease:smooth | spd_tag label "RALLY SPEED: 185 km/h"
+
+  beat "Tight sliced drop drags Cyan forward to the tape."
+    @0%:   p_red move @(295,435) dur:0.35s ease:out | p_red.rack_arm rotate 45
+    @15%:  p_red move @(305,595) dur:0.45s ease:in | sfx tick pitch:+6 | bird follow p_drop dur:0.85s ease:linear orient trail
+    @25%:  spd_tag label "RALLY SPEED: 162 km/h"
+    @45%:  p_cyan move @(925,620) dur:0.75s ease:out | cam @(820,520) zoom:1.28 dur:0.9s ease:smooth
+
+  beat "Hairpin net reply forces a desperate lift!"
+    @0%:   p_cyan.rack_arm rotate 28 | sfx glass pitch:+8 | bird follow p_net dur:0.6s ease:linear orient trail
+    @30%:  p_red move @(645,612) dur:0.55s ease:out
+    @55%:  p_red.rack_arm rotate -52 | sfx pop pitch:+6 | bird follow p_flick dur:0.95s ease:out orient trail
+    @65%:  cam @(1160,420) zoom:1.22 dur:0.9s ease:smooth | spd_tag label "RALLY SPEED: 210 km/h"
+    @75%:  p_cyan move @(1345,602) dur:0.8s ease:smooth
+
+scene "The 412 km/h Jump Smash" transition:none
+  rect arena_wall 800,320 w:1680 h:660 #050b16 flat layer:bg
+  rect upper_tier 800,195 w:1680 h:220 #0b1629 flat layer:bg
+  rect lower_tier 800,385 w:1680 h:190 #0f1d33 flat layer:bg
+  rect ad_board 800,502 w:1680 h:38 #1e293b stroke:#334155 flat layer:bg
+
+  swarm crowd_top @(800,220) w:1560 h:160 count:55 #334155 layout:grid shape:dot layer:bg op:0.45
+  swarm crowd_low @(800,380) w:1540 h:140 count:48 #1e293b layout:grid shape:dot layer:bg op:0.65
+
+  beam light_l from:@(260,0) to:@(460,645) spread:270 #e0f2fe op:0.18 layer:bg
+  beam light_r from:@(1340,0) to:@(1140,645) spread:320 #38bdf8 op:0.24 layer:bg
+
+  poly apron 0,520 1600,520 1600,900 0,900 #0c1f2e flat layer:bg
+  poly mat_surface 240,565 1360,565 1510,730 90,730 #0f766e stroke:#f8fafc sw:3 flat layer:bg
+  poly court_in 285,578 1315,578 1445,714 155,714 #0d9488 stroke:#f8fafc sw:2 flat layer:bg
+
+  line far_side 240,565 to:1360,565 #f8fafc sw:3 layer:bg
+  line near_side 90,730 to:1510,730 #f8fafc sw:3.5 layer:bg
+  line back_l 240,565 to:90,730 #f8fafc sw:3 layer:bg
+  line back_r 1360,565 to:1510,730 #f8fafc sw:3 layer:bg
+  line srv_l 630,565 to:590,730 #f8fafc sw:2.5 layer:bg
+  line srv_r 970,565 to:1010,730 #f8fafc sw:2.5 layer:bg
+  line mid_l 205,647 to:610,647 #f8fafc sw:2 layer:bg
+  line mid_r 990,647 to:1395,647 #f8fafc sw:2 layer:bg
+  line ctr_l 800,565 to:800,730 #e2e8f0 sw:2 dashed layer:bg
+
+  rect score_bg 800,72 w:540 h:66 #020617 op:0.88 stroke:#334155 sw:2 flat layer:fg
+  rect score_r_bar 635,72 w:195 h:48 #991b1b flat layer:fg
+  rect score_c_bar 965,72 w:195 h:48 #075985 flat layer:fg
+  text lbl_r "LIN (CHN)  20" @(635,72) size:22 #f8fafc layer:fg
+  text lbl_c "GINTING (INA)  20" @(965,72) size:22 #f8fafc layer:fg
+  text lbl_g "G3" @(800,72) size:20 #facc15 layer:fg
+
+  shape p_red use:player_red @(645,612) w:135 h:195 shadow layer:mid
+  shape p_cyan use:player_cyan @(1345,602) w:135 h:195 shadow layer:mid
+  shape bird use:shuttle @(1375,320) w:30 h:24 layer:fg
+  shape net_far use:net_post @(800,518) w:30 h:165 layer:mid op:0.65
+  line net_cord 800,450 to:800,660 #f8fafc sw:4 layer:mid
+  rect net_post_fg 800,656 w:14 h:155 #334155 stroke:#0f172a layer:fg
+  rect net_tape_fg 800,582 w:16 h:14 #f8fafc flat layer:fg
+
+  speedlines rush @(800,450) dir:left count:28 #38bdf8 speed:2.4 op:0 layer:fg
+
+  path p_smash @(1330,275) @(805,465) @(490,625) sharp style:glow w:5 #38bdf8 op:0 hidden
+  path p_deflect @(490,625) @(790,340) @(1180,290) smooth style:glow w:3 #ef4444 op:0 hidden
+
+  kinetic k_spd "412 km/h SMASH!" @(800,260) size:84 #38bdf8 layer:fg op:0
+
+  beat "Cyan launches a full-extension jump smash down the line!"
+    @0%:   p_cyan move @(1365,365) dur:0.42s ease:out | p_cyan.rack_arm rotate -65 | cam @(1280,360) zoom:1.55 dur:0.45s ease:out
+    @32%:  p_cyan.rack_arm rotate 72 | sfx mix(glass + sub) pitch:+2 @(1330,275) | fx burst @(1330,275) #38bdf8 | rush fade 0.55 dur:0.15s
+    @38%:  cam @(720,480) zoom:1.08 dur:0.35s ease:snap | cam shake amp:22 dur:0.4s | bird follow p_smash dur:0.32s ease:linear orient trail
+    @42%:  k_spd pop ease:spring | p_red move @(465,620) dur:0.28s ease:out
+    @66%:  p_cyan move @(1315,610) dur:0.45s ease:in | rush fade 0 dur:0.25s
+
+  beat "Impossible reflex block! Red turns pure defense into a lethal dive."
+    @0%:   k_spd fade 0 dur:0.3s | sfx mix(metal + sub) pitch:+4 @(490,625) | fx burst @(490,625) #ef4444
+    @12%:  p_red.rack_arm rotate -22 | bird follow p_deflect dur:0.75s ease:out orient trail
+    @25%:  cam @(900,450) zoom:1.18 dur:0.7s ease:smooth | p_cyan move @(1140,602) dur:0.65s ease:out
+
+scene "The Diving Winner" transition:none
+  rect arena_wall 800,320 w:1680 h:660 #050b16 flat layer:bg
+  rect upper_tier 800,195 w:1680 h:220 #0b1629 flat layer:bg
+  rect lower_tier 800,385 w:1680 h:190 #0f1d33 flat layer:bg
+  rect ad_board 800,502 w:1680 h:38 #1e293b stroke:#334155 flat layer:bg
+
+  swarm crowd_top @(800,220) w:1560 h:160 count:65 #facc15 layout:grid shape:dot layer:bg op:0.35
+  swarm crowd_low @(800,380) w:1540 h:140 count:48 #334155 layout:grid shape:dot layer:bg op:0.65
+
+  beam light_l from:@(260,0) to:@(460,645) spread:320 #ef4444 op:0.22 layer:bg
+  beam light_c from:@(800,0) to:@(800,660) spread:380 #bae6fd op:0.12 layer:bg
+  beam light_r from:@(1340,0) to:@(1140,645) spread:270 #e0f2fe op:0.15 layer:bg
+
+  poly apron 0,520 1600,520 1600,900 0,900 #0c1f2e flat layer:bg
+  poly mat_surface 240,565 1360,565 1510,730 90,730 #0f766e stroke:#f8fafc sw:3 flat layer:bg
+  poly court_in 285,578 1315,578 1445,714 155,714 #0d9488 stroke:#f8fafc sw:2 flat layer:bg
+
+  line far_side 240,565 to:1360,565 #f8fafc sw:3 layer:bg
+  line near_side 90,730 to:1510,730 #f8fafc sw:3.5 layer:bg
+  line back_l 240,565 to:90,730 #f8fafc sw:3 layer:bg
+  line back_r 1360,565 to:1510,730 #f8fafc sw:3 layer:bg
+  line srv_l 630,565 to:590,730 #f8fafc sw:2.5 layer:bg
+  line srv_r 970,565 to:1010,730 #f8fafc sw:2.5 layer:bg
+  line mid_l 205,647 to:610,647 #f8fafc sw:2 layer:bg
+  line mid_r 990,647 to:1395,647 #f8fafc sw:2 layer:bg
+  line ctr_l 800,565 to:800,730 #e2e8f0 sw:2 dashed layer:bg
+
+  rect score_bg 800,72 w:540 h:66 #020617 op:0.88 stroke:#334155 sw:2 flat layer:fg
+  rect score_r_bar 635,72 w:195 h:48 #dc2626 flat layer:fg
+  rect score_c_bar 965,72 w:195 h:48 #075985 flat layer:fg
+  text lbl_r "LIN (CHN)  20" @(635,72) size:22 #f8fafc layer:fg
+  text lbl_c "GINTING (INA)  20" @(965,72) size:22 #f8fafc layer:fg
+  text lbl_g "G3" @(800,72) size:20 #facc15 layer:fg
+
+  shape p_red use:player_red @(465,620) w:135 h:195 shadow layer:mid
+  shape p_cyan use:player_cyan @(1140,602) w:135 h:195 shadow layer:mid
+  shape bird use:shuttle @(1180,290) w:30 h:24 layer:fg
+  shape net_far use:net_post @(800,518) w:30 h:165 layer:mid op:0.65
+  line net_cord 800,450 to:800,660 #f8fafc sw:4 layer:mid
+  rect net_post_fg 800,656 w:14 h:155 #334155 stroke:#0f172a layer:fg
+  rect net_tape_fg 800,582 w:16 h:14 #f8fafc flat layer:fg
+
+  path p_winner @(1180,290) @(805,468) @(360,640) @(220,692) smooth style:glow w:5 #facc15 op:0 hidden
+  ring mark_in @(220,692) w:64 h:22 #22c55e sw:4 op:0 layer:mid
+
+  kinetic k_in "IN! GAME, SET, MATCH!" @(800,260) size:78 #facc15 layer:fg op:0
+
+  beat "Cross-court cut! Red dives across the full length of the court..."
+    @0%:   p_cyan.rack_arm rotate 40 | sfx mix(glass + sub) pitch:-2 @(1180,290) | bird follow p_winner dur:0.78s ease:out orient trail
+    @22%:  p_red move @(325,642) dur:0.55s ease:out | p_red rotate -58 dur:0.4s ease:out
+    @42%:  cam @(280,665) zoom:2.1 dur:0.55s ease:out
+    @68%:  fx ripple @(220,692) #22c55e | mark_in fade 1 dur:0.15s | sfx impact weight:heavy @(220,692)
+
+  beat "Millimetres inside the sideline! Lin collapses as the arena erupts."
+    @0%:   k_in pop ease:spring | lbl_r label "LIN (CHN)  20" | lbl_c label "GINTING (INA)  21" | fx confetti @(800,200) #facc15
+    @20%:  cam reset dur:1.2s ease:smooth | p_cyan.rack_arm rotate -60 | p_cyan cycle bounce period:0.8s amp:14
+    @45%:  sfx chime pitch:+7 | p_red rotate -76 dur:0.6s ease:out
+
+```
