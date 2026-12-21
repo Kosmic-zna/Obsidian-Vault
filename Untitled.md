@@ -1494,3 +1494,273 @@ scene "Championship Point"
   at 19.60s: cam @(800,480) zoom:1.05 dur:1.8s ease:smooth
 
 ```
+
+
+```motion
+# Why Speed Trades Off With Turning Grip
+theme modern-dark | backdrop slate | stroke clean | grade kurzgesagt | light 315 | coords px | transition slide | ratio 16:9 | hud off | music wonder | ambient warm
+
+scene "The Paradox"
+  def race_car
+    // Oriented facing RIGHT (+x) so follow-path `orient` steers cleanly
+    group wheel_fl pivot:(24,-22)
+      rect tyre_fl 24,-22 w:17 h:8 #0f172a flat
+      rect tread_fl 24,-22 w:11 h:2 #334155 flat
+    end
+    group wheel_fr pivot:(24,22)
+      rect tyre_fr 24,22 w:17 h:8 #0f172a flat
+      rect tread_fr 24,22 w:11 h:2 #334155 flat
+    end
+    rect wheel_rl -24,-22 w:19 h:10 #0f172a flat
+    rect wheel_rr -24,22 w:19 h:10 #0f172a flat
+    // Front & rear aero wings
+    path fwing "M38,-23 L46,-20 L46,20 L38,23 Z" #f8fafc
+    path rwing "M-47,-24 L-36,-24 L-36,24 L-47,24 Z" #0f172a
+    // Main fuselage shell
+    path chassis "M-38,-14 L-12,-18 L18,-13 L43,-5 L47,0 L43,5 L18,13 L-12,18 L-38,14 Z" #ef4444
+    path stripe "M-36,-4 L42,-2 L42,2 L-36,4 Z" #f8fafc op:0.88 flat
+    path cockpit "M-14,-8 L10,-7 L12,0 L10,7 L-14,8 Z" #0ea5e9 gloss
+    circle helmet -4,0 r:5 #facc15
+    rect taillight -46,0 w:3 h:7 #ef4444 flat
+  end
+
+  // Curved asphalt corner heading down-right
+  path kerb_out @(0,312) @(640,312) @(1140,365) @(1520,625) smooth w:24 #dc2626 op:0.85 layer:bg z:2
+  path kerb_in @(0,548) @(600,548) @(1005,595) @(1295,785) smooth w:24 #f8fafc op:0.78 layer:bg z:2
+  path asphalt @(0,430) @(620,430) @(1070,480) @(1410,715) smooth w:220 #1e293b layer:bg z:3
+  path centerline @(0,430) @(620,430) @(1070,480) @(1410,715) smooth style:dotted w:4 #94a3b8 op:0.55 layer:bg z:4
+
+  speedlines rush @(800,430) dir:left count:22 #cbd5e1 speed:2.0 op:0.20 layer:bg z:5
+
+  kinetic hook "ONE BUDGET. TWO JOBS." @(800,145) size:66 #fde047 z:30
+  shape car use:race_car @(190,430) w:130 h:68 shadow z:20
+
+  // Two competing perpendicular force arrows at the corner entry
+  path vec_fwd @(630,430) @(835,430) sharp style:glow w:7 #38bdf8 arrow op:0 z:25
+  path vec_turn @(630,430) @(630,625) sharp style:glow w:7 #facc15 arrow op:0 z:25
+  text lbl_f "100% Forward" @(750,390) size:26 #38bdf8 op:0 z:26
+  text lbl_t "100% Steering" @(515,610) size:26 #facc15 op:0 z:26
+  text ask_txt "Can a tyre give ==100% of both== at once?" @(1175,245) size:28 #f8fafc maxw:520 op:0 z:26
+
+  beat "You blast toward a tight hairpin at full throttle."
+    @0%:   hook pop ease:spring | car move @(630,430) dur:75% ease:out
+    @75%:  rush fade 0 dur:25%
+
+  beat "Now you demand 100% forward thrust and 100% turning grip at the exact same instant."
+    @0%:   car.wheel_fl rotate 28 dur:0.35s ease:out | car.wheel_fr rotate 28 dur:0.35s ease:out
+    @15%:  vec_fwd fade 1 dur:0.2s | vec_fwd draw dur:0.45s | lbl_f fade 1 dur:0.25s | sfx pop pitch:+1
+    @50%:  vec_turn fade 1 dur:0.2s | vec_turn draw dur:0.45s | lbl_t fade 1 dur:0.25s | sfx pop pitch:+3
+    @80%:  ask_txt pop
+
+  quiz "If a tyre can handle 100% forward force OR 100% steering force, what happens when you ask for both?" explain:"Perpendicular forces combine by Pythagoras: √(100² + 100²) ≈ 141%. That blows past the tyre's single grip limit and triggers a slide."
+    A: You get 100% acceleration and 100% turning
+    B*: Total demand hits ~141% and grip snaps into a slide
+    C: Forward thrust completely cancels steering
+
+scene "One Single Grip Budget" transition:slide
+  // Contact patch & traction circle centred at (410,430), radius 200px = 100%
+  circle patch_bg @(410,430) r:200 #0f172a op:0.88 flat z:5
+  ring grip_ring @(410,430) w:400 h:400 #22c55e sw:5 z:8
+  line ax_h @(185,430) to:@(635,430) #475569 sw:2 dashed z:6
+  line ax_v @(410,205) to:@(410,655) #475569 sw:2 dashed z:6
+  rect contact_patch @(410,430) w:28 h:46 #334155 stroke:#94a3b8 z:10
+
+  text ring_title "THE TRACTION CIRCLE (μN)" @(410,118) size:25 #4ade80 z:15
+  text lbl_fwd_ax "Forward (+F_long)" @(410,185) size:21 #38bdf8 z:15
+  text lbl_lat_ax "Steering (+F_lat)" @(728,430) size:21 #facc15 maxw:180 z:15
+
+  // Force vectors radiating from contact patch (410,430)
+  path v_fwd @(410,430) @(410,230) sharp style:glow w:7 #38bdf8 arrow op:0 z:18
+  path v_lat @(410,430) @(610,430) sharp style:glow w:7 #facc15 arrow op:0 z:18
+  line guide_top @(410,230) to:@(610,230) #94a3b8 sw:2 dashed op:0 z:14
+  line guide_side @(610,430) to:@(610,230) #94a3b8 sw:2 dashed op:0 z:14
+  path v_diag @(410,430) @(610,230) sharp style:glow w:8 #ef4444 arrow op:0 z:20
+  text out_lbl "141% — SLIDE!" @(672,202) size:26 #ef4444 op:0 z:22
+
+  board b_budget @(1180,415) w:640 h:490 title:"One Budget, Two Axes" align-eq
+    F_total = sqrt(F_long^2 + F_lat^2) <= mu·N
+    100% fwd only:  sqrt(1^2 + 0^2) = 1.00
+    100% turn only: sqrt(0^2 + 1^2) = 1.00
+    Both at 100%:   sqrt(1^2 + 1^2) = 1.41
+
+  text slip_note "Past peak slip angle (~6°–10°), elastic rubber tears into kinetic sliding — grip actually drops." @(410,705) size:20 #fca5a5 maxw:620 op:0 z:22
+
+  beat "A tyre doesn't carry two separate grip tanks—it shares one single friction limit, μN, drawn as a circle."
+    @0%:   grip_ring draw dur:0.8s | contact_patch pop ease:spring
+    @45%:  b_budget write 1 dur:0.9s | b_budget varcolor mu #4ade80
+
+  beat "Spend 100% accelerating in a straight line, and the arrow reaches the rim safely."
+    @0%:   v_fwd fade 1 dur:0.15s | v_fwd draw dur:0.55s | sfx pop pitch:+2
+    @45%:  b_budget write 2 dur:0.75s
+
+  beat "Spend 100% steering around a corner instead, and you sit right on the rim again."
+    @0%:   v_fwd fade 0.25 dur:0.35s | v_lat fade 1 dur:0.15s | v_lat draw dur:0.55s | sfx pop pitch:+3
+    @45%:  b_budget write 3 dur:0.75s
+
+  beat "Ask for both at once, and perpendicular vectors add by Pythagoras to √2 ≈ ==141%==—punching straight out of the circle."
+    @0%:   v_fwd fade 1 dur:0.25s | guide_top fade 1 dur:0.3s | guide_side fade 1 dur:0.3s
+    @30%:  v_diag fade 1 dur:0.1s | v_diag draw dur:0.45s | b_budget write 4 dur:0.85s | b_budget circle 4 "1.41" #ef4444
+    @65%:  fx burst @(610,230) #ef4444 | cam shake amp:10 dur:0.3s | out_lbl pop ease:spring | sfx impact weight:heavy
+
+  beat "Once rubber stretches past roughly 6° to 10° of slip angle, static grip snaps into kinetic sliding—so you understeer or spin out."
+    @0%:   slip_note pop ease:smooth | grip_ring color #ef4444 dur:0.4s
+    @55%:  grip_ring color #22c55e dur:0.6s
+
+scene "Real Corner: 15% vs 60%" transition:slide
+  // Persistent circle position for smooth continuity
+  circle patch_bg @(410,430) r:200 #0f172a op:0.88 flat z:5
+  ring grip_ring @(410,430) w:400 h:400 #22c55e sw:5 z:8
+  line ax_h @(185,430) to:@(635,430) #475569 sw:2 dashed z:6
+  line ax_v @(410,205) to:@(410,655) #475569 sw:2 dashed z:6
+  rect contact_patch @(410,430) w:28 h:46 #334155 stroke:#94a3b8 z:10
+
+  text ring_title "CORNERING TRADE-OFF" @(410,118) size:25 #4ade80 z:15
+  text lbl_fwd_ax "Forward (+F_long)" @(410,185) size:21 #38bdf8 z:15
+  text lbl_lat_ax "Steering (+F_lat)" @(728,430) size:21 #facc15 maxw:180 z:15
+
+  // 1) 15% fwd (30px up) + 95% turn (190px right) = 192.4px = 96.2% (SAFE)
+  path v_safe15 @(410,430) @(600,400) sharp style:glow w:7 #22c55e arrow op:0 z:20
+  text t_safe15 "96.2% ✓" @(668,386) size:24 #4ade80 op:0 z:22
+
+  // 2) 60% fwd (120px up) + 95% turn (190px right) = 224.7px = 112.4% (SKID)
+  path v_over60 @(410,430) @(600,310) sharp style:glow w:7 #ef4444 arrow op:0 z:20
+  text t_over60 "112.4% ✗" @(678,288) size:24 #ef4444 op:0 z:22
+
+  // 3) Exact 3-4-5 triangle: 60% fwd (120px up) + 80% turn (160px right) = 200px = 100%
+  line tri_lat @(410,430) to:@(570,430) #facc15 sw:4 dashed op:0 z:16
+  line tri_fwd @(570,430) to:@(570,310) #38bdf8 sw:4 dashed op:0 z:16
+  path v_345 @(410,430) @(570,310) sharp style:glow w:8 #facc15 arrow op:0 z:21
+  text lbl_80 "80%" @(490,460) size:22 #facc15 op:0 z:22
+  text lbl_60 "60%" @(605,375) size:22 #38bdf8 op:0 z:22
+
+  board b_split @(1180,415) w:640 h:490 title:"Three Real Demands" align-eq
+    15% + 95%: sqrt(0.15^2 + 0.95^2) = 96.2%
+    60% + 95%: sqrt(0.60^2 + 0.95^2) = 112.4%
+    60% + 80%: sqrt(0.60^2 + 0.80^2) = 100.0%
+
+  text rule_txt "To accelerate harder out of a corner, you must unwind the wheel first." @(410,705) size:21 #e2e8f0 maxw:620 op:0 z:22
+
+  beat "Around a steady corner, light ~15% maintenance throttle just beats air drag, leaving room for 95% turning grip—96.2% total, safely inside."
+    @0%:   v_safe15 fade 1 dur:0.15s | v_safe15 draw dur:0.55s | t_safe15 pop | sfx pop pitch:+3
+    @40%:  b_split write 1 dur:0.85s | b_split boxline 1 #22c55e
+
+  beat "Mash the throttle to 60% without unwinding the wheel, and total demand rockets to ==112.4%==—straight past the rim."
+    @0%:   v_safe15 fade 0.2 dur:0.3s | v_over60 fade 1 dur:0.15s | v_over60 draw dur:0.5s
+    @40%:  b_split write 2 dur:0.85s | b_split cancel 2 "112.4%" #ef4444
+    @65%:  t_over60 pop | fx burst @(600,310) #ef4444 | cam shake amp:8 dur:0.25s | sfx impact weight:mid
+
+  beat "Drop your turning ask to 80%, and the classic 3–4–5 right triangle lands dead on the 100% rim. That's the trade."
+    @0%:   v_over60 fade 0.15 dur:0.3s | t_over60 fade 0.2 dur:0.3s
+    @15%:  tri_lat fade 1 dur:0.35s | lbl_80 fade 1 dur:0.25s | tri_fwd fade 1 dur:0.35s | lbl_60 fade 1 dur:0.25s
+    @45%:  v_345 fade 1 dur:0.15s | v_345 draw dur:0.5s | b_split write 3 dur:0.85s | b_split boxline 3 #facc15
+    @80%:  rule_txt pop ease:smooth
+
+scene "The Speed Trap: v²" transition:slide
+  def race_car
+    group wheel_fl pivot:(24,-22)
+      rect tyre_fl 24,-22 w:17 h:8 #0f172a flat
+    end
+    group wheel_fr pivot:(24,22)
+      rect tyre_fr 24,22 w:17 h:8 #0f172a flat
+    end
+    rect wheel_rl -24,-22 w:19 h:10 #0f172a flat
+    rect wheel_rr -24,22 w:19 h:10 #0f172a flat
+    path fwing "M38,-23 L46,-20 L46,20 L38,23 Z" #f8fafc
+    path rwing "M-47,-24 L-36,-24 L-36,24 L-47,24 Z" #0f172a
+    path chassis "M-38,-14 L-12,-18 L18,-13 L43,-5 L47,0 L43,5 L18,13 L-12,18 L-38,14 Z" #ef4444
+    path cockpit "M-14,-8 L10,-7 L12,0 L10,7 L-14,8 Z" #0ea5e9 gloss
+  end
+
+  def race_car_green
+    rect wheel_fl 24,-22 w:17 h:8 #0f172a flat
+    rect wheel_fr 24,22 w:17 h:8 #0f172a flat
+    rect wheel_rl -24,-22 w:19 h:10 #0f172a flat
+    rect wheel_rr -24,22 w:19 h:10 #0f172a flat
+    path fwing "M38,-23 L46,-20 L46,20 L38,23 Z" #f8fafc
+    path rwing "M-47,-24 L-36,-24 L-36,24 L-47,24 Z" #0f172a
+    path chassis "M-38,-14 L-12,-18 L18,-13 L43,-5 L47,0 L43,5 L18,13 L-12,18 L-38,14 Z" #22c55e
+    path cockpit "M-14,-8 L10,-7 L12,0 L10,7 L-14,8 Z" #0f172a gloss
+  end
+
+  // Corner geometry + gravel runoff on left half
+  rect gravel @(660,340) w:210 h:260 #451a03 op:0.65 stroke:#78350f z:2
+  text gr_lbl "GRAVEL" @(690,245) size:17 #fdba74 z:4
+  path corner_road @(120,280) @(420,280) @(565,425) @(575,650) smooth w:170 #1e293b z:5
+  path p_slow @(120,280) @(420,280) @(565,425) @(575,650) smooth style:glow w:5 #22c55e z:8
+  path p_fast @(120,280) @(455,280) @(630,320) @(720,415) smooth style:glow w:5 #ef4444 z:8
+
+  shape car_ok use:race_car_green @(140,280) w:82 h:44 shadow z:15
+  shape car_over use:race_car @(140,280) w:82 h:44 op:0 shadow z:16
+  text corner_hdr "SAME CORNER RADIUS (r)" @(410,140) size:24 #e2e8f0 z:18
+
+  board b_speed @(1175,285) w:630 h:250 title:"Why Speed Bites Back" align-eq
+    F_lat = frac(m·v^2, r)
+    v -> 2·v   ==>   F_lat -> 4×
+
+  bar bar_1x "Speed = 1×" 0..100 @(1175,515) w:540 h:52 #22c55e
+  bar bar_2x "Speed = 2×" 0..100 @(1175,615) w:540 h:52 #ef4444
+  text cap_note "Grip limit stays at 100%. ==Doubling speed quadruples== sideways demand." @(1175,705) size:21 #fde047 maxw:580 op:0 z:22
+
+  beat "Even if you lift off the throttle completely, high speed swallows the circle by itself."
+    @0%:   b_speed write 1 dur:0.8s | bar_1x set 25 dur:0.7s | bar_2x set 25 dur:0.7s
+    @30%:  car_ok follow p_slow dur:2.0s ease:linear orient trail | sfx whoosh dur:0.5
+
+  beat "Sideways turning force scales with speed squared: double your speed around the same corner, and you need ==4× the grip==."
+    @0%:   b_speed write 2 dur:0.85s | b_speed circle 2 "4×" #ef4444
+    @30%:  car_over fade 1 dur:0.15s | car_over follow p_fast dur:1.0s ease:out orient trail | bar_2x set 100 dur:0.9s
+    @65%:  fx burst @(720,415) #ef4444 | cam shake amp:10 dur:0.3s | sfx impact weight:heavy | cap_note pop
+
+scene "How Engineers Grow the Circle" transition:slide
+  // Starts smaller (w:300 = r:150px) so the exact same red vector spills outside!
+  circle grow_bg @(450,425) r:150 #0f172a op:0.85 flat z:4
+  ring grip_ring @(450,425) w:300 h:300 #ef4444 sw:5 z:8
+  rect contact_patch @(450,425) w:24 h:40 #334155 stroke:#94a3b8 z:10
+  // Fixed demand vector: dx=140, dy=-105 -> length = 175px
+  path vec_old @(450,425) @(590,320) sharp style:glow w:8 #facc15 arrow z:15
+
+  text ring_state "Road Car Limit (Small Circle)" @(450,695) size:24 #f87171 z:18
+  text dem_lbl "Same Corner Demand" @(642,292) size:20 #facc15 maxw:160 z:18
+
+  board b_grow @(1175,415) w:630 h:420 title:"Growing F_max = μN" align-eq
+    F_max = mu · N
+    Slicks  ->  mu ↑  (more rubber grip)
+    Wings   ->  N ↑   (downforce load)
+    One circle — just much wider
+
+  beat "You can't turn one circle into two separate 100% budgets. Engineers cheat by making the whole circle bigger."
+    @0%:   b_grow write 1 dur:0.75s | vec_old pulse | fx burst @(590,320) #ef4444
+
+  beat "Soft racing slicks raise μ, giving rubber more interlocking surface contact against the tarmac."
+    @0%:   grip_ring scale 1.22 dur:0.85s ease:out | grow_bg scale 1.22 dur:0.85s ease:out | grip_ring color #facc15 dur:0.5s
+    @25%:  b_grow write 2 dur:0.8s | ring_state label "Slicks: Higher μ" | ring_state color #facc15 | sfx chime pitch:+2
+
+  beat "Aerodynamic wings add downforce, raising N without adding weight—so that exact same turn now sits comfortably inside."
+    @0%:   grip_ring scale 1.50 dur:0.9s ease:spring | grow_bg scale 1.50 dur:0.9s ease:spring | grip_ring color #22c55e dur:0.5s
+    @25%:  b_grow write 3 dur:0.8s | ring_state label "Slicks + Downforce: Massive Margin" | ring_state color #4ade80 | sfx chime pitch:+5
+    @70%:  b_grow write 4 dur:0.75s | b_grow boxline 4 #22c55e
+
+scene "Interactive Traction Lab" transition:fade
+  var fwd = 0.15
+  slider fwd "Forward Force Demand" 0..0.95 step:0.05
+  stage split-proof
+
+  plot trade "Max Lateral Grip vs Forward Force" in:left w:620 h:440 #38bdf8 fn:sqrt(1-x^2) x:0..1 y:0..1.15 tangent:fwd borderless
+
+  text lab_hdr "LIVE TRACTION-CIRCLE CURVE" @(1150,185) size:22 #94a3b8 z:12
+  text r_fwd "Forward Force:  {fwd*100:.0f}%" @(1150,275) size:35 #38bdf8 z:12
+  text r_lat "Max Turning Left:  {sqrt(1-fwd^2)*100:.1f}%" @(1150,355) size:35 #22c55e z:12
+  text r_dem "With 95% Cornering:  {sqrt(fwd^2+0.9025)*100:.1f}% Total" @(1150,450) size:29 #fde047 z:12
+  text r_tip "Between 0% and 20% forward force, the circle top is nearly flat—gentle throttle costs only ~2% turning grip." @(1150,560) size:22 #e2e8f0 maxw:580 z:12
+  text r_tip2 "Push past 60% throttle, and the slope plunges off a cliff. Drag the slider below to test it." @(1150,655) size:22 #f87171 maxw:580 z:12
+
+  beat "Here is the payoff hidden inside the circle's shape: near zero forward force, the tangent is almost completely flat."
+    @0%:   trade draw dur:1.0s | lab_hdr pop
+
+  beat "So ~15% maintenance throttle barely steals ~1% turning grip. Climb past 60% forward thrust, though, and turning capacity plunges."
+    @0%:   fwd animate 0.60 dur:1.5s ease:smooth | sfx tick pitch:+2
+    @52%:  fwd animate 0.90 dur:1.3s ease:smooth | sfx impact weight:light
+
+  beat "That's why fast drivers unwind the wheel before planting their foot. Drag the slider yourself to feel the trade-off."
+    @0%:   fwd animate 0.15 dur:1.4s ease:smooth | r_tip2 pop ease:smooth
+
+```
