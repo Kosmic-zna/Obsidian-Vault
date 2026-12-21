@@ -1148,3 +1148,349 @@ scene "The Diving Winner" transition:none
     @45%:  sfx chime pitch:+7 | p_red rotate -76 dur:0.6s ease:out
 
 ```
+
+```motion
+# Championship Point — Game 3
+theme modern-dark | backdrop clear-black | stroke clean | grade film | light 315 | coords px | ratio 16:9 | hud off | music tense | ambient drone
+
+scene "Championship Point"
+
+  // ── Bespoke Articulated Assets ────────────────────────────
+  def fan_sil
+    circle fhead 0,-8 r:7 #1e293b flat
+    path fbody "-11,10 C-11,-1 11,-1 11,10 Z" #172033 flat
+  end
+
+  def umpire_chair
+    path leg_l "-16,46 L-6,-6 L-2,-6 L-12,46 Z" #cbd5e1 flat
+    path leg_r "16,46 L6,-6 L2,-6 L12,46 Z" #cbd5e1 flat
+    rect rung1 0,32 w:26 h:3 #94a3b8 flat
+    rect rung2 0,18 w:21 h:3 #94a3b8 flat
+    rect rung3 0,4 w:16 h:3 #94a3b8 flat
+    rect seat 0,-6 w:28 h:6 #334155 flat
+    rect backrest -10,-20 w:5 h:22 #475569 flat
+    circle uhead 2,-31 r:6 #d9a077 flat
+    path uhair "-4,-33 C-3,-39 7,-39 8,-33 Z" #0f172a flat
+    path utorso "-8,-24 L8,-24 L10,-8 L-8,-8 Z" #f8fafc flat
+    rect tablet 12,-14 w:8 h:5 #0f172a flat
+  end
+
+  def player_red
+    group leg_l pivot:(-4,10)
+      tube thigh_l "M-4,10 L-13,25" sw:7 #c9926b
+      tube shin_l "M-13,25 L-17,38" sw:5.5 #c9926b
+      rect sock_l -16,35 w:6 h:6 #f8fafc flat
+      path shoe_l "M-21,39 L-8,39 L-6,43 L-21,43 Z" #f8fafc flat
+      rect sole_l -14,42 w:15 h:2 #ef4444 flat
+    end
+    group leg_r pivot:(5,10)
+      tube thigh_r "M5,10 L14,25" sw:7.5 #e0aa82
+      tube shin_r "M14,25 L16,38" sw:6 #e0aa82
+      rect sock_r 16,35 w:6 h:6 #f8fafc flat
+      path shoe_r "M11,39 L26,39 L29,43 L11,43 Z" #f8fafc flat
+      rect sole_r 20,42 w:18 h:2 #ef4444 flat
+    end
+    group arm_l pivot:(-6,-12)
+      tube l_upper "M-6,-12 L-19,-3" sw:5.5 #c9926b
+      tube l_fore "M-19,-3 L-27,-12" sw:4.5 #c9926b
+      circle l_hand -28,-13 r:2.8 #c9926b flat
+    end
+    group torso pivot:(0,10)
+      path shorts "M-10,2 L11,2 L14,13 L2,13 L0,9 L-2,13 L-13,13 Z" #0f172a
+      path shirt "M-9,-15 L9,-15 L11,4 L-10,4 Z" #dc2626
+      path stripe "M-9,-6 L10,-12 L10,-7 L-9,-1 Z" #f8fafc op:0.88 flat
+      rect neck -2,-19 w:6 h:6 #e0aa82 flat
+      circle head 2,-26 r:8.5 #e0aa82
+      path hair "M-6,-28 C-5,-37 8,-37 11,-29 C6,-31 -2,-30 -6,-26 Z" #1e293b
+      path hband "M-6,-28 L10,-28 L10,-26 L-6,-26 Z" #f8fafc flat
+      circle eye 6,-25 r:1.2 #0f172a flat
+    end
+    group arm_r pivot:(6,-13)
+      tube sleeve_r "M6,-13 L15,-10" sw:6.5 #dc2626
+      tube r_upper "M13,-10 L21,-4" sw:5 #e0aa82
+      tube r_fore "M21,-4 L28,-12" sw:4.2 #e0aa82
+      rect wrist 26,-11 w:4 h:3 #f8fafc flat
+      circle r_hand 29,-13 r:2.8 #e0aa82 flat
+      tube shaft "M29,-13 L38,-28" sw:1.8 #cbd5e1
+      ellipse rhead 41,-34 w:11 h:14 #f8fafc op:0.22 flat
+      path str1 "M37,-35 L45,-33" #f8fafc op:0.7
+      path str2 "M38,-31 L44,-29" #f8fafc op:0.7
+      path str3 "M40,-40 L42,-28" #f8fafc op:0.7
+      path rrim "M36,-38 C39,-44 46,-41 46,-33 C46,-25 38,-25 36,-31 L36,-37.5" #facc15
+    end
+  end
+
+  def player_cyan
+    group leg_l pivot:(4,10)
+      tube thigh_l "M4,10 L13,25" sw:7 #c9926b
+      tube shin_l "M13,25 L17,38" sw:5.5 #c9926b
+      rect sock_l 16,35 w:6 h:6 #f8fafc flat
+      path shoe_l "M21,39 L8,39 L6,43 L21,43 Z" #f8fafc flat
+      rect sole_l 14,42 w:15 h:2 #0ea5e9 flat
+    end
+    group leg_r pivot:(-5,10)
+      tube thigh_r "M-5,10 L-14,25" sw:7.5 #e0aa82
+      tube shin_r "M-14,25 L-16,38" sw:6 #e0aa82
+      rect sock_r -16,35 w:6 h:6 #f8fafc flat
+      path shoe_r "M-11,39 L-26,39 L-29,43 L-11,43 Z" #f8fafc flat
+      rect sole_r -20,42 w:18 h:2 #0ea5e9 flat
+    end
+    group arm_l pivot:(6,-12)
+      tube l_upper "M6,-12 L19,-3" sw:5.5 #c9926b
+      tube l_fore "M19,-3 L27,-12" sw:4.5 #c9926b
+      circle l_hand 28,-13 r:2.8 #c9926b flat
+    end
+    group torso pivot:(0,10)
+      path shorts "M10,2 L-11,2 L-14,13 L-2,13 L0,9 L2,13 L13,13 Z" #1e293b
+      path shirt "M9,-15 L-9,-15 L-11,4 L10,4 Z" #f8fafc
+      path stripe "M9,-6 L-10,-12 L-10,-7 L9,-1 Z" #0284c7 op:0.92 flat
+      rect neck 2,-19 w:6 h:6 #e0aa82 flat
+      circle head -2,-26 r:8.5 #e0aa82
+      path hair "M6,-28 C5,-37 -8,-37 -11,-29 C-6,-31 2,-30 6,-26 Z" #0f172a
+      path hband "M6,-28 L-10,-28 L-10,-26 L6,-26 Z" #0ea5e9 flat
+      circle eye -6,-25 r:1.2 #0f172a flat
+    end
+    group arm_r pivot:(-6,-13)
+      tube sleeve_r "M-6,-13 L-15,-10" sw:6.5 #0284c7
+      tube r_upper "M-13,-10 L-21,-4" sw:5 #e0aa82
+      tube r_fore "M-21,-4 L-28,-12" sw:4.2 #e0aa82
+      rect wrist -26,-11 w:4 h:3 #0ea5e9 flat
+      circle r_hand -29,-13 r:2.8 #e0aa82 flat
+      tube shaft "M-29,-13 L-38,-28" sw:1.8 #cbd5e1
+      ellipse rhead -41,-34 w:11 h:14 #e0f2fe op:0.24 flat
+      path str1 "M-37,-35 L-45,-33" #f8fafc op:0.7
+      path str2 "M-38,-31 L-44,-29" #f8fafc op:0.7
+      path str3 "M-40,-40 L-42,-28" #f8fafc op:0.7
+      path rrim "M-36,-38 C-39,-44 -46,-41 -46,-33 C-46,-25 -38,-25 -36,-31 L-36,-37.5" #38bdf8
+    end
+  end
+
+  def shuttle_pro
+    path skirt "M-32,-18 L-6,-6 L-6,6 L-32,18 Z" #f8fafc op:0.94
+    path rib1 "M-31,-14 L-6,-4" #cbd5e1
+    path rib2 "M-32,-5 L-6,-1" #cbd5e1
+    path rib3 "M-32,5 L-6,1" #cbd5e1
+    path rib4 "M-31,14 L-6,4" #cbd5e1
+    rect band -8,0 w:4 h:12 #ef4444 flat
+    path cork "M-6,-6 C4,-7 10,-3 10,0 C10,3 4,7 -6,6 Z" #f8fafc
+  end
+
+  // ── Plane 1: Dark Stadium Bowl, LED Boards & Overhead Trusses ──
+  rect ceiling @(800,115) w:1640 h:240 #050811 flat layer:bg z:1
+  rect tier_top @(800,260) w:1640 h:120 #09101f flat layer:bg z:2
+  rect tier_mid @(800,360) w:1640 h:110 #0d1629 flat layer:bg z:3
+  rect tier_low @(800,435) w:1640 h:60 #111c33 flat layer:bg z:4
+
+  swarm crowd_hi @(800,275) w:1520 h:90 count:52 use:fan_sil size:26 layout:grid layer:bg z:5 op:0.75
+  swarm crowd_lo @(800,380) w:1540 h:110 count:58 use:fan_sil size:30 layout:grid layer:bg z:6 op:0.85
+  field flashes sparks @(800,315) w:1460 h:200 #f8fafc count:16 speed:0.45 layer:bg z:7
+
+  // Arena roof lighting truss & halogen fixtures
+  rect truss_bar @(800,118) w:1440 h:10 #1e293b flat layer:bg z:8
+  rect lamp1 @(310,126) w:90 h:10 #f8fafc flat aura:#e0f2fe z:9
+  rect lamp2 @(800,126) w:120 h:10 #f8fafc flat aura:#e0f2fe z:9
+  rect lamp3 @(1290,126) w:90 h:10 #f8fafc flat aura:#e0f2fe z:9
+
+  // LED perimeter sponsor boards behind far court edge
+  poly led_wall 220,452 1380,452 1410,506 190,506 #0f172a flat z:10 stroke:#1e3a5f
+  rect led_strip_top @(800,456) w:1165 h:4 #0ea5e9 flat z:11 op:0.8
+  rect led_strip_l @(350,480) w:210 h:32 #7f1d1d flat z:11 op:0.85
+  rect led_strip_c @(800,480) w:320 h:32 #0c4a6e flat z:11 op:0.9
+  rect led_strip_r @(1250,480) w:210 h:32 #7f1d1d flat z:11 op:0.85
+  text led_t1 "TOKYO ARENA" @(350,480) size:16 #fca5a5 z:12
+  text led_t2 "WORLD FINALS · COURT 1" @(800,480) size:17 #e0f2fe z:12
+  text led_t3 "DECIDER · GAME 3" @(1250,480) size:16 #fca5a5 z:12
+
+  // Volumetric stadium spotlight cones
+  beam spot_l from:@(310,130) to:@(470,660) spread:320 #e0f2fe op:0.11 z:14
+  beam spot_c from:@(800,130) to:@(800,645) spread:380 #f8fafc op:0.12 z:14
+  beam spot_r from:@(1290,130) to:@(1140,660) spread:320 #e0f2fe op:0.11 z:14
+
+  // ── Plane 2: Oblique 2.5D Badminton Court (Far Skew +855 / Near Skew +745) ──
+  poly floor_bg -30,505 1630,505 1630,900 -30,900 #07111e flat z:20
+  poly mat_surround 265,505 1450,505 1570,830 -30,830 #0c2340 flat z:22 stroke:#1e3a5f
+  poly court_mat 335,530 1375,530 1450,770 40,770 #047857 flat z:25
+  poly court_shine 335,530 1375,530 1120,660 220,660 #10b981 op:0.12 flat z:26
+
+  // Crisp BWF perspective-foreshortened white court lines
+  line bl_far @(335,530) to:@(1375,530) #f8fafc sw:3.5 z:28
+  line bl_near @(40,770) to:@(1450,770) #f8fafc sw:4.5 z:28
+  line sl_left @(335,530) to:@(40,770) #f8fafc sw:4 z:28
+  line sl_right @(1375,530) to:@(1450,770) #f8fafc sw:4 z:28
+  line sng_far @(313,548) to:@(1381,548) #f8fafc sw:2.5 z:28
+  line sng_near @(62,752) to:@(1444,752) #f8fafc sw:3.2 z:28
+  line ctr_l @(188,650) to:@(619,650) #f8fafc sw:2.8 z:28
+  line ctr_r @(981,650) to:@(1412,650) #f8fafc sw:2.8 z:28
+  line ssl_l @(701,530) to:@(536,770) #f8fafc sw:3 z:28
+  line ssl_r @(1009,530) to:@(954,770) #f8fafc sw:3 z:28
+  line dlsl_l @(394,530) to:@(120,770) #f8fafc sw:2.8 z:28
+  line dlsl_r @(1316,530) to:@(1370,770) #f8fafc sw:2.8 z:28
+  line net_floor @(855,530) to:@(745,770) #cbd5e1 sw:2 op:0.45 z:29
+
+  // Far-side official umpire chair & line judge silhouettes
+  shape ump use:umpire_chair @(892,462) w:96 h:148 z:40 shadow
+  circle lj_l @(282,520) r:10 #334155 z:38
+  circle lj_r @(1426,520) r:10 #334155 z:38
+
+  // ── Ground Contact Shadows (Read 3D Elevation Instantly!) ──
+  ellipse sh_p1 @(470,655) w:110 h:26 #020617 op:0.55 flat z:46
+  ellipse sh_p2 @(1065,650) w:110 h:26 #020617 op:0.55 flat z:46
+  ellipse sh_bird @(965,648) w:20 h:7 #020617 op:0.45 flat z:47
+
+  // ── Angled 2.5D Badminton Net (Far Post 855,435..530 → Near Post 745,640..770) ──
+  line post_far @(855,435) to:@(855,530) #94a3b8 sw:5 z:49
+  poly net_mesh 855,438 745,642 745,705 855,483 #0f172a op:0.44 flat z:58
+  line net_v1 @(840,464) to:@(840,514) #e2e8f0 sw:1 op:0.35 z:59
+  line net_v2 @(824,492) to:@(824,545) #e2e8f0 sw:1 op:0.35 z:59
+  line net_v3 @(809,521) to:@(809,576) #e2e8f0 sw:1 op:0.35 z:59
+  line net_v4 @(793,550) to:@(793,607) #e2e8f0 sw:1 op:0.35 z:59
+  line net_v5 @(778,579) to:@(778,638) #e2e8f0 sw:1 op:0.35 z:59
+  line net_v6 @(763,607) to:@(763,670) #e2e8f0 sw:1 op:0.35 z:59
+  line net_h1 @(855,447) to:@(745,656) #e2e8f0 sw:1 op:0.35 z:59
+  line net_h2 @(855,459) to:@(745,673) #e2e8f0 sw:1 op:0.35 z:59
+  line net_h3 @(855,471) to:@(745,689) #e2e8f0 sw:1 op:0.35 z:59
+  line net_bot @(855,483) to:@(745,705) #cbd5e1 sw:2 op:0.75 z:60
+  poly net_tape 855,432 745,636 745,646 855,441 #f8fafc flat z:61
+  line post_near @(745,640) to:@(745,770) #cbd5e1 sw:7 z:62
+
+  // ── Hero Athletes & Feathered Shuttlecock ─────────────────
+  shape p2 use:player_cyan @(1065,562) w:206 h:206 z:55 shadow
+  shape p1 use:player_red @(470,567) w:212 h:212 z:65 shadow
+  shape shuttle use:shuttle_pro @(965,565) w:34 h:34 z:72
+
+  // High-impact smash speedlines (flashed dynamically on thunderous hits)
+  speedlines sl_r @(800,470) dir:right count:26 #fde047 speed:2.8 op:0 z:78
+  speedlines sl_l @(800,470) dir:left count:26 #7dd3fc speed:2.8 op:0 z:78
+
+  // ── Broadcast Scorebug & Diegetic Callouts (Zero Voiceover) ──
+  rect sb_bg @(800,52) w:560 h:54 #090e1a op:0.90 flat z:90 stroke:#334155
+  rect sb_red_bar @(530,52) w:8 h:54 #ef4444 flat z:91
+  rect sb_cyn_bar @(1070,52) w:8 h:54 #0ea5e9 flat z:91
+  text sb_p1 "V. ROSSI" @(622,52) size:22 #f8fafc z:92
+  text sb_s1 "21" @(742,52) size:30 #facc15 z:92
+  text sb_sep "—" @(800,52) size:22 #64748b z:92
+  text sb_s2 "20" @(858,52) size:30 #f8fafc z:92
+  text sb_p2 "K. TANAKA" @(978,52) size:22 #f8fafc z:92
+  text sb_flag "CHAMPIONSHIP POINT · GAME 3" @(800,98) size:15 #fde047 z:92
+
+  text radar_r "" @(445,255) size:30 #fde047 z:92 op:0
+  text radar_l "" @(1155,255) size:30 #7dd3fc z:92 op:0
+  circle hawkeye_ring @(1345,705) r:34 fill:none #4ade80 sw:5 op:0 z:48
+  text in_badge "IN" @(1345,650) size:28 #4ade80 op:0 z:94
+
+  // ── Hidden Aerodynamic Flight Paths (19 Consecutive Segments) ──
+  path s01 @(965,565) @(805,522) @(640,580) smooth hidden
+  path s02 @(640,580) @(760,260) @(1040,175) @(1270,445) smooth hidden
+  path s03 @(1270,445) @(1010,480) @(495,595) smooth hidden
+  path s04 @(495,595) @(740,210) @(1060,150) @(1295,435) smooth hidden
+  path s05 @(1295,435) @(880,492) @(645,585) smooth hidden
+  path s06 @(645,585) @(792,512) @(905,565) smooth hidden
+  path s07 @(905,565) @(720,255) @(490,215) @(345,445) smooth hidden
+  path s08 @(345,365) @(1120,625) bend:-24 hidden
+  path s09 @(1120,625) @(810,502) @(465,498) smooth hidden
+  path s10 @(465,498) @(805,492) @(1140,515) smooth hidden
+  path s11 @(1140,515) @(800,496) @(515,522) smooth hidden
+  path s12 @(515,522) @(790,500) @(935,588) smooth hidden
+  path s13 @(935,588) @(800,536) @(695,580) smooth hidden
+  path s14 @(695,580) @(920,235) @(1165,148) @(1315,425) smooth hidden
+  path s15 @(1315,345) @(460,625) bend:-26 hidden
+  path s16 @(460,625) @(710,230) @(1020,170) @(1245,445) smooth hidden
+  path s17 @(1245,445) @(775,285) @(285,420) smooth hidden
+  path s18 @(285,320) @(1295,695) bend:-18 hidden
+  path s19 @(1295,695) @(1342,668) @(1382,708) smooth hidden
+
+  // ── Continuous Rally Choreography (Smooth, Zero Voiceover) ──
+  // 0.00s–2.00s: Pre-serve breathing tension
+  at 0.0s: cam @(800,475) zoom:1.06 dur:1.8s ease:smooth | p1.arm_r rotate 26 dur:0.4s | p2.arm_r rotate -24 dur:0.4s | sb_flag pulse
+  +0.4s: p1 move @(470,575) dur:0.35s ease:smooth | p2 move @(1065,570) dur:0.35s ease:smooth
+  +0.4s: p1 move @(470,567) dur:0.35s ease:smooth | p2 move @(1065,562) dur:0.35s ease:smooth
+  +0.4s: p1 move @(470,574) dur:0.35s ease:smooth | p2 move @(1065,568) dur:0.35s ease:smooth
+  +0.4s: p1 move @(470,567) dur:0.35s ease:smooth | p2 move @(1065,562) dur:0.35s ease:smooth
+
+  // Shot 1: Low backhand serve by Tanaka (2.00s → 3.10s)
+  at 2.00s: shuttle follow s01 dur:1.10s ease:out orient trail | sh_bird move @(640,655) dur:1.10s ease:out | p2.arm_r rotate 8 dur:0.18s ease:out | sfx pop pitch:+1 | p1 move @(575,565) dur:0.75s ease:out | sh_p1 move @(575,653) dur:0.75s ease:out | p1.torso rotate 16 dur:0.5s | p1.arm_r rotate 34 dur:0.45s | cam @(760,485) zoom:1.10 dur:0.9s ease:smooth
+  at 2.35s: p2 move @(1140,558) dur:0.70s ease:smooth | sh_p2 move @(1140,646) dur:0.70s ease:smooth
+
+  // Shot 2: Deep net lift by Rossi (3.10s → 4.15s)
+  at 3.10s: shuttle follow s02 dur:1.05s ease:smooth orient trail | sh_bird move @(1270,625) dur:1.05s ease:smooth | sh_bird scale 0.65 dur:0.5s | p1.arm_r rotate -28 dur:0.20s ease:snap | p1.torso rotate -4 dur:0.25s | fx ripple @(640,580) #f8fafc | sfx whoosh dur:0.28 bright:0.6 | p2 move @(1325,535) dur:0.95s ease:out | sh_p2 move @(1325,625) dur:0.95s ease:out | p2.arm_r rotate 36 dur:0.55s | cam @(910,455) zoom:1.04 dur:1.0s ease:smooth
+  at 3.60s: sh_bird scale 1.05 dur:0.5s | p2 move @(1325,495) dur:0.45s ease:out | p2.torso rotate 10 dur:0.25s | p1 move @(445,585) dur:0.65s ease:smooth | sh_p1 move @(445,673) dur:0.65s ease:smooth
+
+  // Shot 3: Tanaka half-smash (4.15s → 4.85s)
+  at 4.15s: shuttle follow s03 dur:0.70s ease:linear orient trail | sh_bird move @(495,675) dur:0.70s ease:linear | p2.arm_r rotate -56 dur:0.14s ease:snap | p2.torso rotate -18 dur:0.18s | p2 move @(1305,540) dur:0.35s ease:in | fx burst @(1270,445) #38bdf8 | sfx impact weight:mid pitch:+2 | cam @(740,490) zoom:1.08 dur:0.65s ease:out | p1.torso rotate 22 dur:0.25s | p1.arm_r rotate 42 dur:0.28s
+
+  // Shot 4: Rossi defensive high clear (4.85s → 6.00s)
+  at 4.85s: shuttle follow s04 dur:1.15s ease:smooth orient trail | sh_bird move @(1295,640) dur:1.15s ease:smooth | sh_bird scale 0.60 dur:0.55s | p1.arm_r rotate -18 dur:0.20s ease:snap | p1.torso rotate 0 dur:0.30s | fx ripple @(495,595) #f8fafc | sfx pop pitch:+3 | p2 move @(1345,545) dur:0.85s ease:out | sh_p2 move @(1345,638) dur:0.85s ease:out | p2.arm_r rotate 38 dur:0.6s | cam @(875,450) zoom:1.02 dur:1.1s ease:smooth
+  at 5.45s: sh_bird scale 1.05 dur:0.50s | p1 move @(530,565) dur:0.65s ease:smooth | sh_p1 move @(530,653) dur:0.65s ease:smooth
+
+  // Shot 5: Tanaka disguised cross sliced drop (6.00s → 6.85s)
+  at 6.00s: shuttle follow s05 dur:0.85s ease:out orient trail | sh_bird move @(645,620) dur:0.85s ease:out | p2.arm_r rotate -38 dur:0.18s ease:snap | fx ripple @(1295,435) #7dd3fc | sfx whoosh dur:0.22 bright:0.5 | p1 move @(575,540) dur:0.80s ease:out | sh_p1 move @(575,628) dur:0.80s ease:out | p1.torso rotate 26 dur:0.45s | p1.arm_r rotate 44 dur:0.4s | cam @(760,500) zoom:1.14 dur:0.8s ease:smooth
+  at 6.30s: p2 move @(1010,552) dur:0.65s ease:out | sh_p2 move @(1010,640) dur:0.65s ease:out
+
+  // Shot 6: Rossi tight net tumble (6.85s → 7.50s)
+  at 6.85s: shuttle follow s06 dur:0.65s ease:smooth orient trail | sh_bird move @(905,632) dur:0.65s ease:smooth | p1.arm_r rotate 12 dur:0.18s ease:out | fx ripple @(645,585) #facc15 | sfx tick pitch:+4 | cam @(805,520) zoom:1.22 dur:0.6s ease:smooth | p2 move @(970,548) dur:0.58s ease:out | sh_p2 move @(970,636) dur:0.58s ease:out | p2.torso rotate -22 dur:0.35s | p2.arm_r rotate -40 dur:0.35s
+
+  // Shot 7: Tanaka attacking lift high to Rossi backhand corner (7.50s → 8.55s)
+  at 7.50s: shuttle follow s07 dur:1.05s ease:smooth orient trail | sh_bird move @(345,650) dur:1.05s ease:smooth | sh_bird scale 0.65 dur:0.5s | p2.arm_r rotate 20 dur:0.20s ease:snap | p2.torso rotate 0 dur:0.25s | fx ripple @(905,565) #38bdf8 | sfx pop pitch:+2 | p1 move @(285,555) dur:0.60s ease:out | sh_p1 move @(285,648) dur:0.60s ease:out | cam @(620,455) zoom:1.08 dur:0.95s ease:smooth
+  // Rossi leaps HIGH into mid-air loading the jump smash!
+  at 8.10s: sh_bird scale 1.05 dur:0.40s | p1 move @(275,432) dur:0.42s ease:out | p1.torso rotate -14 dur:0.22s | p1.arm_r rotate -48 dur:0.22s | p1.leg_l rotate 28 dur:0.2s | p1.leg_r rotate -24 dur:0.2s | p2 move @(1185,570) dur:0.6s ease:out | sh_p2 move @(1185,658) dur:0.6s ease:out | p2.torso rotate -16 dur:0.3s
+
+  // Shot 8: THUNDEROUS JUMP SMASH #1 BY ROSSI (8.55s → 8.97s)
+  at 8.55s: shuttle follow s08 dur:0.42s ease:linear orient trail | sh_bird move @(1120,665) dur:0.42s ease:linear | p1.arm_r rotate 64 dur:0.10s ease:snap | p1.torso rotate 22 dur:0.14s | p1 move @(290,565) dur:0.38s ease:in | p1.leg_l rotate 0 dur:0.25s | p1.leg_r rotate 0 dur:0.25s | fx burst @(345,365) #fde047 | sl_r fade 0.45 dur:0.06s | sfx mix(metal + sub) pitch:+2 @(345,365) | cam shake amp:12 dur:0.20s | radar_r label "372 KM/H" | radar_r fade 1 dur:0.06s
+  at 8.75s: sl_r fade 0 dur:0.22s | cam @(860,490) zoom:1.10 dur:0.40s ease:out
+
+  // Shot 9: Tanaka diving flat drive counter! (8.97s → 9.53s)
+  at 8.97s: shuttle follow s09 dur:0.56s ease:linear orient trail | sh_bird move @(465,642) dur:0.56s ease:linear | p2.arm_r rotate -62 dur:0.10s ease:snap | p2.torso rotate -28 dur:0.14s | p2 move @(1195,585) dur:0.22s ease:out | fx burst @(1120,625) #38bdf8 | sfx impact weight:heavy pitch:+3 | radar_r fade 0 dur:0.30s | p1 move @(395,560) dur:0.48s ease:out | sh_p1 move @(395,648) dur:0.48s ease:out
+  at 9.25s: p2 move @(1180,558) dur:0.28s ease:out | p2.torso rotate -4 dur:0.22s
+
+  // Shot 10: Rossi counter drive (9.53s → 9.99s)
+  at 9.53s: shuttle follow s10 dur:0.46s ease:linear orient trail | sh_bird move @(1140,652) dur:0.46s ease:linear | p1.arm_r rotate 42 dur:0.10s ease:snap | p1.torso rotate 16 dur:0.12s | fx ripple @(465,498) #ef4444 | sfx pop pitch:+4 | p2 move @(1205,556) dur:0.35s ease:out | sh_p2 move @(1205,644) dur:0.35s ease:out | cam shake amp:5 dur:0.12s
+
+  // Shot 11: Tanaka rapid block-drive (9.99s → 10.44s)
+  at 9.99s: shuttle follow s11 dur:0.45s ease:linear orient trail | sh_bird move @(515,648) dur:0.45s ease:linear | p2.arm_r rotate -40 dur:0.10s ease:snap | p2.torso rotate -14 dur:0.12s | fx ripple @(1140,515) #38bdf8 | sfx pop pitch:+5 | p1 move @(445,562) dur:0.35s ease:out | sh_p1 move @(445,650) dur:0.35s ease:out | cam shake amp:5 dur:0.12s
+
+  // Shot 12: Rossi disguised soft drop (10.44s → 11.02s)
+  at 10.44s: shuttle follow s12 dur:0.58s ease:smooth orient trail | sh_bird move @(935,645) dur:0.58s ease:smooth | p1.arm_r rotate 26 dur:0.14s ease:out | fx ripple @(515,522) #facc15 | sfx whoosh dur:0.20 bright:0.4 | p2 move @(1005,556) dur:0.56s ease:out | sh_p2 move @(1005,644) dur:0.56s ease:out | p2.torso rotate -26 dur:0.32s | cam @(805,525) zoom:1.30 dur:0.65s ease:smooth
+
+  // Shot 13: Hairpin NET-CORD CLIP!! (11.02s → 11.70s)
+  at 11.02s: shuttle follow s13 dur:0.68s ease:smooth orient trail | sh_bird move @(695,638) dur:0.68s ease:smooth | p2.arm_r rotate -24 dur:0.16s ease:out | p1 move @(615,550) dur:0.60s ease:out | sh_p1 move @(615,638) dur:0.60s ease:out | p1.torso rotate 24 dur:0.35s
+  // Heart-stopping net-tape graze!
+  at 11.35s: fx ripple @(800,536) #f8fafc | net_tape shake | sfx tick pitch:+7 | cam shake amp:4 dur:0.14s
+
+  // Shot 14: Desperation deep lob by Rossi (11.70s → 12.85s)
+  at 11.70s: shuttle follow s14 dur:1.15s ease:smooth orient trail | sh_bird move @(1315,630) dur:1.15s ease:smooth | sh_bird scale 0.60 dur:0.55s | p1.arm_r rotate -30 dur:0.20s ease:snap | fx ripple @(695,580) #f8fafc | sfx pop pitch:+3 | cam reset dur:0.75s ease:smooth | p2 move @(1355,535) dur:0.85s ease:out | sh_p2 move @(1355,628) dur:0.85s ease:out | p1 move @(400,575) dur:0.85s ease:smooth | sh_p1 move @(400,663) dur:0.85s ease:smooth
+  // Tanaka jumps sky-high for the counter-smash!
+  at 12.40s: sh_bird scale 1.05 dur:0.40s | p2 move @(1365,420) dur:0.42s ease:out | p2.torso rotate 16 dur:0.20s | p2.arm_r rotate 48 dur:0.22s | p2.leg_l rotate -26 dur:0.2s | p2.leg_r rotate 24 dur:0.2s
+
+  // Shot 15: Full-power jump smash by Tanaka (12.85s → 13.31s)
+  at 12.85s: shuttle follow s15 dur:0.46s ease:linear orient trail | sh_bird move @(460,670) dur:0.46s ease:linear | p2.arm_r rotate -64 dur:0.10s ease:snap | p2.torso rotate -22 dur:0.15s | p2 move @(1345,548) dur:0.40s ease:in | p2.leg_l rotate 0 dur:0.25s | p2.leg_r rotate 0 dur:0.25s | fx burst @(1315,345) #7dd3fc | sl_l fade 0.45 dur:0.06s | sfx mix(metal + sub) pitch:+1 @(1315,345) | cam shake amp:12 dur:0.22s | radar_l label "368 KM/H" | radar_l fade 1 dur:0.06s
+  at 13.06s: sl_l fade 0 dur:0.22s
+
+  // Shot 16: Miraculous diving scoop lift by Rossi (13.31s → 14.50s)
+  at 13.31s: shuttle follow s16 dur:1.19s ease:smooth orient trail | sh_bird move @(1245,620) dur:1.19s ease:smooth | sh_bird scale 0.62 dur:0.55s | p1.torso rotate 34 dur:0.14s | p1.arm_r rotate 46 dur:0.14s | p1 move @(385,595) dur:0.18s ease:out | fx burst @(460,625) #f8fafc | sfx impact weight:mid pitch:+2 | radar_l fade 0 dur:0.28s
+  at 13.70s: p1 move @(315,565) dur:0.70s ease:out | sh_p1 move @(315,653) dur:0.70s ease:out | p1.torso rotate -2 dur:0.35s | p2 move @(1295,540) dur:0.70s ease:out | sh_p2 move @(1295,628) dur:0.70s ease:out | p2.arm_r rotate 38 dur:0.4s
+
+  // Shot 17: Tanaka punch clear pushing Rossi deep! (14.50s → 15.12s)
+  at 14.50s: sh_bird scale 1.05 dur:0.4s | shuttle follow s17 dur:0.62s ease:out orient trail | sh_bird move @(285,620) dur:0.62s ease:out | p2.arm_r rotate -46 dur:0.12s ease:snap | sfx whoosh dur:0.24 bright:0.8 | p1 move @(215,535) dur:0.40s ease:out | sh_p1 move @(215,628) dur:0.40s ease:out | cam @(530,430) zoom:1.18 dur:0.52s ease:smooth
+  // Rossi coils and LAUNCHES sky-high — MATCH POINT CLIMAX!
+  at 14.78s: p1 move @(215,392) dur:0.32s ease:out | p1.torso rotate -18 dur:0.18s | p1.arm_r rotate -54 dur:0.18s | p1.leg_l rotate 34 dur:0.18s | p1.leg_r rotate -28 dur:0.18s | p2 move @(1140,565) dur:0.35s ease:out | sh_p2 move @(1140,653) dur:0.35s ease:out
+
+  // Shot 18: CHAMPIONSHIP POINT LEAPING CROSS-COURT WINNER!! (15.12s → 15.56s)
+  at 15.12s: shuttle follow s18 dur:0.44s ease:linear orient trail | sh_bird move @(1295,705) dur:0.44s ease:linear | p1.arm_r rotate 68 dur:0.09s ease:snap | p1.torso rotate 28 dur:0.14s | p1 move @(245,548) dur:0.42s ease:in | p1.leg_l rotate 0 dur:0.25s | p1.leg_r rotate 0 dur:0.25s | fx burst @(285,320) #fde047 | fx flash #fef08a | sl_r fade 0.65 dur:0.05s | sfx mix(metal + sub) pitch:+4 @(285,320) | cam shake amp:18 dur:0.34s | radar_r label "398 KM/H" | radar_r fade 1 dur:0.05s
+  // Tanaka dives full-stretch hopelessly short!
+  at 15.18s: p2 move @(1220,618) dur:0.35s ease:out | p2.torso rotate -42 dur:0.20s | p2.arm_r rotate -50 dur:0.20s | cam @(1080,560) zoom:1.18 dur:0.42s ease:out
+  at 15.38s: sl_r fade 0 dur:0.22s
+
+  // Shot 19: Shuttle clips the white chalk corner line — IN!! (15.56s → 16.04s)
+  at 15.56s: shuttle follow s19 dur:0.48s ease:out orient | sh_bird move @(1382,720) dur:0.48s ease:out | fx burst @(1295,695) #f8fafc | fx ripple @(1295,695) #4ade80 | sfx impact weight:heavy pitch:-1 | hawkeye_ring fade 1 dur:0.15s | hawkeye_ring pulse | in_badge fade 1 dur:0.18s | in_badge pop ease:spring
+
+  // 16.04s–21.50s: Score flips 21→22, Champion Celebration & Arena Confetti!
+  at 16.15s: sb_s1 label "22" | sb_s1 pop ease:spring | sb_flag label "GAME, SET & MATCH · V. ROSSI" | sb_flag color #4ade80 | sb_flag pop | radar_r fade 0 dur:0.3s | sfx chime pitch:+5 | sfx swell dur:1.8
+  at 16.40s: fx confetti @(800,180) #facc15 | fx confetti @(520,220) #ef4444 | fx confetti @(1080,220) #38bdf8 | cam reset dur:1.4s ease:smooth
+  // Rossi drops to triumphant celebration; Tanaka stands up nodding in respect
+  at 16.55s: p1 move @(370,560) dur:0.75s ease:out | sh_p1 move @(370,648) dur:0.75s ease:out | p1.torso rotate -10 dur:0.35s | p1.arm_r rotate -48 dur:0.25s | p1.arm_l rotate 50 dur:0.25s
+  at 17.20s: p2 move @(1215,575) dur:0.80s ease:out | sh_p2 move @(1215,663) dur:0.80s ease:out | p2.torso rotate 0 dur:0.4s | p2.arm_r rotate 10 dur:0.4s
+  at 18.20s: p1 move @(370,545) dur:0.24s ease:out | p1.arm_r rotate -56 dur:0.2s | fx confetti @(800,160) #4ade80
+  at 18.45s: p1 move @(370,562) dur:0.24s ease:in
+  at 19.60s: cam @(800,480) zoom:1.05 dur:1.8s ease:smooth
+
+```
