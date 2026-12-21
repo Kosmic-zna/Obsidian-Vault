@@ -404,3 +404,422 @@ scene "High-Level Rally"
   caption "==Unreturnable smash== ends the seven-shot rally!" at:5.8s dur:3.0s
   narrate "No chance on that one. A brutal overhead smash closes out the rally." at:5.8s dur:3.0s
 ```
+
+
+
+```motion
+# Quantum Mechanics — In Plain English
+theme kurzgesagt | backdrop deep-space | stroke clean | grade kurzgesagt | hud off | music wonder | ambient space | light 315 | coords px | ratio 16:9
+
+// === Bespoke Hero Art (Split-Layer Baked) ===
+def marble_ball
+  circle sphere 0,0 r:42 #fb7185 grad:#fda4af->#9f1239 gloss
+  circle rim 0,0 r:44 fill:none border:#fda4af op:0.25
+end
+
+def bridge_peg
+  rect base 0,34 w:44 h:14 #64748b grad:#94a3b8->#334155
+  rect post 0,0 w:22 h:66 #cbd5e1 grad:#f8fafc->#64748b gloss
+  circle cap 0,-34 r:12 #facc15 grad:#fef08a->#ca8a04 gloss
+end
+
+def emitter_gun
+  rect body -12,0 w:56 h:44 #334155 grad:#64748b->#1e293b gloss
+  rect coil -12,0 w:8 h:48 #38bdf8 repeat:3x1 dx:14 dy:0
+  rect barrel 24,0 w:28 h:20 #94a3b8 grad:#e2e8f0->#475569
+  circle tip 38,0 r:8 #67e8f9 grad:#e0f2fe->#0284c7 gloss
+end
+
+def obs_eye
+  path rim "M-48,0 Q0,-42 48,0 Q0,42 -48,0 Z" #1e293b
+  path lid "M-42,0 Q0,-34 42,0 Q0,34 -42,0 Z" #f8fafc grad:#ffffff->#cbd5e1
+  group iris pivot:(0,0)
+    circle outer_i 0,0 r:19 #38bdf8 grad:#7dd3fc->#0369a1
+    circle pupil 0,0 r:9 #0f172a
+    circle glint -4,-4 r:4 #f8fafc
+  end
+end
+
+def crystal_src
+  path body "M0,-44 L30,0 L0,44 L-30,0 Z" #a855f7 grad:#e9d5ff->#6b21a8 gloss
+  path facet1 "M0,-44 L30,0 L0,0 Z" #c084fc op:0.65
+  path facet2 "M0,44 L-30,0 L0,0 Z" #7e22ce op:0.65
+end
+
+def ent_orb
+  circle halo 0,0 r:42 #38bdf8 op:0.22
+  circle core 0,0 r:26 #38bdf8 grad:#bae6fd->#0284c7 gloss
+  group sat_ring pivot:(0,0)
+    circle d1 0,-38 r:5 #facc15
+    circle d2 38,0 r:5 #facc15
+    circle d3 0,38 r:5 #facc15
+    circle d4 -38,0 r:5 #facc15
+  end
+end
+
+def atom_mini
+  circle halo 0,0 r:44 #38bdf8 op:0.14
+  circle nuc 0,0 r:12 #fb7185 grad:#fda4af->#be123c gloss
+  group e_ring pivot:(0,0)
+    circle e_a 34,0 r:6 #67e8f9
+    circle e_b -34,0 r:6 #67e8f9
+  end
+end
+
+// =========================================================================
+// SCENE 1 — HOOK: MARBLES vs A PLUCKED STRING
+// =========================================================================
+scene "Not Tiny Marbles"
+  field bg_s1 stars @(800,450) w:1600 h:900 #cbd5e1 count:32 speed:0.25 layer:bg
+  rays rays1 @(1175,410) r:340 count:12 #38bdf8 spin:7 op:0.12 layer:bg blur:3
+
+  kinetic k_hook "NOT TINY MARBLES" @(800,98) size:62 #facc15
+  text k_sub "The whole quantum rulebook behaves more like a **plucked string**." @(800,156) size:24 #cbd5e1 op:0
+
+  // Left: Everyday Marble (Classical picture)
+  text l1_hd "**EVERYDAY WORLD**" @(415,245) size:25 #fb7185
+  line ramp1 @(185,505) to:@(645,505) #64748b sw:5
+  shape m1 use:marble_ball @(220,463) w:78 h:78 shadow layer:mid z:6
+  text l1_cap "Solid ball rolls smoothly\nanywhere along the ramp.\nExact spot & exact speed." @(415,610) size:21 #cbd5e1 maxw:440 op:0
+
+  // Divider
+  line div1 @(800,220) to:@(800,680) #334155 sw:2 dashed
+
+  // Right: Quantum Plucked String (Single analogy anchor)
+  text r1_hd "**TINY QUANTUM WORLD**" @(1185,245) size:25 #38bdf8
+  shape peg1_l use:bridge_peg @(935,455) w:48 h:110 shadow layer:mid z:6
+  shape peg1_r use:bridge_peg @(1435,455) w:48 h:110 shadow layer:mid z:6
+  sim_wave str_hook @(1185,430) w:490 h:140 mode:standing f1:2 f2:2 phase:0 #38bdf8 #67e8f9
+  text r1_cap "Ripples across the whole string —\nonly **allowed notes** fit between pegs,\nand it snaps to a dot when caught." @(1185,610) size:21 #e2e8f0 maxw:480 op:0
+
+  text s1_bot "One string analogy unlocks four big rules — let's pluck through them." @(800,725) size:22 #facc15 op:0
+
+  beat "Forget sci-fi jargon for a moment. Everyone imagines atoms and electrons as microscopic marbles bouncing around — until that picture breaks completely."
+    @0%:   k_hook pop ease:spring | l1_hd pop | ramp1 draw dur:0.6s | m1 pop ease:spring
+    @45%:  m1 move @(605,463) dur:1.6s ease:smooth | l1_cap pop | sfx pop
+
+  beat "Down at the smallest scales, nature acts much more like a plucked string pinned between two pegs — rippling across space with only certain patterns allowed."
+    @0%:   div1 draw dur:0.4s | r1_hd pop | peg1_l pop ease:spring | peg1_r pop ease:spring | str_hook pop
+    @35%:  k_sub pop | r1_cap pop | sfx chime
+
+  beat "Keep this single string in mind. It explains almost everything strange about quantum mechanics — and we'll flag the one spot where it stops matching."
+    @0%:   s1_bot pop | fx burst str_hook #38bdf8
+
+// =========================================================================
+// SCENE 2 — RULE 1: QUANTISATION (ALLOWED NOTES & ATOMIC SHELLS)
+// =========================================================================
+scene "Rule 1: Only Certain Notes Fit" transition:slide
+  var n = 1
+  slider n "Try harmonic number n (1 to 3)" 1..3 step:1
+
+  field bg_s2 stars @(800,450) w:1600 h:900 #cbd5e1 count:26 speed:0.2 layer:bg
+
+  text s2_hd "**RULE 1: QUANTISATION — FIXED CHUNKS**" @(800,52) size:34 #f8fafc
+  line s2_ul @(320,80) to:@(1280,80) #38bdf8 sw:2.5
+
+  // Left: Pinned String showing n=1, n=2, n=3 vs broken n=1.5!
+  shape peg2_l use:bridge_peg @(155,340) w:48 h:110 shadow layer:mid z:8
+  shape peg2_r use:bridge_peg @(735,340) w:48 h:110 shadow layer:mid z:8
+
+  sim_wave sw_n1 @(445,315) w:570 h:170 mode:standing f1:1 f2:1 phase:0 #4ade80 #4ade80
+  sim_wave sw_n2 @(445,315) w:570 h:170 mode:standing f1:2 f2:2 phase:0 #38bdf8 #38bdf8 op:0
+  sim_wave sw_n3 @(445,315) w:570 h:170 mode:standing f1:3 f2:3 phase:0 #facc15 #facc15 op:0
+
+  // Illegal fractional wave (misses the right peg!)
+  path bad_wave @(160,315) @(255,235) @(350,315) @(445,395) @(540,315) @(635,235) @(730,270) smooth w:5 #fb7185 dashed op:0
+  text bad_lbl "**n = 1.5** → Misses the peg! (NOT allowed)" @(445,455) size:21 #fb7185 op:0
+
+  text sw_lbl "Whole-number humps: **n = {n:.0f}**   |   Energy ≈ **{n*n:.0f} × E₁**" @(445,515) size:23 #f8fafc
+  text sw_why "A 'quantum' simply means a ==discrete step==,\njust like musical notes instead of a smooth siren." @(445,595) size:21 #cbd5e1 maxw:580 op:0
+
+  // Divider
+  line div2 @(815,125) to:@(815,695) #334155 sw:2 dashed
+
+  // Right: Why atoms don't collapse (Electron hops between whole-number shells!)
+  text r2_hd "**INSIDE AN ATOM**" @(1210,145) size:25 #facc15
+  shape a_core use:atom_mini @(1210,365) w:92 h:92 layer:mid z:6
+  ring sh_1 @(1210,365) w:170 h:170 #4ade80 sw:2.5 layer:mid
+  ring sh_2 @(1210,365) w:280 h:280 #38bdf8 sw:2.5 dashed layer:mid
+  ring sh_3 @(1210,365) w:390 h:390 #facc15 sw:2.5 dashed layer:mid
+  circle el_hop @(1295,365) r:11 #67e8f9 aura:#38bdf8 layer:fg z:12
+  circle photon @(1295,365) r:9 #fde047 aura:#facc15 layer:fg z:13 op:0
+
+  text l_s1 "n = 1" @(1312,424) size:17 #4ade80
+  text l_s2 "n = 2" @(1368,452) size:17 #38bdf8
+  text l_s3 "n = 3" @(1422,482) size:17 #facc15
+
+  board b_quant @(1210,636) w:580 h:145 align-eq
+    Harmonic:  n = {n:.0f}  (whole numbers only)
+    Energy step:  E = n^2 · E_1 = {n*n:.0f} · E_1
+
+  text s2_bot "Same pin rule stops electrons spiralling into the nucleus." @(800,740) size:20 #94a3b8 op:0
+
+  beat "First rule: quantisation. Pin a string at both ends and it can ring with one hump, two humps, or three — clean whole numbers."
+    @0%:   s2_hd draw dur:0.5s | s2_ul draw dur:0.4s | peg2_l pop | peg2_r pop | sw_n1 pop | sw_lbl pop
+    @42%:  sw_n1 fade 0 dur:0.25s | sw_n2 fade 1 dur:0.35s | n animate 2 dur:0.3s | sfx pop
+    @74%:  sw_n2 fade 0 dur:0.25s | sw_n3 fade 1 dur:0.35s | n animate 3 dur:0.3s | sfx pop
+
+  beat "Try fitting one and a half humps between those pegs. The wave slams into the right peg off-centre and cancels itself out — nature forbids fractional notes."
+    @0%:   sw_n3 fade 0 dur:0.25s | bad_wave draw dur:0.9s | bad_lbl pop | sfx impact weight:light
+    @58%:  sw_why pop
+
+  beat "An electron trapped around a nucleus follows the same logic. It can only settle on whole-number shells, jumping between them by absorbing or spitting out a packet of light."
+    @0%:   bad_wave fade 0 dur:0.25s | bad_lbl fade 0 dur:0.25s | sw_n2 fade 1 dur:0.35s | n animate 2 dur:0.2s
+    @15%:  div2 draw dur:0.3s | r2_hd pop | a_core pop | sh_1 draw dur:0.4s | sh_2 draw dur:0.4s | sh_3 draw dur:0.4s | l_s1 pop | l_s2 pop | l_s3 pop | el_hop pop
+    @50%:  el_hop move @(1350,365) dur:0.45s ease:snap | b_quant write 1 dur:0.7s | b_quant write 2 dur:0.7s
+    @76%:  el_hop move @(1295,365) dur:0.4s ease:snap | photon show | photon move @(1520,250) dur:0.9s ease:out | fx burst el_hop #fde047 | s2_bot pop | sfx chime
+
+  quiz "Why can't an electron rest halfway between shell n = 1 and shell n = 2 inside an atom?" explain:"Just like a pinned string refuses 1.5 humps, an electron's wave must wrap neatly into whole numbers to stay stable."
+    A: Because the nucleus repels it away
+    B*: Only whole-number wave patterns fit without cancelling out
+    C: Because light pushes it back into shell 1
+
+// =========================================================================
+// SCENE 3 — RULE 2: DOUBLE SLIT (WAVE IN FLIGHT, DOT ON LANDING)
+// =========================================================================
+scene "Rule 2: Ripples Travel, Dots Land" transition:slide
+  field bg_s3 stars @(800,450) w:1600 h:900 #cbd5e1 count:26 speed:0.2 layer:bg
+
+  text s3_hd "**RULE 2: WAVE IN FLIGHT, DOT ON LANDING**" @(800,52) size:34 #f8fafc
+  line s3_ul @(320,80) to:@(1280,80) #facc15 sw:2.5
+
+  // Electron Launcher
+  shape gun use:emitter_gun @(190,410) w:140 h:105 shadow layer:mid z:8
+  text gun_lbl "Single-Electron\nLauncher" @(190,505) size:19 #cbd5e1
+
+  // Two-Slit Metallic Wall (Exact Openings at y=345 and y=475!)
+  rect bar_top @(580,245) w:28 h:160 #64748b grad:#94a3b8->#334155 layer:mid z:7
+  rect bar_mid @(580,410) w:28 h:90 #64748b grad:#94a3b8->#334155 layer:mid z:7
+  rect bar_bot @(580,575) w:28 h:160 #64748b grad:#94a3b8->#334155 layer:mid z:7
+  text slit_lbl "Two tiny slits" @(580,690) size:19 #cbd5e1
+
+  // Detector Screen Wall
+  rect scr_wall @(1150,410) w:22 h:490 #1e293b border:#475569 layer:mid z:7
+  text scr_lbl "Detector Screen" @(1150,690) size:19 #cbd5e1
+
+  // Expected classical 2 stripes (behind slits at y=345 & y=475)
+  rect cl_top @(1195,345) w:68 h:34 #fb7185 op:0
+  rect cl_bot @(1195,475) w:68 h:34 #fb7185 op:0
+  text cl_lbl "Marble guess:\n**2 stripes**" @(1365,410) size:21 #fb7185 maxw:180 op:0
+
+  // Quantum Ripple Rings emanating simultaneously from BOTH slits
+  ring r_t1 @(594,345) w:120 h:120 #38bdf8 sw:2.5 op:0
+  ring r_t2 @(594,345) w:260 h:260 #38bdf8 sw:2 op:0
+  ring r_b1 @(594,475) w:120 h:120 #67e8f9 sw:2.5 op:0
+  ring r_b2 @(594,475) w:260 h:260 #67e8f9 sw:2 op:0
+
+  // Actual Quantum Interference Pattern (striped bright & dark bars!)
+  rect q_b1 @(1192,225) w:54 h:22 #38bdf8 op:0
+  rect q_b2 @(1206,315) w:82 h:30 #67e8f9 op:0
+  rect q_b3 @(1226,410) w:122 h:42 #facc15 op:0
+  rect q_b4 @(1206,505) w:82 h:30 #67e8f9 op:0
+  rect q_b5 @(1192,595) w:54 h:22 #38bdf8 op:0
+  text q_lbl "Actual result:\n**Interference\nstripes!**" @(1410,410) size:21 #facc15 maxw:180 op:0
+
+  // Single fired dots (showing crisp arrivals one at a time!)
+  circle dot1 @(242,410) r:8 #67e8f9 aura:#38bdf8 layer:fg z:12 op:0
+  circle dot2 @(242,410) r:8 #facc15 aura:#facc15 layer:fg z:12 op:0
+  circle dot3 @(242,410) r:8 #67e8f9 aura:#38bdf8 layer:fg z:12 op:0
+
+  // Observer eye that sneaks up to peek at the top slit!
+  shape eye1 use:obs_eye @(594,142) w:110 h:78 shadow layer:fg z:14 op:0
+  text eye_lbl "Peek at which slit?\nStripes vanish → **2 blobs!**" @(875,142) size:21 #fb7185 maxw:380 op:0
+
+  text s3_take "Each electron travels like a **spreading ripple** — yet lands as ==one dot==." @(800,740) size:21 #e2e8f0 op:0
+
+  beat "Now fire tiny electrons one by one through two narrow slits. If they were solid marbles, you'd expect two plain stripes straight behind the openings."
+    @0%:   s3_hd draw dur:0.5s | s3_ul draw dur:0.4s | gun pop ease:spring | gun_lbl pop | bar_top pop | bar_mid pop | bar_bot pop | slit_lbl pop | scr_wall pop | scr_lbl pop
+    @45%:  dot1 show | dot1 move @(1142,345) dur:0.9s ease:linear | dot2 show | dot2 move @(1142,475) dur:0.9s delay:0.35s ease:linear
+    @75%:  cl_top fade 0.85 dur:0.4s | cl_bot fade 0.85 dur:0.4s | cl_lbl pop | sfx pop
+
+  beat "Watch what really happens when nobody peeks. Each single electron spreads like a ripple through both slits at once, overlapping like waves in a tray."
+    @0%:   cl_top fade 0 dur:0.3s | cl_bot fade 0 dur:0.3s | cl_lbl fade 0 dur:0.3s | dot1 fade 0 dur:0.2s | dot2 fade 0 dur:0.2s
+    @22%:  r_t1 fade 0.75 dur:0.4s | r_b1 fade 0.75 dur:0.4s | r_t1 scale 3.6 dur:1.6s ease:out | r_b1 scale 3.6 dur:1.6s ease:out | sfx swell
+    @48%:  r_t2 fade 0.65 dur:0.4s | r_b2 fade 0.65 dur:0.4s | r_t2 scale 2.8 dur:1.6s ease:out | r_b2 scale 2.8 dur:1.6s ease:out
+
+  beat "Where peaks overlap, bright stripes build up — even though each electron still lands on the screen as one tiny dot at a time."
+    @0%:   dot3 show | dot3 move @(1142,410) dur:0.85s ease:linear | fx burst @(1142,410) #facc15
+    @35%:  q_b1 fade 0.7 dur:0.4s | q_b2 fade 0.85 dur:0.4s | q_b3 fade 0.95 dur:0.4s | q_b4 fade 0.85 dur:0.4s | q_b5 fade 0.7 dur:0.4s | q_lbl pop | s3_take pop | sfx chime
+
+  beat "Here is the catch: place a detector right beside the slits to peek which opening it took, and the wave pattern vanishes — snapping straight back to two ordinary stripes."
+    @0%:   eye1 pop ease:spring | eye1.iris scale 1.15 dur:0.4s | eye_lbl pop | sfx impact weight:light
+    @45%:  r_t1 fade 0 dur:0.3s | r_t2 fade 0 dur:0.3s | r_b1 fade 0 dur:0.3s | r_b2 fade 0 dur:0.3s | q_b1 fade 0 dur:0.3s | q_b2 fade 0 dur:0.3s | q_b3 fade 0 dur:0.3s | q_b4 fade 0 dur:0.3s | q_b5 fade 0 dur:0.3s | q_lbl fade 0 dur:0.3s
+    @72%:  cl_top fade 0.9 dur:0.4s | cl_bot fade 0.9 dur:0.4s | cl_lbl label "Measured:\n**2 stripes!**" | cl_lbl pop | sfx pop
+
+// =========================================================================
+// SCENE 4 — RULE 3: SUPERPOSITION & MEASUREMENT (A CHORD UNTIL YOU LISTEN)
+// =========================================================================
+scene "Rule 3: Chords Until Measured" transition:slide
+  field bg_s4 stars @(800,450) w:1600 h:900 #cbd5e1 count:26 speed:0.2 layer:bg
+
+  text s4_hd "**RULE 3: SUPERPOSITION & MEASUREMENT**" @(800,52) size:34 #f8fafc
+  line s4_ul @(335,80) to:@(1265,80) #4ade80 sw:2.5
+
+  // Left: Two string harmonics blending into a CHORD (superposition!)
+  text l4_hd "**A CHORD = WAVES BLENDED**" @(430,142) size:24 #38bdf8
+  sim_wave ch_1 @(430,255) w:590 h:105 mode:standing f1:1 f2:1 phase:0 #38bdf8 #38bdf8
+  text ch_plus "+" @(430,332) size:36 #facc15
+  sim_wave ch_2 @(430,410) w:590 h:105 mode:standing f1:2 f2:2 phase:0 #fb7185 #fb7185
+  text ch_eq "=" @(430,490) size:36 #facc15
+  sim_wave ch_sum @(430,575) w:590 h:125 mode:superpose f1:1 f2:2 phase:0 #38bdf8 #fb7185
+  text ch_cap "Just like a guitar chord carries several notes at once,\na particle sits in a **blend** of allowed states." @(430,695) size:20 #cbd5e1 maxw:590 op:0
+
+  line div4 @(800,125) to:@(800,720) #334155 sw:2 dashed
+
+  // Right: Probability Cloud snapping to ONE spot + Born Rule Bar Chart
+  text r4_hd "**MEASURING READS ONE OUTCOME**" @(1195,142) size:24 #facc15
+  smooth p_cloud @(1195,280) w:250 h:130 #38bdf8 op:0.65 -44,-6 -26,-34 0,-20 26,-36 46,-6 34,26 4,34 -24,28 -44,18
+  circle p_dot @(1195,280) r:16 #4ade80 aura:#4ade80 layer:fg z:12 op:0
+  text cld_lbl "Before check: **spread odds**" @(1195,382) size:20 #38bdf8
+
+  chart prob_ch bar "Odds of Each Outcome (%)" [SpotA:50,SpotB:50] @(1195,556) w:520 h:250 #38bdf8
+  text interp_note "Physicists still debate *why* it snaps —\nthe odds formula works regardless." @(1195,720) size:18 #94a3b8 maxw:520 op:0
+
+  beat "Wait — how can something be in two places or states at once? Think of a musical chord: one string vibrating in two simple wave shapes blended together."
+    @0%:   s4_hd draw dur:0.5s | s4_ul draw dur:0.4s | l4_hd pop | ch_1 pop
+    @30%:  ch_plus pop | ch_2 pop
+    @60%:  ch_eq pop | ch_sum pop | ch_cap pop | sfx pop
+
+  beat "In quantum maths, that blended wave is called superposition. Rather than a lump of jelly, its height maps the probability of finding the particle at each spot."
+    @0%:   div4 draw dur:0.3s | r4_hd pop | p_cloud pop | cld_lbl pop
+    @45%:  prob_ch pop ease:spring | sfx pop
+
+  beat "When a detector finally measures it, you never catch half a dot. You get one sharp click — here Spot A — while the odds collapse to that single answer."
+    @0%:   p_cloud scale 0.14 dur:0.45s ease:snap | p_cloud fade 0 dur:0.45s | p_dot show | p_dot pop ease:spring | fx burst p_dot #4ade80 | sfx impact weight:mid
+    @40%:  cld_lbl label "Measured: **ONE sharp dot (Spot A)!**" | cld_lbl color #4ade80 dur:0.25s | prob_ch set [SpotA:100,SpotB:0] dur:0.5s | interp_note pop
+
+  quiz "Before a detector checks a particle in a 50/50 superposition between Spot A and Spot B, what does standard quantum theory track?" explain:"The wave tracks the shifting probability of landing at A or B (computed from the wave's height squared) — not half an electron sitting in each spot."
+    A: Half an electron in A and half in B
+    B*: A probability wave giving 50/50 odds on measurement
+    C: A solid marble secretly already hidden at A
+
+// =========================================================================
+// SCENE 5 — RULE 4: UNCERTAINTY PRINCIPLE (TAP vs HUM)
+// =========================================================================
+scene "Rule 4: The Tap vs Hum Trade-Off" transition:slide
+  var dx = 1.0
+  slider dx "Pinch location spread Δx (smaller = tighter spot)" 0.2..3.0 step:0.1
+
+  field bg_s5 stars @(800,450) w:1600 h:900 #cbd5e1 count:26 speed:0.2 layer:bg
+
+  text s5_hd "**RULE 4: UNCERTAINTY — TAP vs HUM**" @(800,52) size:34 #f8fafc
+  line s5_ul @(345,80) to:@(1255,80) #fb7185 sw:2.5
+
+  // Top-Left: Short Sharp Snap (Tight location, smeared momentum/pitch)
+  text tap_hd "**SHORT SHARP TAP** (tight Δx)" @(415,148) size:23 #fb7185
+  path w_tap @(130,260) @(270,260) @(330,260) @(360,235) @(385,295) @(415,180) @(445,320) @(470,225) @(500,260) @(700,260) smooth w:4 #fb7185
+  text tap_cap "Exact **spot**!  →  Wildly smeared **pitch / speed**." @(415,358) size:19 #cbd5e1 maxw:580
+
+  // Bottom-Left: Long Smooth Hum (Exact momentum/pitch, smeared location)
+  text hum_hd "**LONG SMOOTH HUM** (sharp Δp)" @(415,438) size:23 #38bdf8
+  path w_hum @(130,545) @(178,480) @(226,545) @(274,610) @(322,545) @(370,480) @(418,545) @(466,610) @(514,545) @(562,480) @(610,545) @(658,610) @(700,545) smooth w:4 #38bdf8
+  text hum_cap "Razor-sharp **pitch / speed**!  →  Spread across **everywhere**." @(415,650) size:19 #cbd5e1 maxw:580
+
+  text s5_myth "Not clumsy gear — a built-in rule of **every wave**." @(415,720) size:19 #facc15 op:0
+
+  line div5 @(795,125) to:@(795,720) #334155 sw:2 dashed
+
+  // Right: Interactive Heisenberg Hyperbola (Δp = 0.5 / Δx)
+  plot g_unc "Heisenberg Limit: Δp ≥ 0.5 / Δx (ħ = 1)" @(1195,355) w:620 h:380 #facc15 fn:0.5/x x:0.2..3.0 y:0..3 tangent:dx borderless
+
+  board b_unc @(1195,638) w:620 h:165 align-eq
+    Δx · Δp ≥ frac(ħ, 2)
+    Δx = {dx:.2f}  →  Δp ≥ {0.5/dx:.2f}
+
+  beat "Heisenberg's uncertainty principle sounds spooky until you listen to a sound wave. Snap a string for a split second — you know exactly where and when it hit, yet its pitch blurs across dozens of tones."
+    @0%:   s5_hd draw dur:0.5s | s5_ul draw dur:0.4s | tap_hd pop | w_tap draw dur:1.0s | tap_cap pop | sfx pop
+
+  beat "Now let a pure tone hum smoothly across the whole string. Its pitch is crystal clear, yet you can't point to a single millimetre and say the wave sits right there."
+    @0%:   hum_hd pop | w_hum draw dur:1.2s | hum_cap pop | s5_myth pop | sfx swell
+
+  beat "Because quantum particles move as waves, pinching position delta-x tightly pushes momentum spread delta-p sky-high. Drag the slider below to test that trade-off live."
+    @0%:   div5 draw dur:0.3s | g_unc draw dur:1.2s | b_unc varcolor dx #fb7185 | b_unc write 1 dur:0.7s | b_unc write 2 dur:0.7s
+    @32%:  dx animate 0.25 dur:1.8s ease:smooth
+    @68%:  dx animate 2.6 dur:2.0s ease:smooth
+    @90%:  dx animate 1.0 dur:0.9s ease:smooth | b_unc boxline 2 #facc15 | sfx chime
+
+// =========================================================================
+// SCENE 6 — RULE 5: ENTANGLEMENT (WHERE THE STRING ANALOGY ENDS)
+// =========================================================================
+scene "Rule 5: Entanglement (Two Orbs, One Rule)" transition:slide
+  field bg_s6 stars @(800,450) w:1600 h:900 #cbd5e1 count:28 speed:0.25 layer:bg
+  rays r_ent @(800,390) r:240 count:10 #a855f7 spin:9 op:0.15 layer:bg blur:3
+
+  text s6_hd "**RULE 5: ENTANGLEMENT — ONE SHARED RULE**" @(800,52) size:34 #f8fafc
+  line s6_ul @(315,80) to:@(1285,80) #a855f7 sw:2.5
+
+  text ent_warn "Where our single-string analogy ends: **two separate particles** share **one linked state**." @(800,126) size:21 #c084fc maxw:1160
+
+  // Shared link line (draws as particles fly apart!)
+  line q_link @(345,390) to:@(1255,390) #a855f7 sw:3 dashed op:0 layer:bg z:2
+
+  // Entanglement crystal source in centre
+  shape crys use:crystal_src @(800,390) w:96 h:116 shadow layer:mid z:4
+
+  // Two Entangled Particles
+  shape orb_a use:ent_orb @(800,390) w:136 h:136 shadow layer:fg z:8 op:0
+  shape orb_b use:ent_orb @(800,390) w:136 h:136 shadow layer:fg z:8 op:0
+
+  text lbl_a "**ALICE (Earth)**\nUnmeasured" @(315,525) size:23 #cbd5e1 op:0
+  text lbl_b "**BOB (Orbit)**\nUnmeasured" @(1285,525) size:23 #cbd5e1 op:0
+
+  text res_a "UP ↑" @(315,260) size:44 #4ade80 op:0
+  text res_b "DOWN ↓" @(1285,260) size:44 #fb7185 op:0
+
+  // Detector eye peeking only at Alice
+  shape eye_a use:obs_eye @(175,390) w:98 h:70 shadow layer:fg z:12 op:0
+
+  // No-faster-than-light warning
+  text ftl_note "Catch: Alice's reading is **random** — so this sends ==zero faster-than-light messages==.\nThey only spot the perfect opposite match when they **compare notes** normally." @(800,680) size:21 #facc15 maxw:1120 op:0
+
+  beat "Here is where our single-string picture stops short. A crystal can split off two separate particles linked together by one shared quantum rule — called entanglement."
+    @0%:   s6_hd draw dur:0.5s | s6_ul draw dur:0.4s | ent_warn pop | crys pop ease:spring | sfx pop
+    @42%:  orb_a show | orb_b show | orb_a.sat_ring spin 110 | orb_b.sat_ring spin -110 | orb_a move @(315,390) dur:1.6s ease:smooth | orb_b move @(1285,390) dur:1.6s ease:smooth | q_link fade 0.75 dur:1.4s
+    @80%:  lbl_a pop | lbl_b pop
+
+  beat "Send them kilometres apart. Before anyone checks, neither particle has a fixed reading — yet the moment Alice measures UP, Bob's partner turns out DOWN along the exact same axis."
+    @0%:   eye_a pop ease:spring | sfx impact weight:mid
+    @30%:  orb_a color #4ade80 dur:0.25s | orb_b color #fb7185 dur:0.25s | fx burst orb_a #4ade80 | fx burst orb_b #fb7185 | res_a pop ease:spring | res_b pop ease:spring
+    @58%:  lbl_a label "**ALICE (Earth)**\nMeasured: UP" | lbl_b label "**BOB (Orbit)**\nMatches: DOWN"
+
+  beat "Does that beat the speed of light? No — Alice's outcome is completely random, so she cannot steer Bob's result into a secret code. The spooky match only shows up once they compare notes later."
+    @0%:   ftl_note pop | sfx chime
+
+// =========================================================================
+// SCENE 7 — RECAP & REAL-WORLD PAYOFF
+// =========================================================================
+scene "Four Rules That Run Modern Tech" transition:fade
+  field bg_s7 stars @(800,450) w:1600 h:900 #cbd5e1 count:28 speed:0.25 layer:bg
+  rays rays7 @(800,360) r:380 count:12 #38bdf8 spin:5 op:0.08 layer:bg blur:4
+
+  text s7_hd "**QUANTUM MECHANICS IN ONE FRAME**" @(800,56) size:36 #f8fafc
+  line s7_ul @(405,84) to:@(1195,84) #4ade80 sw:2.5
+
+  // Clean 2×2 borderless Kurzgesagt layout
+  line h_mid @(160,378) to:@(1440,378) #334155 sw:2 dashed
+  line v_mid @(800,145) to:@(800,595) #334155 sw:2 dashed
+
+  text q1_t "**1. QUANTISED**" @(460,205) size:28 #38bdf8
+  text q1_d "Pinned waves allow only whole-number\nnotes and fixed electron shells." @(460,278) size:21 #cbd5e1 maxw:520
+
+  text q2_t "**2. WAVE & DOT**" @(1140,205) size:28 #facc15
+  text q2_d "Spreads like a ripple through space;\nlands as one crisp dot when caught." @(1140,278) size:21 #cbd5e1 maxw:520
+
+  text q3_t "**3. CHORD & TRADE-OFF**" @(460,445) size:28 #4ade80
+  text q3_d "States blend until measured; pinching\nspot (Δx) smears speed (Δp)." @(460,518) size:21 #cbd5e1 maxw:520
+
+  text q4_t "**4. ENTANGLED**" @(1140,445) size:28 #c084fc
+  text q4_d "Pairs share one linked rule across space,\nwith zero faster-than-light messages." @(1140,518) size:21 #cbd5e1 maxw:520
+
+  text pay_line "Not just weird theory: **lasers**, **microchips**, **MRI scanners**, and **GPS atomic clocks** all depend on these rules." @(800,676) size:22 #f8fafc maxw:1220 op:0
+
+  beat "Put those four rules together and quantum mechanics stops sounding like magic. Nature simply builds its tiniest layers out of discrete, rippling probability waves."
+    @0%:   s7_hd draw dur:0.5s | s7_ul draw dur:0.4s | h_mid draw dur:0.4s | v_mid draw dur:0.4s
+    @22%:  q1_t pop | q1_d pop | sfx pop
+    @45%:  q2_t pop | q2_d pop | sfx pop
+    @68%:  q3_t pop | q3_d pop | sfx pop
+    @85%:  q4_t pop | q4_d pop | sfx pop
+
+  beat "And despite seeming bizarre, those rules power everyday tech — from lasers and MRI scanners to the silicon chips running the screen in front of you."
+    @0%:   pay_line pop | fx burst pay_line #4ade80 | sfx chime
+```
