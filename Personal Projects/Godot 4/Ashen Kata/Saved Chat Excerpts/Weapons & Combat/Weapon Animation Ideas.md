@@ -21,6 +21,7 @@
 
 ## **Weapon Specific Skills**
 > ### Katana
+> - Sekiro guard
 > - Floating passage (sekiro)
 > - mortal draw (sekiro)
 > - dragon flash (sekiro)
@@ -35,6 +36,7 @@
 
 ---
 > ### Odachi
+> - phantom blade guard
 > - outlaw warblade ([Phantom Blade](https://youtu.be/4MYH10KxkbA?si=OLquejE3t9mnCflj&t=190 "phantom blade"))
 > - bloodthirst frenzy ([Phantom Blade](https://youtu.be/4MYH10KxkbA?si=5PNblSfT829lJPif&t=211))
 > - onze's line of stars ([Elden Ring](https://youtu.be/KbYKdgIMSJo?si=Kxve9iGbUMnVyRyh&t=1593))
