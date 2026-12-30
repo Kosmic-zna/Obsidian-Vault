@@ -1,4 +1,20 @@
-![[Pasted image 20261218000237.png]]![[Pasted image 20261218211228.png]]![[Pasted image 20261218000229.png]]![[Pasted image 20261218000233.png]]![[Pasted image 20261218000211.png]]![[Pasted image 20261218000224.png]]![[Pasted image 20261218000219.png]]![[Pasted image 20261216222539.png]]![[Pasted image 20261207140620.png]]![[Pasted image 20261207140622.png]]![[Pasted image 20261207140629.png]]![[Pasted image 20261207140638.png]]![[Screenshot (5740).png]]![[Sekiro 11_29_2026 11_40_14 PM.png]]
+![[DARK SOULS III 12_28_2026 12_46_11 PM.png]]
+
+![[DARK SOULS III 12_28_2026 12_37_32 PM.png]]
+
+![[DARK SOULS III 12_30_2026 1_56_57 PM - Copy.png]]
+
+![[DARK SOULS III 12_30_2026 1_56_57 PM.png]]
+
+![[DARK SOULS III 12_30_2026 1_54_49 PM - Copy.png]]
+
+![[DARK SOULS III 12_30_2026 1_54_49 PM.png]]
+
+![[DARK SOULS III 12_30_2026 12_57_39 PM.png]]
+
+![[DARK SOULS III 12_29_2026 2_11_23 PM.png]]
+
+![[DARK SOULS III 12_28_2026 12_48_01 PM.png]]![[Pasted image 20261218000237.png]]![[Pasted image 20261218211228.png]]![[Pasted image 20261218000229.png]]![[Pasted image 20261218000233.png]]![[Pasted image 20261218000211.png]]![[Pasted image 20261218000224.png]]![[Pasted image 20261218000219.png]]![[Pasted image 20261216222539.png]]![[Pasted image 20261207140620.png]]![[Pasted image 20261207140622.png]]![[Pasted image 20261207140629.png]]![[Pasted image 20261207140638.png]]![[Screenshot (5740).png]]![[Sekiro 11_29_2026 11_40_14 PM.png]]
 
 ![[Sekiro 11_29_2026 11_39_54 PM.png]]
 

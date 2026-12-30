@@ -1,23 +1,450 @@
 {
+  "copyPlacement": "above",
+  "debugMode": false,
+  "defaultSortOrder": "custom",
+  "hideEmptyFolders": false,
+  "hidePatterns": [],
   "items": {
     "/": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
       "customOrder": [
-        "Untitled.md",
         "Operon",
         "Projects",
         "Year 1",
         "Personal Projects",
         "Unsorted"
-      ]
+      ],
+      "sortOrder": "custom"
+    },
+    "Operon": {
+      "ctime": 1793541543020,
+      "customOrder": [
+        "Tasks"
+      ],
+      "mtime": 1793541543020,
+      "sortOrder": "custom"
+    },
+    "Operon/Tasks": {
+      "ctime": 1793541543397,
+      "mtime": 1793541543397,
+      "sortOrder": "custom"
+    },
+    "Personal Projects": {
+      "ctime": 1793463105089,
+      "customOrder": [
+        "Godot 4"
+      ],
+      "mtime": 1793463105089,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4": {
+      "ctime": 1793463143948,
+      "customOrder": [
+        "Ashen Kata",
+        "General Information"
+      ],
+      "mtime": 1793463143948,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata": {
+      "ctime": 1794140293347,
+      "customOrder": [
+        "Saved Chat Excerpts"
+      ],
+      "mtime": 1794140293347,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts": {
+      "ctime": 1794142401512,
+      "customOrder": [
+        "Gameplay",
+        "Inspiration",
+        "Map Design & Graphics",
+        "Weapons & Combat"
+      ],
+      "mtime": 1794142401512,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay": {
+      "ctime": 1795448407159,
+      "customOrder": [
+        "Save and Respawn.md"
+      ],
+      "mtime": 1795448407159,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay/Save and Respawn.md": {
+      "ctime": 1795006496508,
+      "mtime": 1795007473697
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration": {
+      "ctime": 1795448372443,
+      "customOrder": [
+        "Boss Inspirations.md"
+      ],
+      "mtime": 1795448372443,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration/Boss Inspirations.md": {
+      "ctime": 1794984637542,
+      "mtime": 1795427155591
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics": {
+      "ctime": 1795448362196,
+      "customOrder": [
+        "Youtube Example.md",
+        "Build Checklist.md",
+        "Map Specifics.md",
+        "World Setting.md",
+        "Graphics.md",
+        "Map Connection Fog.md",
+        "Realistic Assets.md",
+        "Region Inspirations.md",
+        "Populating the World.md",
+        "Lore.md"
+      ],
+      "mtime": 1795448362196,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Build Checklist.md": {
+      "ctime": 1797503796730,
+      "mtime": 1797508806338
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md": {
+      "ctime": 1794984274044,
+      "mtime": 1798634490618
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Lore.md": {
+      "ctime": 1795422866675,
+      "mtime": 1795422870645
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Map Connection Fog.md": {
+      "ctime": 1795063816747,
+      "mtime": 1795063831118
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Map Specifics.md": {
+      "ctime": 1794140320281,
+      "mtime": 1794982764411
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Populating the World.md": {
+      "ctime": 1795188779474,
+      "mtime": 1795188779474
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Realistic Assets.md": {
+      "ctime": 1795174292024,
+      "mtime": 1795174301544
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md": {
+      "ctime": 1795176063924,
+      "mtime": 1795238535972
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md": {
+      "ctime": 1794982991646,
+      "mtime": 1794983002626
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md": {
+      "ctime": 1797508978789,
+      "mtime": 1797508989897
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat": {
+      "ctime": 1795448344021,
+      "customOrder": [
+        "ashen_kata_combat_philosophy_live_duel_essay.md",
+        "Boss Design Blueprint.md",
+        "Better Parry System.md",
+        "Flashy, Flowy Attacks.md",
+        "Combat Engine.md",
+        "Grab Attacks.md",
+        "Balancing Between Dodging and Parrying.md",
+        "Weapon Animation Ideas.md",
+        "Combat Specifics.md",
+        "Slash Effect & VFX.md",
+        "Character & Weapon Stats.md"
+      ],
+      "mtime": 1795448344021,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Balancing Between Dodging and Parrying.md": {
+      "ctime": 1795619341925,
+      "mtime": 1795619359089
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Better Parry System.md": {
+      "ctime": 1796021520146,
+      "mtime": 1796021531619
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Boss Design Blueprint.md": {
+      "ctime": 1796037844826,
+      "mtime": 1796038962091
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Character & Weapon Stats.md": {
+      "ctime": 1795442902215,
+      "mtime": 1795617147377
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Engine.md": {
+      "ctime": 1795777426063,
+      "mtime": 1795777487997
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Specifics.md": {
+      "ctime": 1794140265280,
+      "mtime": 1794140291999
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Flashy, Flowy Attacks.md": {
+      "ctime": 1796004172794,
+      "mtime": 1796038087267
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Grab Attacks.md": {
+      "ctime": 1795624512610,
+      "mtime": 1795624512610
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Slash Effect & VFX.md": {
+      "ctime": 1794923926336,
+      "mtime": 1794924103889
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md": {
+      "ctime": 1795614528239,
+      "mtime": 1796487315685
+    },
+    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/ashen_kata_combat_philosophy_live_duel_essay.md": {
+      "ctime": 1798265014419,
+      "mtime": 1798265014824
+    },
+    "Personal Projects/Godot 4/General Information": {
+      "ctime": 1793500593359,
+      "customOrder": [
+        "Table of Contents.md",
+        "🏛️ Mod I; Bridging the Paradigm (Python & Roblox Luau → Godot 4).md",
+        "🗂️ Mod II; Advanced Data Manipulation & Memory Mechanics.md",
+        "🏗️ Mod III; Software Architecture & Game Design Patterns.md",
+        "📐 Mod IV; The Mathematical Engine (Applied Game Mathematics).md",
+        "🎮 Mod V; Universal Gameplay Systems Engineering.md",
+        "🦴 Mod VI; Skeletal Rigging, Procedural Animation & Inverse Kinematics (IK).md",
+        "🤖 Mod VII, Autonomous AI Enemies, Tactical Combat & Bot Synthesis.md",
+        "🌐 Mod VIII; Multiplayer Architecture, Authoritative Servers & Netcode Optimisation.md",
+        "🗺️ Mod IX; Level Architecture, Procedural Generation (PCG) & World Streaming.md",
+        "⚖️ Mod X; Formal Game Design Theory, Systems Balancing & Game Economies.md",
+        "🎨 Mod XI; Rendering Pipelines, Shaders, Audio & Engine Servers.md",
+        "⚡ Mod XII; Diagnostics, Profiling, Optimisation & Edge-Case Engineering.md",
+        "🛠️ Mod XIII; Custom Editor Tooling, Testing, DevOps & Release Engineering.md",
+        "📚 Mod XIV; Curated Master Resource Library & Architectural Reference Compendium.md",
+        "🧰 Mod XV; The Third-Party Ecosystem, Essential Libraries & GDExtension Architecture.md",
+        "Masterlist.md"
+      ],
+      "mtime": 1793500593359,
+      "sortOrder": "custom"
+    },
+    "Personal Projects/Godot 4/General Information/Masterlist.md": {
+      "ctime": 1793532347694,
+      "mtime": 1793541595745
+    },
+    "Personal Projects/Godot 4/General Information/Table of Contents.md": {
+      "ctime": 1793541872812,
+      "mtime": 1793541872812
+    },
+    "Personal Projects/Godot 4/General Information/⚖️ Mod X; Formal Game Design Theory, Systems Balancing & Game Economies.md": {
+      "ctime": 1793532193948,
+      "mtime": 1793532228745
+    },
+    "Personal Projects/Godot 4/General Information/⚡ Mod XII; Diagnostics, Profiling, Optimisation & Edge-Case Engineering.md": {
+      "ctime": 1793465665567,
+      "mtime": 1793500190941
+    },
+    "Personal Projects/Godot 4/General Information/🌐 Mod VIII; Multiplayer Architecture, Authoritative Servers & Netcode Optimisation.md": {
+      "ctime": 1793498497172,
+      "mtime": 1793499787133
+    },
+    "Personal Projects/Godot 4/General Information/🎨 Mod XI; Rendering Pipelines, Shaders, Audio & Engine Servers.md": {
+      "ctime": 1793465505408,
+      "mtime": 1793465636767
+    },
+    "Personal Projects/Godot 4/General Information/🎮 Mod V; Universal Gameplay Systems Engineering.md": {
+      "ctime": 1793504502037,
+      "mtime": 1793504560890
+    },
+    "Personal Projects/Godot 4/General Information/🏗️ Mod III; Software Architecture & Game Design Patterns.md": {
+      "ctime": 1793503731522,
+      "mtime": 1793503731522
+    },
+    "Personal Projects/Godot 4/General Information/🏛️ Mod I; Bridging the Paradigm (Python & Roblox Luau → Godot 4).md": {
+      "ctime": 1793508953986,
+      "mtime": 1793509177476
+    },
+    "Personal Projects/Godot 4/General Information/📐 Mod IV; The Mathematical Engine (Applied Game Mathematics).md": {
+      "ctime": 1793504031069,
+      "mtime": 1793504031069
+    },
+    "Personal Projects/Godot 4/General Information/📚 Mod XIV; Curated Master Resource Library & Architectural Reference Compendium.md": {
+      "ctime": 1793465887494,
+      "mtime": 1793465913386
+    },
+    "Personal Projects/Godot 4/General Information/🗂️ Mod II; Advanced Data Manipulation & Memory Mechanics.md": {
+      "ctime": 1793508318076,
+      "mtime": 1795668141100
+    },
+    "Personal Projects/Godot 4/General Information/🗺️ Mod IX; Level Architecture, Procedural Generation (PCG) & World Streaming.md": {
+      "ctime": 1793532997876,
+      "mtime": 1793533050659
+    },
+    "Personal Projects/Godot 4/General Information/🛠️ Mod XIII; Custom Editor Tooling, Testing, DevOps & Release Engineering.md": {
+      "ctime": 1793499708197,
+      "mtime": 1793499726890
+    },
+    "Personal Projects/Godot 4/General Information/🤖 Mod VII, Autonomous AI Enemies, Tactical Combat & Bot Synthesis.md": {
+      "ctime": 1793506861138,
+      "mtime": 1793506887917
+    },
+    "Personal Projects/Godot 4/General Information/🦴 Mod VI; Skeletal Rigging, Procedural Animation & Inverse Kinematics (IK).md": {
+      "ctime": 1793505822227,
+      "mtime": 1793505911839
+    },
+    "Personal Projects/Godot 4/General Information/🧰 Mod XV; The Third-Party Ecosystem, Essential Libraries & GDExtension Architecture.md": {
+      "ctime": 1793541492780,
+      "mtime": 1793541493286
+    },
+    "Projects": {
+      "ctime": 1793412082024,
+      "customOrder": [
+        "School Dashboard"
+      ],
+      "mtime": 1793412082024,
+      "sortOrder": "custom"
+    },
+    "Projects/School Dashboard": {
+      "ctime": 1793412743627,
+      "customOrder": [
+        "To Do List.md",
+        "School Dashboard.md",
+        "_tasks"
+      ],
+      "mtime": 1793412743627,
+      "sortOrder": "custom"
+    },
+    "Projects/School Dashboard/School Dashboard.md": {
+      "ctime": 1793412743639,
+      "mtime": 1797421828011
+    },
+    "Projects/School Dashboard/To Do List.md": {
+      "ctime": 1793375969446,
+      "mtime": 1793412887547
+    },
+    "Projects/School Dashboard/_tasks": {
+      "ctime": 1793412743632,
+      "customOrder": [
+        "advanced-review 1.md",
+        "advanced-review.md",
+        "make-a-reviewer-.md",
+        "flowchart-grouping.md",
+        "review-for-departmental-exam 1.md",
+        "review-for-departmental-exam.md",
+        "review-the-service-proposal-.md",
+        "service-learning-proposal.md",
+        "graded-test.md",
+        "practice-test.md",
+        "test-on-informal-fallacies.md",
+        "using-functions-methods.md",
+        "practice-task.md",
+        "learning-task.md",
+        "correlation-and-regression.md",
+        "ai-ethics,-responsible-use.md",
+        "review-for-math.md",
+        "finish-codechum.md",
+        "review-for-it(l).md",
+        "review-for-hum.md"
+      ],
+      "isHidden": true,
+      "mtime": 1793412743632,
+      "sortOrder": "custom"
+    },
+    "Projects/School Dashboard/_tasks/advanced-review 1.md": {
+      "ctime": 1796349241923,
+      "mtime": 1797421828005
+    },
+    "Projects/School Dashboard/_tasks/advanced-review.md": {
+      "ctime": 1796349224761,
+      "mtime": 1797421825480
+    },
+    "Projects/School Dashboard/_tasks/ai-ethics,-responsible-use.md": {
+      "ctime": 1793413479587,
+      "mtime": 1793796447431
+    },
+    "Projects/School Dashboard/_tasks/correlation-and-regression.md": {
+      "ctime": 1793413531160,
+      "mtime": 1793974710743
+    },
+    "Projects/School Dashboard/_tasks/finish-codechum.md": {
+      "ctime": 1793413070709,
+      "mtime": 1796349165953
+    },
+    "Projects/School Dashboard/_tasks/flowchart-grouping.md": {
+      "ctime": 1794010458578,
+      "mtime": 1794010460291
+    },
+    "Projects/School Dashboard/_tasks/graded-test.md": {
+      "ctime": 1793414532291,
+      "mtime": 1793460749419
+    },
+    "Projects/School Dashboard/_tasks/learning-task.md": {
+      "ctime": 1793413531163,
+      "mtime": 1793413531163
+    },
+    "Projects/School Dashboard/_tasks/make-a-reviewer-.md": {
+      "ctime": 1794033269877,
+      "mtime": 1794033271961
+    },
+    "Projects/School Dashboard/_tasks/practice-task.md": {
+      "ctime": 1793413531170,
+      "mtime": 1793413531170
+    },
+    "Projects/School Dashboard/_tasks/practice-test.md": {
+      "ctime": 1793414532285,
+      "mtime": 1793414532285
+    },
+    "Projects/School Dashboard/_tasks/review-for-departmental-exam 1.md": {
+      "ctime": 1793974817975,
+      "mtime": 1793974817975
+    },
+    "Projects/School Dashboard/_tasks/review-for-departmental-exam.md": {
+      "ctime": 1793974779619,
+      "mtime": 1793974779619
+    },
+    "Projects/School Dashboard/_tasks/review-for-hum.md": {
+      "ctime": 1793412991364,
+      "mtime": 1793796450670
+    },
+    "Projects/School Dashboard/_tasks/review-for-it(l).md": {
+      "ctime": 1793413035654,
+      "mtime": 1793796449850
+    },
+    "Projects/School Dashboard/_tasks/review-for-math.md": {
+      "ctime": 1793413212739,
+      "mtime": 1793974716848
+    },
+    "Projects/School Dashboard/_tasks/review-the-service-proposal-.md": {
+      "ctime": 1793446842423,
+      "mtime": 1793921217358
+    },
+    "Projects/School Dashboard/_tasks/service-learning-proposal.md": {
+      "ctime": 1793419059679,
+      "mtime": 1793458653811
+    },
+    "Projects/School Dashboard/_tasks/test-on-informal-fallacies.md": {
+      "ctime": 1793414532281,
+      "mtime": 1793460751783
+    },
+    "Projects/School Dashboard/_tasks/using-functions-methods.md": {
+      "ctime": 1793413605628,
+      "mtime": 1793413605628
     },
     "Unsorted": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
       "customOrder": [
+        "DARK SOULS III 12_28_2026 12_46_11 PM.png",
+        "DARK SOULS III 12_28_2026 12_37_32 PM.png",
+        "DARK SOULS III 12_30_2026 1_56_57 PM - Copy.png",
+        "DARK SOULS III 12_30_2026 1_56_57 PM.png",
+        "DARK SOULS III 12_30_2026 1_54_49 PM - Copy.png",
+        "DARK SOULS III 12_30_2026 1_54_49 PM.png",
+        "DARK SOULS III 12_30_2026 12_57_39 PM.png",
+        "DARK SOULS III 12_29_2026 2_11_23 PM.png",
+        "DARK SOULS III 12_28_2026 12_48_01 PM.png",
+        "Untitled.md",
         "Pasted image 20261218000219.png",
         "Pasted image 20261218000224.png",
         "Pasted image 20261218000211.png",
@@ -101,301 +528,341 @@
         "dashboard.md",
         "Operon",
         "Random"
-      ]
-    },
-    "Year 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Term 1",
-        "Term 2"
       ],
-      "ctime": 1793377259521,
-      "mtime": 1793377259521
+      "sortOrder": "custom"
     },
-    "Year 1/Term 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Unsorted/DARK SOULS III 11_22_2026 9_44_31 PM.png": {
+      "ctime": 1795355604261,
+      "mtime": 1795355604261
+    },
+    "Unsorted/DARK SOULS III 11_22_2026 9_49_26 PM.png": {
+      "ctime": 1795355604215,
+      "mtime": 1795355604215
+    },
+    "Unsorted/DARK SOULS III 12_28_2026 12_37_32 PM.png": {
+      "ctime": 1798634489208,
+      "mtime": 1798634489208
+    },
+    "Unsorted/DARK SOULS III 12_28_2026 12_46_11 PM.png": {
+      "ctime": 1798634489089,
+      "mtime": 1798634489089
+    },
+    "Unsorted/DARK SOULS III 12_28_2026 12_48_01 PM.png": {
+      "ctime": 1798634489733,
+      "mtime": 1798634489733
+    },
+    "Unsorted/DARK SOULS III 12_29_2026 2_11_23 PM.png": {
+      "ctime": 1798634489661,
+      "mtime": 1798634489661
+    },
+    "Unsorted/DARK SOULS III 12_30_2026 12_57_39 PM.png": {
+      "ctime": 1798634489594,
+      "mtime": 1798634489594
+    },
+    "Unsorted/DARK SOULS III 12_30_2026 1_54_49 PM - Copy.png": {
+      "ctime": 1798634489462,
+      "mtime": 1798634489462
+    },
+    "Unsorted/DARK SOULS III 12_30_2026 1_54_49 PM.png": {
+      "ctime": 1798634489535,
+      "mtime": 1798634489535
+    },
+    "Unsorted/DARK SOULS III 12_30_2026 1_56_57 PM - Copy.png": {
+      "ctime": 1798634489295,
+      "mtime": 1798634489295
+    },
+    "Unsorted/DARK SOULS III 12_30_2026 1_56_57 PM.png": {
+      "ctime": 1798634489395,
+      "mtime": 1798634489395
+    },
+    "Unsorted/Operon": {
+      "ctime": 1793426472611,
       "customOrder": [
-        "HUM",
-        "IT(L)",
-        "IT",
-        "MATH",
-        "AI",
-        "CS"
+        "Tasks"
       ],
-      "ctime": 1793377290296,
-      "mtime": 1793377290296
+      "mtime": 1793426472611,
+      "sortOrder": "custom"
     },
-    "Year 1/Term 1/CS": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Unsorted/Operon 1": {
+      "ctime": 1793496694970,
       "customOrder": [
-        "Module 1",
-        "Module 2",
-        "Module 3"
+        "Tasks"
       ],
-      "ctime": 1793377290302,
-      "mtime": 1793377290302
+      "mtime": 1793496694970,
+      "sortOrder": "custom"
     },
-    "Year 1/Term 1/AI": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Ai notes (sep 10).docx"
-      ],
-      "ctime": 1793377290303,
-      "mtime": 1793377290303
+    "Unsorted/Operon 1/Tasks": {
+      "ctime": 1793496694978,
+      "mtime": 1793496694978,
+      "sortOrder": "custom"
     },
-    "Year 1/Term 1/IT": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Module 1",
-        "Module 2"
-      ],
-      "ctime": 1793377290303,
-      "mtime": 1793377290303
+    "Unsorted/Operon/Tasks": {
+      "ctime": 1793426472618,
+      "mtime": 1793426472618,
+      "sortOrder": "custom"
     },
-    "Year 1/Term 1/MATH": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Module 1",
-        "Module 2",
-        "Module 3"
-      ],
-      "ctime": 1793377290303,
-      "mtime": 1793377290303
+    "Unsorted/Pasted image 20261118144448.png": {
+      "ctime": 1794984288247,
+      "mtime": 1794984288247
     },
-    "Year 1/Term 1/IT(L)": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "IT notes (sept 8).docx"
-      ],
-      "ctime": 1793377290303,
-      "mtime": 1793377290303
+    "Unsorted/Pasted image 20261118145928.png": {
+      "ctime": 1794985168250,
+      "mtime": 1794985168250
     },
-    "Year 1/Term 1/HUM": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Module 1",
-        "Module 2",
-        "Module 3"
-      ],
-      "ctime": 1793377290306,
-      "mtime": 1793377290306
+    "Unsorted/Pasted image 20261118145954.png": {
+      "ctime": 1794985194967,
+      "mtime": 1794985194967
     },
-    "Year 1/Term 1/CS/Module 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "CS Module 1-3.docx",
-        "Number System.md"
-      ],
-      "ctime": 1793377290308,
-      "mtime": 1793377290308
+    "Unsorted/Pasted image 20261118150059.png": {
+      "ctime": 1794985259633,
+      "mtime": 1794985259633
     },
-    "Year 1/Term 1/MATH/Module 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [],
-      "ctime": 1793377290308,
-      "mtime": 1793377290308
+    "Unsorted/Pasted image 20261118150137.png": {
+      "ctime": 1794985297120,
+      "mtime": 1794985297120
     },
-    "Year 1/Term 1/MATH/Module 2": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [],
-      "ctime": 1793377290309,
-      "mtime": 1793377290309
+    "Unsorted/Pasted image 20261118150343.png": {
+      "ctime": 1794985423105,
+      "mtime": 1794985423105
     },
-    "Year 1/Term 1/MATH/Module 3": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Problem Solving Strategies (MATH).md",
-        "Types of Reasoning (MATH).md",
-        "Nature of Statistics (MATH).md",
-        "Descriptive Statistics, Grouped and Ungrouped (MATH).md",
-        "Correlation and Regression (MATH).md",
-        "Resources"
-      ],
-      "ctime": 1793377290309,
-      "mtime": 1793377290309
+    "Unsorted/Pasted image 20261118150736.png": {
+      "ctime": 1794985656467,
+      "mtime": 1794985656467
     },
-    "Year 1/Term 1/CS/Module 2": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Hardware, Software, Network Systems (CS).md"
-      ],
-      "ctime": 1793377290309,
-      "mtime": 1793377290309
+    "Unsorted/Pasted image 20261118150930.png": {
+      "ctime": 1794985770301,
+      "mtime": 1794985770301
     },
-    "Year 1/Term 1/AI/Ai notes (sep 10).docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290310,
-      "mtime": 1793377290310
+    "Unsorted/Pasted image 20261118151054.png": {
+      "ctime": 1794985854511,
+      "mtime": 1794985854511
     },
-    "Year 1/Term 1/IT(L)/IT notes (sept 8).docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290310,
-      "mtime": 1793377290310
+    "Unsorted/Pasted image 20261118151556.png": {
+      "ctime": 1794986156509,
+      "mtime": 1794986156509
     },
-    "Year 1/Term 1/IT/Module 2": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Arrays (IT).md",
-        "Structured Pseudocode Algorithmic Logic (IT).md"
-      ],
-      "ctime": 1793377290311,
-      "mtime": 1793377290311
+    "Unsorted/Pasted image 20261118151723.png": {
+      "ctime": 1794986243770,
+      "mtime": 1794986243770
     },
-    "Year 1/Term 1/HUM/Module 2": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Categorical syllogisms & square of opposition (HUM).docx"
-      ],
-      "ctime": 1793377290315,
-      "mtime": 1793377290315
+    "Unsorted/Pasted image 20261118151847.png": {
+      "ctime": 1794986327022,
+      "mtime": 1794986327022
     },
-    "Year 1/Term 1/HUM/Module 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [],
-      "ctime": 1793377290316,
-      "mtime": 1793377290316
+    "Unsorted/Pasted image 20261119125116.png": {
+      "ctime": 1795063876508,
+      "mtime": 1795063876508
     },
-    "Year 1/Term 1/HUM/Module 3": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Formal & Informal Fallacies (HUM).md"
-      ],
-      "ctime": 1793377290316,
-      "mtime": 1793377290316
+    "Unsorted/Pasted image 20261119125118.png": {
+      "ctime": 1795063878551,
+      "mtime": 1795063878551
     },
-    "Year 1/Term 1/MATH/Module 3/Nature of Statistics (MATH).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290322,
-      "mtime": 1793381036769
+    "Unsorted/Pasted image 20261120200117.png": {
+      "ctime": 1795176077490,
+      "mtime": 1795176077490
     },
-    "Year 1/Term 1/MATH/Module 3/Descriptive Statistics, Grouped and Ungrouped (MATH).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290322,
-      "mtime": 1793377290322
+    "Unsorted/Pasted image 20261120200133.png": {
+      "ctime": 1795176093850,
+      "mtime": 1795176093850
     },
-    "Year 1/Term 1/MATH/Module 3/Resources": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Skewness.png",
-        "868845380_972292148761577_63461927135347969_n.png"
-      ],
-      "ctime": 1793377290324,
-      "mtime": 1793377290324
+    "Unsorted/Pasted image 20261120200142.png": {
+      "ctime": 1795176102766,
+      "mtime": 1795176102766
     },
-    "Year 1/Term 1/CS/Module 1/Number System.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290324,
-      "mtime": 1794451446157
+    "Unsorted/Pasted image 20261120200223.png": {
+      "ctime": 1795176143766,
+      "mtime": 1795176143766
     },
-    "Year 1/Term 1/CS/Module 1/CS Module 1-3.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290325,
-      "mtime": 1793377290325
+    "Unsorted/Pasted image 20261120200228.png": {
+      "ctime": 1795176148295,
+      "mtime": 1795176148295
     },
-    "Year 1/Term 1/CS/Module 2/Hardware, Software, Network Systems (CS).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290325,
-      "mtime": 1793410473183
+    "Unsorted/Pasted image 20261120200238.png": {
+      "ctime": 1795176158831,
+      "mtime": 1795176158831
     },
-    "Year 1/Term 1/MATH/Module 3/Types of Reasoning (MATH).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290326,
-      "mtime": 1793379388590
+    "Unsorted/Pasted image 20261120200247.png": {
+      "ctime": 1795176167979,
+      "mtime": 1795176167979
     },
-    "Year 1/Term 1/IT/Module 2/Structured Pseudocode Algorithmic Logic (IT).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290326,
-      "mtime": 1793377290326
+    "Unsorted/Pasted image 20261120200257.png": {
+      "ctime": 1795176177583,
+      "mtime": 1795176177583
     },
-    "Year 1/Term 1/IT/Module 2/Arrays (IT).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290326,
-      "mtime": 1793377290326
+    "Unsorted/Pasted image 20261120200353.png": {
+      "ctime": 1795176233238,
+      "mtime": 1795176233238
     },
-    "Year 1/Term 1/HUM/Module 2/Categorical syllogisms & square of opposition (HUM).docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290331,
-      "mtime": 1793377290331
+    "Unsorted/Pasted image 20261120200359.png": {
+      "ctime": 1795176239580,
+      "mtime": 1795176239580
     },
-    "Year 1/Term 1/HUM/Module 3/Formal & Informal Fallacies (HUM).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290332,
-      "mtime": 1793461799555
+    "Unsorted/Pasted image 20261120200411.png": {
+      "ctime": 1795176251768,
+      "mtime": 1795176251768
     },
-    "Year 1/Term 1/MATH/Module 3/Resources/868845380_972292148761577_63461927135347969_n.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290351,
-      "mtime": 1793377290351
+    "Unsorted/Pasted image 20261120200418.png": {
+      "ctime": 1795176258784,
+      "mtime": 1795176258784
     },
-    "Year 1/Term 1/MATH/Module 3/Resources/Skewness.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377290353,
-      "mtime": 1793377290353
+    "Unsorted/Pasted image 20261120200427.png": {
+      "ctime": 1795176267184,
+      "mtime": 1795176267184
+    },
+    "Unsorted/Pasted image 20261120200438.png": {
+      "ctime": 1795176278973,
+      "mtime": 1795176278973
+    },
+    "Unsorted/Pasted image 20261120204108.png": {
+      "ctime": 1795178468423,
+      "mtime": 1795178468423
+    },
+    "Unsorted/Pasted image 20261120204142.png": {
+      "ctime": 1795178502625,
+      "mtime": 1795178502625
+    },
+    "Unsorted/Pasted image 20261120204212.png": {
+      "ctime": 1795178532952,
+      "mtime": 1795178532952
+    },
+    "Unsorted/Pasted image 20261120204344.png": {
+      "ctime": 1795178624198,
+      "mtime": 1795178624198
+    },
+    "Unsorted/Pasted image 20261120204350.png": {
+      "ctime": 1795178630213,
+      "mtime": 1795178630213
+    },
+    "Unsorted/Pasted image 20261121130308.png": {
+      "ctime": 1795237388306,
+      "mtime": 1795237388306
+    },
+    "Unsorted/Pasted image 20261121130319.png": {
+      "ctime": 1795237399684,
+      "mtime": 1795237399684
+    },
+    "Unsorted/Pasted image 20261121130326.png": {
+      "ctime": 1795237406444,
+      "mtime": 1795237406444
+    },
+    "Unsorted/Pasted image 20261121130339.png": {
+      "ctime": 1795237419098,
+      "mtime": 1795237419098
+    },
+    "Unsorted/Pasted image 20261121130354.png": {
+      "ctime": 1795237434762,
+      "mtime": 1795237434762
+    },
+    "Unsorted/Pasted image 20261121130404.png": {
+      "ctime": 1795237444587,
+      "mtime": 1795237444587
+    },
+    "Unsorted/Pasted image 20261121130440.png": {
+      "ctime": 1795237480252,
+      "mtime": 1795237480252
+    },
+    "Unsorted/Pasted image 20261121130452.png": {
+      "ctime": 1795237492248,
+      "mtime": 1795237492248
+    },
+    "Unsorted/Pasted image 20261121130502.png": {
+      "ctime": 1795237502499,
+      "mtime": 1795237502499
+    },
+    "Unsorted/Pasted image 20261121130529.png": {
+      "ctime": 1795237529900,
+      "mtime": 1795237529900
+    },
+    "Unsorted/Pasted image 20261121130715.png": {
+      "ctime": 1795237635072,
+      "mtime": 1795237635072
+    },
+    "Unsorted/Pasted image 20261121131017.png": {
+      "ctime": 1795237817929,
+      "mtime": 1795237817929
+    },
+    "Unsorted/Pasted image 20261121132215.png": {
+      "ctime": 1795238535405,
+      "mtime": 1795238535405
+    },
+    "Unsorted/Pasted image 20261121132225.png": {
+      "ctime": 1795238545265,
+      "mtime": 1795238545265
+    },
+    "Unsorted/Pasted image 20261122200125.png": {
+      "ctime": 1795348885029,
+      "mtime": 1795348885029
+    },
+    "Unsorted/Pasted image 20261201135105.png": {
+      "ctime": 1796104265066,
+      "mtime": 1796104265066
+    },
+    "Unsorted/Pasted image 20261203144723.png": {
+      "ctime": 1796280443383,
+      "mtime": 1796280443383
+    },
+    "Unsorted/Pasted image 20261203144727.png": {
+      "ctime": 1796280447107,
+      "mtime": 1796280447107
+    },
+    "Unsorted/Pasted image 20261207140620.png": {
+      "ctime": 1796623580700,
+      "mtime": 1796623580700
+    },
+    "Unsorted/Pasted image 20261207140622.png": {
+      "ctime": 1796623582829,
+      "mtime": 1796623582829
+    },
+    "Unsorted/Pasted image 20261207140629.png": {
+      "ctime": 1796623589535,
+      "mtime": 1796623589535
+    },
+    "Unsorted/Pasted image 20261207140638.png": {
+      "ctime": 1796623598122,
+      "mtime": 1796623598122
+    },
+    "Unsorted/Pasted image 20261216222539.png": {
+      "ctime": 1797431139299,
+      "mtime": 1797431139299
+    },
+    "Unsorted/Pasted image 20261218000211.png": {
+      "ctime": 1797523331700,
+      "mtime": 1797523331700
+    },
+    "Unsorted/Pasted image 20261218000219.png": {
+      "ctime": 1797523339020,
+      "mtime": 1797523339020
+    },
+    "Unsorted/Pasted image 20261218000224.png": {
+      "ctime": 1797523344950,
+      "mtime": 1797523344950
+    },
+    "Unsorted/Pasted image 20261218000229.png": {
+      "ctime": 1797523349129,
+      "mtime": 1797523349129
+    },
+    "Unsorted/Pasted image 20261218000233.png": {
+      "ctime": 1797523353484,
+      "mtime": 1797523353484
+    },
+    "Unsorted/Pasted image 20261218000237.png": {
+      "ctime": 1797523357561,
+      "mtime": 1797523357561
+    },
+    "Unsorted/Pasted image 20261218211228.png": {
+      "ctime": 1797599548920,
+      "mtime": 1797599548920
     },
     "Unsorted/Random": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1793377309170,
       "customOrder": [
         "Term 1"
       ],
-      "ctime": 1793377309170,
-      "mtime": 1793377309170
+      "mtime": 1793377309170,
+      "sortOrder": "custom"
     },
     "Unsorted/Random/Term 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1793377309172,
       "customOrder": [
         "When the exam is so hard you pull out ts emote 🙏🤲.png",
         "VE031 Ted talk (relunia).docx",
@@ -438,133 +905,91 @@
         "868845380_972292148761577_63461927135347969_n.png",
         "al.png"
       ],
-      "ctime": 1793377309172,
-      "mtime": 1793377309172
-    },
-    "Unsorted/Random/Term 1/al.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309177,
-      "mtime": 1793377309177
+      "mtime": 1793377309172,
+      "sortOrder": "custom"
     },
     "Unsorted/Random/Term 1/868845380_972292148761577_63461927135347969_n.png": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309178,
       "mtime": 1793377309178
     },
+    "Unsorted/Random/Term 1/Apportionment Cheats - Copy.xlsx": {
+      "ctime": 1793377309180,
+      "mtime": 1793377309180
+    },
     "Unsorted/Random/Term 1/Apportionment Cheats.xlsx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309179,
       "mtime": 1793377309179
+    },
+    "Unsorted/Random/Term 1/CS100 midterms reviewer.pdf": {
+      "ctime": 1793377309185,
+      "mtime": 1793377309185
     },
     "Unsorted/Random/Term 1/Chi-square-table.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309179,
       "mtime": 1793377309179
     },
-    "Unsorted/Random/Term 1/b7b85982-bfba-44e8-aaf4-85452563fd58.jpg": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309180,
-      "mtime": 1793377309180
-    },
     "Unsorted/Random/Term 1/Coursera M4R94T3GS4OM.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309180,
       "mtime": 1793377309180
     },
-    "Unsorted/Random/Term 1/Apportionment Cheats - Copy.xlsx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309180,
-      "mtime": 1793377309180
+    "Unsorted/Random/Term 1/DIGITAL SECURITY.pdf": {
+      "ctime": 1793377309188,
+      "mtime": 1793377309188
+    },
+    "Unsorted/Random/Term 1/Data Description (Grouped Data).pdf": {
+      "ctime": 1793377309184,
+      "mtime": 1793377309184
     },
     "Unsorted/Random/Term 1/Data Description.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309182,
       "mtime": 1793377309182
     },
     "Unsorted/Random/Term 1/HARDWARE_SOFTWARE.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309183,
       "mtime": 1793377309183
     },
-    "Unsorted/Random/Term 1/Data Description (Grouped Data).pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309184,
-      "mtime": 1793377309184
-    },
-    "Unsorted/Random/Term 1/CS100 midterms reviewer.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309185,
-      "mtime": 1793377309185
-    },
-    "Unsorted/Random/Term 1/Introduce myself.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309187,
-      "mtime": 1793377309187
-    },
-    "Unsorted/Random/Term 1/DIGITAL SECURITY.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309188,
-      "mtime": 1793377309188
+    "Unsorted/Random/Term 1/IT101-1 Arrays.pdf": {
+      "ctime": 1793377309195,
+      "mtime": 1793377309195
     },
     "Unsorted/Random/Term 1/Infographic for VE about teamwork.png": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309188,
       "mtime": 1793377309188
     },
-    "Unsorted/Random/Term 1/Lesson 8 Operating System.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309189,
-      "mtime": 1793377309189
-    },
-    "Unsorted/Random/Term 1/M3_L8-9_Rules of Categorical Syllogisms and Formal Fallacies 2.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309189,
-      "mtime": 1793377309189
-    },
     "Unsorted/Random/Term 1/Interest.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309190,
       "mtime": 1793377309190
     },
+    "Unsorted/Random/Term 1/Introduce myself.png": {
+      "ctime": 1793377309187,
+      "mtime": 1793377309187
+    },
+    "Unsorted/Random/Term 1/Lesson 8 Operating System.pdf": {
+      "ctime": 1793377309189,
+      "mtime": 1793377309189
+    },
+    "Unsorted/Random/Term 1/M3_L8-9_Rules of Categorical Syllogisms and Formal Fallacies 1 (1).pdf": {
+      "ctime": 1793377309192,
+      "mtime": 1793377309192
+    },
+    "Unsorted/Random/Term 1/M3_L8-9_Rules of Categorical Syllogisms and Formal Fallacies 2.pdf": {
+      "ctime": 1793377309189,
+      "mtime": 1793377309189
+    },
     "Unsorted/Random/Term 1/NSTP module 1.2  constitution in action.docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309191,
       "mtime": 1793377309191
     },
-    "Unsorted/Random/Term 1/M3_L8-9_Rules of Categorical Syllogisms and Formal Fallacies 1 (1).pdf": {
-      "isPinned": false,
-      "isHidden": false,
+    "Unsorted/Random/Term 1/NSTP031-Mod-1.3-Voter-Education1.pptx": {
       "ctime": 1793377309192,
       "mtime": 1793377309192
     },
-    "Unsorted/Random/Term 1/NSTP031-Mod-1.3-Voter-Education1.pptx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309192,
-      "mtime": 1793377309192
+    "Unsorted/Random/Term 1/NSTP031-Mod-1.4-Drugs-and-Substance-Abuse.pptx": {
+      "ctime": 1793377309194,
+      "mtime": 1793377309194
     },
     "Unsorted/Random/Term 1/Printed Notes": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1793377309193,
       "customOrder": [
         "~$M categorical syllogisms & square of opposition.docx",
         "[  [   Printed Notes Template   ]  ].docx",
@@ -575,1422 +1000,517 @@
         "MATH Module 1 Propositional, Discrete.docx",
         "Ai notes (sep 10).docx"
       ],
-      "ctime": 1793377309193,
-      "mtime": 1793377309193
+      "mtime": 1793377309193,
+      "sortOrder": "custom"
     },
-    "Unsorted/Random/Term 1/meme.jpg": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309194,
-      "mtime": 1793377309194
+    "Unsorted/Random/Term 1/Printed Notes/Ai notes (sep 10).docx": {
+      "ctime": 1793377309208,
+      "mtime": 1793377309208
     },
-    "Unsorted/Random/Term 1/NSTP031-Mod-1.4-Drugs-and-Substance-Abuse.pptx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309194,
-      "mtime": 1793377309194
+    "Unsorted/Random/Term 1/Printed Notes/CS Module 1-3.docx": {
+      "ctime": 1793377309210,
+      "mtime": 1793377309210
     },
-    "Unsorted/Random/Term 1/IT101-1 Arrays.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309195,
-      "mtime": 1793377309195
+    "Unsorted/Random/Term 1/Printed Notes/HUM categorical syllogisms & square of opposition.docx": {
+      "ctime": 1793377309212,
+      "mtime": 1793377309212
+    },
+    "Unsorted/Random/Term 1/Printed Notes/IT notes (sept 8).docx": {
+      "ctime": 1793377309211,
+      "mtime": 1793377309211
+    },
+    "Unsorted/Random/Term 1/Printed Notes/MATH Module 1 Propositional, Discrete.docx": {
+      "ctime": 1793377309209,
+      "mtime": 1793377309209
+    },
+    "Unsorted/Random/Term 1/Printed Notes/[  [   Printed Notes Template   ]  ].docx": {
+      "ctime": 1793377309213,
+      "mtime": 1794018348314
+    },
+    "Unsorted/Random/Term 1/Printed Notes/~$ [   Printed Notes Template   ]  ].docx": {
+      "ctime": 1793377309212,
+      "mtime": 1793377309212
+    },
+    "Unsorted/Random/Term 1/Printed Notes/~$M categorical syllogisms & square of opposition.docx": {
+      "ctime": 1793377309215,
+      "mtime": 1793377309215
     },
     "Unsorted/Random/Term 1/Problem Solving Strategies-Lecture Notes.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309195,
       "mtime": 1793377309195
     },
     "Unsorted/Random/Term 1/Relunia - Disaster Preparedness and Response Action Plan.docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309196,
       "mtime": 1793377309196
     },
     "Unsorted/Random/Term 1/Reviewers": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1793377309197,
       "customOrder": [
         "reviewer template (new) - Copy.docx",
         "HUM Lesson 1-4 reviewer.docx"
       ],
-      "ctime": 1793377309197,
-      "mtime": 1793377309197
+      "mtime": 1793377309197,
+      "sortOrder": "custom"
+    },
+    "Unsorted/Random/Term 1/Reviewers/HUM Lesson 1-4 reviewer.docx": {
+      "ctime": 1793377309214,
+      "mtime": 1793377309214
+    },
+    "Unsorted/Random/Term 1/Reviewers/reviewer template (new) - Copy.docx": {
+      "ctime": 1793377309215,
+      "mtime": 1793377309215
     },
     "Unsorted/Random/Term 1/SOFTWARE.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309197,
       "mtime": 1793377309197
     },
-    "Unsorted/Random/Term 1/solution (2).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309198,
-      "mtime": 1793377309198
+    "Unsorted/Random/Term 1/TEMPLATE-VE031-DISCIPLINE-REFLECTION(1).docx": {
+      "ctime": 1793377309202,
+      "mtime": 1793377309202
     },
-    "Unsorted/Random/Term 1/t-distribution table.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309198,
-      "mtime": 1793377309198
-    },
-    "Unsorted/Random/Term 1/solution.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309199,
-      "mtime": 1793377309199
+    "Unsorted/Random/Term 1/TEMPLATE-VE031-SENSE OF URGENCY.docx": {
+      "ctime": 1793377309201,
+      "mtime": 1793377309201
     },
     "Unsorted/Random/Term 1/The Nature of Statistics.pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309199,
       "mtime": 1793377309199
     },
+    "Unsorted/Random/Term 1/To whom it may concern.docx": {
+      "ctime": 1793377309202,
+      "mtime": 1793377309202
+    },
     "Unsorted/Random/Term 1/Types of Reasoning(1).pdf": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309200,
       "mtime": 1793377309200
     },
     "Unsorted/Random/Term 1/VE031 - PGS Worksheet (Earl Relunia ).docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309200,
       "mtime": 1793377309200
     },
     "Unsorted/Random/Term 1/VE031 - PGS Worksheet.docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309201,
       "mtime": 1793377309201
-    },
-    "Unsorted/Random/Term 1/TEMPLATE-VE031-SENSE OF URGENCY.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309201,
-      "mtime": 1793377309201
-    },
-    "Unsorted/Random/Term 1/TEMPLATE-VE031-DISCIPLINE-REFLECTION(1).docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309202,
-      "mtime": 1793377309202
-    },
-    "Unsorted/Random/Term 1/To whom it may concern.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309202,
-      "mtime": 1793377309202
     },
     "Unsorted/Random/Term 1/VE031 Ted talk (relunia).docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309203,
       "mtime": 1793377309203
     },
     "Unsorted/Random/Term 1/When the exam is so hard you pull out ts emote 🙏🤲.png": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793377309204,
       "mtime": 1793377309204
     },
-    "Unsorted/Random/Term 1/Printed Notes/Ai notes (sep 10).docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309208,
-      "mtime": 1793377309208
+    "Unsorted/Random/Term 1/al.png": {
+      "ctime": 1793377309177,
+      "mtime": 1793377309177
     },
-    "Unsorted/Random/Term 1/Printed Notes/MATH Module 1 Propositional, Discrete.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309209,
-      "mtime": 1793377309209
+    "Unsorted/Random/Term 1/b7b85982-bfba-44e8-aaf4-85452563fd58.jpg": {
+      "ctime": 1793377309180,
+      "mtime": 1793377309180
     },
-    "Unsorted/Random/Term 1/Printed Notes/CS Module 1-3.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309210,
-      "mtime": 1793377309210
+    "Unsorted/Random/Term 1/meme.jpg": {
+      "ctime": 1793377309194,
+      "mtime": 1793377309194
     },
-    "Unsorted/Random/Term 1/Printed Notes/IT notes (sept 8).docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309211,
-      "mtime": 1793377309211
+    "Unsorted/Random/Term 1/solution (2).png": {
+      "ctime": 1793377309198,
+      "mtime": 1793377309198
     },
-    "Unsorted/Random/Term 1/Printed Notes/HUM categorical syllogisms & square of opposition.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309212,
-      "mtime": 1793377309212
+    "Unsorted/Random/Term 1/solution.png": {
+      "ctime": 1793377309199,
+      "mtime": 1793377309199
     },
-    "Unsorted/Random/Term 1/Printed Notes/~$ [   Printed Notes Template   ]  ].docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309212,
-      "mtime": 1793377309212
+    "Unsorted/Random/Term 1/t-distribution table.pdf": {
+      "ctime": 1793377309198,
+      "mtime": 1793377309198
     },
-    "Unsorted/Random/Term 1/Printed Notes/[  [   Printed Notes Template   ]  ].docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309213,
-      "mtime": 1794018348314
+    "Unsorted/Screenshot (5600).png": {
+      "ctime": 1795348900105,
+      "mtime": 1795348900105
     },
-    "Unsorted/Random/Term 1/Reviewers/HUM Lesson 1-4 reviewer.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309214,
-      "mtime": 1793377309214
+    "Unsorted/Screenshot (5740).png": {
+      "ctime": 1796104302599,
+      "mtime": 1796104302599
     },
-    "Unsorted/Random/Term 1/Printed Notes/~$M categorical syllogisms & square of opposition.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309215,
-      "mtime": 1793377309215
+    "Unsorted/Screenshot (5741).png": {
+      "ctime": 1796104302915,
+      "mtime": 1796104302915
     },
-    "Unsorted/Random/Term 1/Reviewers/reviewer template (new) - Copy.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793377309215,
-      "mtime": 1793377309215
+    "Unsorted/Screenshot (5742).png": {
+      "ctime": 1796104302853,
+      "mtime": 1796104302853
     },
-    "Year 1/Term 1/MATH/Module 3/Problem Solving Strategies (MATH).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793378538483,
-      "mtime": 1793378899173
+    "Unsorted/Screenshot (5743).png": {
+      "ctime": 1796104302772,
+      "mtime": 1796104302772
     },
-    "Projects": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "School Dashboard"
-      ],
-      "ctime": 1793412082024,
-      "mtime": 1793412082024
+    "Unsorted/Screenshot (5771).png": {
+      "ctime": 1796104292701,
+      "mtime": 1796104292701
     },
-    "Projects/School Dashboard": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "To Do List.md",
-        "School Dashboard.md",
-        "_tasks"
-      ],
-      "ctime": 1793412743627,
-      "mtime": 1793412743627
+    "Unsorted/Sekiro 11_29_2026 11_39_49 PM.png": {
+      "ctime": 1796104328274,
+      "mtime": 1796104328274
     },
-    "Projects/School Dashboard/_tasks": {
-      "isPinned": false,
-      "isHidden": true,
-      "sortOrder": "custom",
-      "customOrder": [
-        "advanced-review 1.md",
-        "advanced-review.md",
-        "make-a-reviewer-.md",
-        "flowchart-grouping.md",
-        "review-for-departmental-exam 1.md",
-        "review-for-departmental-exam.md",
-        "review-the-service-proposal-.md",
-        "service-learning-proposal.md",
-        "graded-test.md",
-        "practice-test.md",
-        "test-on-informal-fallacies.md",
-        "using-functions-methods.md",
-        "practice-task.md",
-        "learning-task.md",
-        "correlation-and-regression.md",
-        "ai-ethics,-responsible-use.md",
-        "review-for-math.md",
-        "finish-codechum.md",
-        "review-for-it(l).md",
-        "review-for-hum.md"
-      ],
-      "ctime": 1793412743632,
-      "mtime": 1793412743632
+    "Unsorted/Sekiro 11_29_2026 11_39_54 PM.png": {
+      "ctime": 1796104328188,
+      "mtime": 1796104328188
     },
-    "Projects/School Dashboard/School Dashboard.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793412743639,
-      "mtime": 1797421828011
+    "Unsorted/Sekiro 11_29_2026 11_40_14 PM.png": {
+      "ctime": 1796104328115,
+      "mtime": 1796104328115
     },
-    "Projects/School Dashboard/_tasks/review-for-hum.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793412991364,
-      "mtime": 1793796450670
+    "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png": {
+      "ctime": 1796104328429,
+      "mtime": 1796104328429
     },
-    "Projects/School Dashboard/_tasks/review-for-it(l).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413035654,
-      "mtime": 1793796449850
+    "Unsorted/Sekiro 11_29_2026 11_42_40 PM.png": {
+      "ctime": 1796104328399,
+      "mtime": 1796104328399
     },
-    "Projects/School Dashboard/_tasks/finish-codechum.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413070709,
-      "mtime": 1796349165953
+    "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png": {
+      "ctime": 1796104328360,
+      "mtime": 1796104328360
     },
-    "Projects/School Dashboard/_tasks/review-for-math.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413212739,
-      "mtime": 1793974716848
+    "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png": {
+      "ctime": 1796104328309,
+      "mtime": 1796104328309
     },
-    "Projects/School Dashboard/_tasks/ai-ethics,-responsible-use.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413479587,
-      "mtime": 1793796447431
-    },
-    "Projects/School Dashboard/_tasks/correlation-and-regression.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413531160,
-      "mtime": 1793974710743
-    },
-    "Projects/School Dashboard/_tasks/learning-task.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413531163,
-      "mtime": 1793413531163
-    },
-    "Projects/School Dashboard/_tasks/practice-task.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413531170,
-      "mtime": 1793413531170
-    },
-    "Projects/School Dashboard/_tasks/using-functions-methods.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793413605628,
-      "mtime": 1793413605628
-    },
-    "Projects/School Dashboard/To Do List.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793375969446,
-      "mtime": 1793412887547
-    },
-    "Projects/School Dashboard/_tasks/test-on-informal-fallacies.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793414532281,
-      "mtime": 1793460751783
-    },
-    "Projects/School Dashboard/_tasks/practice-test.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793414532285,
-      "mtime": 1793414532285
-    },
-    "Projects/School Dashboard/_tasks/graded-test.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793414532291,
-      "mtime": 1793460749419
-    },
-    "Projects/School Dashboard/_tasks/service-learning-proposal.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793419059679,
-      "mtime": 1793458653811
-    },
-    "Unsorted/Operon": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Tasks"
-      ],
-      "ctime": 1793426472611,
-      "mtime": 1793426472611
-    },
-    "Unsorted/Operon/Tasks": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [],
-      "ctime": 1793426472618,
-      "mtime": 1793426472618
-    },
-    "Unsorted/dashboard.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793426675757,
-      "mtime": 1793426900625
+    "Unsorted/Untitled.md": {
+      "ctime": 1797675338612,
+      "mtime": 1797675338612
     },
     "Unsorted/dashboard-2.md": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793426675774,
       "mtime": 1793426675774
     },
-    "Projects/School Dashboard/_tasks/review-the-service-proposal-.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793446842423,
-      "mtime": 1793921217358
+    "Unsorted/dashboard.md": {
+      "ctime": 1793426675757,
+      "mtime": 1793426900625
     },
-    "Personal Projects": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1": {
+      "ctime": 1793377259521,
       "customOrder": [
-        "Godot 4"
+        "Term 1",
+        "Term 2"
       ],
-      "ctime": 1793463105089,
-      "mtime": 1793463105089
+      "mtime": 1793377259521,
+      "sortOrder": "custom"
     },
-    "Personal Projects/Godot 4": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1": {
+      "ctime": 1793377290296,
       "customOrder": [
-        "Ashen Kata",
-        "General Information"
+        "HUM",
+        "IT(L)",
+        "IT",
+        "MATH",
+        "AI",
+        "CS"
       ],
-      "ctime": 1793463143948,
-      "mtime": 1793463143948
+      "mtime": 1793377290296,
+      "sortOrder": "custom"
     },
-    "Personal Projects/Godot 4/General Information": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/AI": {
+      "ctime": 1793377290303,
       "customOrder": [
-        "Table of Contents.md",
-        "🏛️ Mod I; Bridging the Paradigm (Python & Roblox Luau → Godot 4).md",
-        "🗂️ Mod II; Advanced Data Manipulation & Memory Mechanics.md",
-        "🏗️ Mod III; Software Architecture & Game Design Patterns.md",
-        "📐 Mod IV; The Mathematical Engine (Applied Game Mathematics).md",
-        "🎮 Mod V; Universal Gameplay Systems Engineering.md",
-        "🦴 Mod VI; Skeletal Rigging, Procedural Animation & Inverse Kinematics (IK).md",
-        "🤖 Mod VII, Autonomous AI Enemies, Tactical Combat & Bot Synthesis.md",
-        "🌐 Mod VIII; Multiplayer Architecture, Authoritative Servers & Netcode Optimisation.md",
-        "🗺️ Mod IX; Level Architecture, Procedural Generation (PCG) & World Streaming.md",
-        "⚖️ Mod X; Formal Game Design Theory, Systems Balancing & Game Economies.md",
-        "🎨 Mod XI; Rendering Pipelines, Shaders, Audio & Engine Servers.md",
-        "⚡ Mod XII; Diagnostics, Profiling, Optimisation & Edge-Case Engineering.md",
-        "🛠️ Mod XIII; Custom Editor Tooling, Testing, DevOps & Release Engineering.md",
-        "📚 Mod XIV; Curated Master Resource Library & Architectural Reference Compendium.md",
-        "🧰 Mod XV; The Third-Party Ecosystem, Essential Libraries & GDExtension Architecture.md",
-        "Masterlist.md"
+        "Ai notes (sep 10).docx"
       ],
-      "ctime": 1793500593359,
-      "mtime": 1793500593359
+      "mtime": 1793377290303,
+      "sortOrder": "custom"
     },
-    "Personal Projects/Godot 4/General Information/🌐 Mod VIII; Multiplayer Architecture, Authoritative Servers & Netcode Optimisation.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793498497172,
-      "mtime": 1793499787133
+    "Year 1/Term 1/AI/Ai notes (sep 10).docx": {
+      "ctime": 1793377290310,
+      "mtime": 1793377290310
     },
-    "Personal Projects/Godot 4/General Information/🎨 Mod XI; Rendering Pipelines, Shaders, Audio & Engine Servers.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793465505408,
-      "mtime": 1793465636767
-    },
-    "Personal Projects/Godot 4/General Information/⚡ Mod XII; Diagnostics, Profiling, Optimisation & Edge-Case Engineering.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793465665567,
-      "mtime": 1793500190941
-    },
-    "Personal Projects/Godot 4/General Information/🛠️ Mod XIII; Custom Editor Tooling, Testing, DevOps & Release Engineering.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793499708197,
-      "mtime": 1793499726890
-    },
-    "Personal Projects/Godot 4/General Information/📚 Mod XIV; Curated Master Resource Library & Architectural Reference Compendium.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793465887494,
-      "mtime": 1793465913386
-    },
-    "Personal Projects/Godot 4/General Information/🏗️ Mod III; Software Architecture & Game Design Patterns.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793503731522,
-      "mtime": 1793503731522
-    },
-    "Personal Projects/Godot 4/General Information/📐 Mod IV; The Mathematical Engine (Applied Game Mathematics).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793504031069,
-      "mtime": 1793504031069
-    },
-    "Personal Projects/Godot 4/General Information/🎮 Mod V; Universal Gameplay Systems Engineering.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793504502037,
-      "mtime": 1793504560890
-    },
-    "Unsorted/Operon 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/CS": {
+      "ctime": 1793377290302,
       "customOrder": [
-        "Tasks"
+        "Module 1",
+        "Module 2",
+        "Module 3"
       ],
-      "ctime": 1793496694970,
-      "mtime": 1793496694970
+      "mtime": 1793377290302,
+      "sortOrder": "custom"
     },
-    "Unsorted/Operon 1/Tasks": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [],
-      "ctime": 1793496694978,
-      "mtime": 1793496694978
-    },
-    "Personal Projects/Godot 4/General Information/🦴 Mod VI; Skeletal Rigging, Procedural Animation & Inverse Kinematics (IK).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793505822227,
-      "mtime": 1793505911839
-    },
-    "Personal Projects/Godot 4/General Information/🤖 Mod VII, Autonomous AI Enemies, Tactical Combat & Bot Synthesis.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793506861138,
-      "mtime": 1793506887917
-    },
-    "Personal Projects/Godot 4/General Information/🗂️ Mod II; Advanced Data Manipulation & Memory Mechanics.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793508318076,
-      "mtime": 1795668141100
-    },
-    "Personal Projects/Godot 4/General Information/🏛️ Mod I; Bridging the Paradigm (Python & Roblox Luau → Godot 4).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793508953986,
-      "mtime": 1793509177476
-    },
-    "Personal Projects/Godot 4/General Information/⚖️ Mod X; Formal Game Design Theory, Systems Balancing & Game Economies.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793532193948,
-      "mtime": 1793532228745
-    },
-    "Personal Projects/Godot 4/General Information/Masterlist.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793532347694,
-      "mtime": 1793541595745
-    },
-    "Personal Projects/Godot 4/General Information/🗺️ Mod IX; Level Architecture, Procedural Generation (PCG) & World Streaming.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793532997876,
-      "mtime": 1793533050659
-    },
-    "Operon": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/CS/Module 1": {
+      "ctime": 1793377290308,
       "customOrder": [
-        "Tasks"
+        "CS Module 1-3.docx",
+        "Number System.md"
       ],
-      "ctime": 1793541543020,
-      "mtime": 1793541543020
+      "mtime": 1793377290308,
+      "sortOrder": "custom"
     },
-    "Operon/Tasks": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [],
-      "ctime": 1793541543397,
-      "mtime": 1793541543397
+    "Year 1/Term 1/CS/Module 1/CS Module 1-3.docx": {
+      "ctime": 1793377290325,
+      "mtime": 1793377290325
     },
-    "Personal Projects/Godot 4/General Information/🧰 Mod XV; The Third-Party Ecosystem, Essential Libraries & GDExtension Architecture.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793541492780,
-      "mtime": 1793541493286
+    "Year 1/Term 1/CS/Module 1/Number System.md": {
+      "ctime": 1793377290324,
+      "mtime": 1794451446157
     },
-    "Personal Projects/Godot 4/General Information/Table of Contents.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793541872812,
-      "mtime": 1793541872812
+    "Year 1/Term 1/CS/Module 2": {
+      "ctime": 1793377290309,
+      "customOrder": [
+        "Hardware, Software, Network Systems (CS).md"
+      ],
+      "mtime": 1793377290309,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/CS/Module 2/Hardware, Software, Network Systems (CS).md": {
+      "ctime": 1793377290325,
+      "mtime": 1793410473183
     },
     "Year 1/Term 1/CS/Module 3": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
       "customOrder": [
         "Word",
         "Networks and Communications (CS).md",
         "Program Development (CS).md"
-      ]
+      ],
+      "sortOrder": "custom"
     },
     "Year 1/Term 1/CS/Module 3/Networks and Communications (CS).md": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793796144529,
       "mtime": 1793796145177
     },
     "Year 1/Term 1/CS/Module 3/Program Development (CS).md": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1793796281310,
       "mtime": 1794022099779
     },
-    "Year 1/Term 1/MATH/Module 3/Correlation and Regression (MATH).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793924726440,
-      "mtime": 1793924726440
-    },
-    "Projects/School Dashboard/_tasks/review-for-departmental-exam.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793974779619,
-      "mtime": 1793974779619
-    },
-    "Projects/School Dashboard/_tasks/review-for-departmental-exam 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793974817975,
-      "mtime": 1793974817975
-    },
-    "Projects/School Dashboard/_tasks/flowchart-grouping.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794010458578,
-      "mtime": 1794010460291
-    },
     "Year 1/Term 1/CS/Module 3/Word": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1794019127335,
       "customOrder": [
         "CS M3 Lesson_9_Networks_and_Communications.docx",
         "CS M3 Lesson_10_Program_Development_SDLC.docx"
       ],
-      "ctime": 1794019127335,
-      "mtime": 1794019127335
+      "mtime": 1794019127335,
+      "sortOrder": "custom"
     },
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_10_Program_Development_SDLC.docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1794020932337,
       "mtime": 1794021261567
     },
     "Year 1/Term 1/CS/Module 3/Word/CS M3 Lesson_9_Networks_and_Communications.docx": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1794020977461,
       "mtime": 1794020977461
     },
-    "Projects/School Dashboard/_tasks/make-a-reviewer-.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794033269877,
-      "mtime": 1794033271961
+    "Year 1/Term 1/HUM": {
+      "ctime": 1793377290306,
+      "customOrder": [
+        "Module 1",
+        "Module 2",
+        "Module 3"
+      ],
+      "mtime": 1793377290306,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/HUM/Module 1": {
+      "ctime": 1793377290316,
+      "mtime": 1793377290316,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/HUM/Module 2": {
+      "ctime": 1793377290315,
+      "customOrder": [
+        "Categorical syllogisms & square of opposition (HUM).docx"
+      ],
+      "mtime": 1793377290315,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/HUM/Module 2/Categorical syllogisms & square of opposition (HUM).docx": {
+      "ctime": 1793377290331,
+      "mtime": 1793377290331
+    },
+    "Year 1/Term 1/HUM/Module 3": {
+      "ctime": 1793377290316,
+      "customOrder": [
+        "Formal & Informal Fallacies (HUM).md"
+      ],
+      "mtime": 1793377290316,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/HUM/Module 3/Formal & Informal Fallacies (HUM).md": {
+      "ctime": 1793377290332,
+      "mtime": 1793461799555
+    },
+    "Year 1/Term 1/IT": {
+      "ctime": 1793377290303,
+      "customOrder": [
+        "Module 1",
+        "Module 2"
+      ],
+      "mtime": 1793377290303,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/IT(L)": {
+      "ctime": 1793377290303,
+      "customOrder": [
+        "IT notes (sept 8).docx"
+      ],
+      "mtime": 1793377290303,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 1/IT(L)/IT notes (sept 8).docx": {
+      "ctime": 1793377290310,
+      "mtime": 1793377290310
     },
     "Year 1/Term 1/IT/Module 1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1794034053684,
       "customOrder": [
         "FULL MODULE 1 (IT).md"
       ],
-      "ctime": 1794034053684,
-      "mtime": 1794034053684
+      "mtime": 1794034053684,
+      "sortOrder": "custom"
     },
     "Year 1/Term 1/IT/Module 1/FULL MODULE 1 (IT).md": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1794034057797,
       "mtime": 1794034057797
     },
-    "Personal Projects/Godot 4/Ashen Kata": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/IT/Module 2": {
+      "ctime": 1793377290311,
       "customOrder": [
-        "Saved Chat Excerpts"
+        "Arrays (IT).md",
+        "Structured Pseudocode Algorithmic Logic (IT).md"
       ],
-      "ctime": 1794140293347,
-      "mtime": 1794140293347
+      "mtime": 1793377290311,
+      "sortOrder": "custom"
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/IT/Module 2/Arrays (IT).md": {
+      "ctime": 1793377290326,
+      "mtime": 1793377290326
+    },
+    "Year 1/Term 1/IT/Module 2/Structured Pseudocode Algorithmic Logic (IT).md": {
+      "ctime": 1793377290326,
+      "mtime": 1793377290326
+    },
+    "Year 1/Term 1/MATH": {
+      "ctime": 1793377290303,
       "customOrder": [
-        "Gameplay",
-        "Inspiration",
-        "Map Design & Graphics",
-        "Weapons & Combat"
+        "Module 1",
+        "Module 2",
+        "Module 3"
       ],
-      "ctime": 1794142401512,
-      "mtime": 1794142401512
+      "mtime": 1793377290303,
+      "sortOrder": "custom"
     },
-    "Unsorted/Pasted image 20261118144448.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794984288247,
-      "mtime": 1794984288247
+    "Year 1/Term 1/MATH/Module 1": {
+      "ctime": 1793377290308,
+      "mtime": 1793377290308,
+      "sortOrder": "custom"
     },
-    "Unsorted/Pasted image 20261118151847.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794986327022,
-      "mtime": 1794986327022
+    "Year 1/Term 1/MATH/Module 2": {
+      "ctime": 1793377290309,
+      "mtime": 1793377290309,
+      "sortOrder": "custom"
     },
-    "Unsorted/Pasted image 20261118151723.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794986243770,
-      "mtime": 1794986243770
-    },
-    "Unsorted/Pasted image 20261118151556.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794986156509,
-      "mtime": 1794986156509
-    },
-    "Unsorted/Pasted image 20261118151054.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985854511,
-      "mtime": 1794985854511
-    },
-    "Unsorted/Pasted image 20261118150930.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985770301,
-      "mtime": 1794985770301
-    },
-    "Unsorted/Pasted image 20261118150736.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985656467,
-      "mtime": 1794985656467
-    },
-    "Unsorted/Pasted image 20261118150343.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985423105,
-      "mtime": 1794985423105
-    },
-    "Unsorted/Pasted image 20261118150137.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985297120,
-      "mtime": 1794985297120
-    },
-    "Unsorted/Pasted image 20261118150059.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985259633,
-      "mtime": 1794985259633
-    },
-    "Unsorted/Pasted image 20261118145954.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985194967,
-      "mtime": 1794985194967
-    },
-    "Unsorted/Pasted image 20261118145928.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794985168250,
-      "mtime": 1794985168250
-    },
-    "Unsorted/Pasted image 20261120204344.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795178624198,
-      "mtime": 1795178624198
-    },
-    "Unsorted/Pasted image 20261120204108.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795178468423,
-      "mtime": 1795178468423
-    },
-    "Unsorted/Pasted image 20261120204212.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795178532952,
-      "mtime": 1795178532952
-    },
-    "Unsorted/Pasted image 20261120200438.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176278973,
-      "mtime": 1795176278973
-    },
-    "Unsorted/Pasted image 20261120200427.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176267184,
-      "mtime": 1795176267184
-    },
-    "Unsorted/Pasted image 20261120200418.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176258784,
-      "mtime": 1795176258784
-    },
-    "Unsorted/Pasted image 20261120200257.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176177583,
-      "mtime": 1795176177583
-    },
-    "Unsorted/Pasted image 20261120200238.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176158831,
-      "mtime": 1795176158831
-    },
-    "Unsorted/Pasted image 20261120200223.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176143766,
-      "mtime": 1795176143766
-    },
-    "Unsorted/Pasted image 20261120200133.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176093850,
-      "mtime": 1795176093850
-    },
-    "Unsorted/Pasted image 20261119125118.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795063878551,
-      "mtime": 1795063878551
-    },
-    "Unsorted/Pasted image 20261119125116.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795063876508,
-      "mtime": 1795063876508
-    },
-    "Unsorted/Pasted image 20261120204350.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795178630213,
-      "mtime": 1795178630213
-    },
-    "Unsorted/Pasted image 20261120200411.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176251768,
-      "mtime": 1795176251768
-    },
-    "Unsorted/Pasted image 20261120200359.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176239580,
-      "mtime": 1795176239580
-    },
-    "Unsorted/Pasted image 20261120200353.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176233238,
-      "mtime": 1795176233238
-    },
-    "Unsorted/Pasted image 20261120200247.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176167979,
-      "mtime": 1795176167979
-    },
-    "Unsorted/Pasted image 20261120200228.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176148295,
-      "mtime": 1795176148295
-    },
-    "Unsorted/Pasted image 20261120200117.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176077490,
-      "mtime": 1795176077490
-    },
-    "Unsorted/Pasted image 20261120204142.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795178502625,
-      "mtime": 1795178502625
-    },
-    "Unsorted/Pasted image 20261120200142.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176102766,
-      "mtime": 1795176102766
-    },
-    "Unsorted/Pasted image 20261121132225.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795238545265,
-      "mtime": 1795238545265
-    },
-    "Unsorted/Pasted image 20261121132215.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795238535405,
-      "mtime": 1795238535405
-    },
-    "Unsorted/Pasted image 20261121131017.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237817929,
-      "mtime": 1795237817929
-    },
-    "Unsorted/Pasted image 20261121130715.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237635072,
-      "mtime": 1795237635072
-    },
-    "Unsorted/Pasted image 20261121130529.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237529900,
-      "mtime": 1795237529900
-    },
-    "Unsorted/Pasted image 20261121130502.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237502499,
-      "mtime": 1795237502499
-    },
-    "Unsorted/Pasted image 20261121130452.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237492248,
-      "mtime": 1795237492248
-    },
-    "Unsorted/Pasted image 20261121130440.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237480252,
-      "mtime": 1795237480252
-    },
-    "Unsorted/Pasted image 20261121130404.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237444587,
-      "mtime": 1795237444587
-    },
-    "Unsorted/Pasted image 20261121130354.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237434762,
-      "mtime": 1795237434762
-    },
-    "Unsorted/Pasted image 20261121130339.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237419098,
-      "mtime": 1795237419098
-    },
-    "Unsorted/Pasted image 20261121130326.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237406444,
-      "mtime": 1795237406444
-    },
-    "Unsorted/Pasted image 20261121130319.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237399684,
-      "mtime": 1795237399684
-    },
-    "Unsorted/Pasted image 20261121130308.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795237388306,
-      "mtime": 1795237388306
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/MATH/Module 3": {
+      "ctime": 1793377290309,
       "customOrder": [
-        "Boss Design Blueprint.md",
-        "Better Parry System.md",
-        "Flashy, Flowy Attacks.md",
-        "Combat Engine.md",
-        "Grab Attacks.md",
-        "Balancing Between Dodging and Parrying.md",
-        "Weapon Animation Ideas.md",
-        "Combat Specifics.md",
-        "Slash Effect & VFX.md",
-        "Character & Weapon Stats.md"
+        "Problem Solving Strategies (MATH).md",
+        "Types of Reasoning (MATH).md",
+        "Nature of Statistics (MATH).md",
+        "Descriptive Statistics, Grouped and Ungrouped (MATH).md",
+        "Correlation and Regression (MATH).md",
+        "Resources"
       ],
-      "ctime": 1795448344021,
-      "mtime": 1795448344021
+      "mtime": 1793377290309,
+      "sortOrder": "custom"
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+    "Year 1/Term 1/MATH/Module 3/Correlation and Regression (MATH).md": {
+      "ctime": 1793924726440,
+      "mtime": 1793924726440
+    },
+    "Year 1/Term 1/MATH/Module 3/Descriptive Statistics, Grouped and Ungrouped (MATH).md": {
+      "ctime": 1793377290322,
+      "mtime": 1793377290322
+    },
+    "Year 1/Term 1/MATH/Module 3/Nature of Statistics (MATH).md": {
+      "ctime": 1793377290322,
+      "mtime": 1793381036769
+    },
+    "Year 1/Term 1/MATH/Module 3/Problem Solving Strategies (MATH).md": {
+      "ctime": 1793378538483,
+      "mtime": 1793378899173
+    },
+    "Year 1/Term 1/MATH/Module 3/Resources": {
+      "ctime": 1793377290324,
       "customOrder": [
-        "Youtube Example.md",
-        "Build Checklist.md",
-        "Map Specifics.md",
-        "World Setting.md",
-        "Graphics.md",
-        "Map Connection Fog.md",
-        "Realistic Assets.md",
-        "Region Inspirations.md",
-        "Populating the World.md",
-        "Lore.md"
+        "Skewness.png",
+        "868845380_972292148761577_63461927135347969_n.png"
       ],
-      "ctime": 1795448362196,
-      "mtime": 1795448362196
+      "mtime": 1793377290324,
+      "sortOrder": "custom"
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Boss Inspirations.md"
-      ],
-      "ctime": 1795448372443,
-      "mtime": 1795448372443
+    "Year 1/Term 1/MATH/Module 3/Resources/868845380_972292148761577_63461927135347969_n.png": {
+      "ctime": 1793377290351,
+      "mtime": 1793377290351
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Character & Weapon Stats.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795442902215,
-      "mtime": 1795617147377
+    "Year 1/Term 1/MATH/Module 3/Resources/Skewness.png": {
+      "ctime": 1793377290353,
+      "mtime": 1793377290353
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Lore.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795422866675,
-      "mtime": 1795422870645
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Populating the World.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795188779474,
-      "mtime": 1795188779474
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Region Inspirations.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795176063924,
-      "mtime": 1795238535972
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Realistic Assets.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795174292024,
-      "mtime": 1795174301544
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Map Connection Fog.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795063816747,
-      "mtime": 1795063831118
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Save and Respawn.md"
-      ],
-      "ctime": 1795448407159,
-      "mtime": 1795448407159
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Gameplay/Save and Respawn.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795006496508,
-      "mtime": 1795007473697
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Inspiration/Boss Inspirations.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794984637542,
-      "mtime": 1795427155591
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794984274044,
-      "mtime": 1797523353931
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/World Setting.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794982991646,
-      "mtime": 1794983002626
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Slash Effect & VFX.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794923926336,
-      "mtime": 1794924103889
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Specifics.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794140265280,
-      "mtime": 1794140291999
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Map Specifics.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794140320281,
-      "mtime": 1794982764411
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Balancing Between Dodging and Parrying.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795619341925,
-      "mtime": 1795619359089
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Grab Attacks.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795624512610,
-      "mtime": 1795624512610
-    },
-    "Unsorted/Screenshot (5600).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795348900105,
-      "mtime": 1795348900105
-    },
-    "Unsorted/Pasted image 20261122200125.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795348885029,
-      "mtime": 1795348885029
-    },
-    "Unsorted/DARK SOULS III 11_22_2026 9_49_26 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795355604215,
-      "mtime": 1795355604215
-    },
-    "Unsorted/DARK SOULS III 11_22_2026 9_44_31 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795355604261,
-      "mtime": 1795355604261
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Better Parry System.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796021520146,
-      "mtime": 1796021531619
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Boss Design Blueprint.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796037844826,
-      "mtime": 1796038962091
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Combat Engine.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795777426063,
-      "mtime": 1795777487997
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Flashy, Flowy Attacks.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796004172794,
-      "mtime": 1796038087267
-    },
-    "Unsorted/Sekiro 11_29_2026 11_40_14 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328115,
-      "mtime": 1796104328115
-    },
-    "Unsorted/Sekiro 11_29_2026 11_39_54 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328188,
-      "mtime": 1796104328188
-    },
-    "Unsorted/Sekiro 11_29_2026 11_39_49 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328274,
-      "mtime": 1796104328274
-    },
-    "Unsorted/Sekiro 11_29_2026 11_56_58 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328309,
-      "mtime": 1796104328309
-    },
-    "Unsorted/Sekiro 11_29_2026 11_47_24 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328360,
-      "mtime": 1796104328360
-    },
-    "Unsorted/Sekiro 11_29_2026 11_42_40 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328399,
-      "mtime": 1796104328399
-    },
-    "Unsorted/Sekiro 11_29_2026 11_40_31 PM.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104328429,
-      "mtime": 1796104328429
-    },
-    "Unsorted/Screenshot (5743).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104302772,
-      "mtime": 1796104302772
-    },
-    "Unsorted/Pasted image 20261201135105.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104265066,
-      "mtime": 1796104265066
-    },
-    "Unsorted/Screenshot (5742).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104302853,
-      "mtime": 1796104302853
-    },
-    "Unsorted/Screenshot (5741).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104302915,
-      "mtime": 1796104302915
-    },
-    "Unsorted/Screenshot (5771).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104292701,
-      "mtime": 1796104292701
-    },
-    "Unsorted/Screenshot (5740).png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796104302599,
-      "mtime": 1796104302599
+    "Year 1/Term 1/MATH/Module 3/Types of Reasoning (MATH).md": {
+      "ctime": 1793377290326,
+      "mtime": 1793379388590
     },
     "Year 1/Term 2": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1796180133920,
       "customOrder": [
         "IT",
         "CS",
         "CHEM"
       ],
-      "ctime": 1796180133920,
-      "mtime": 1796180133920
+      "mtime": 1796180133920,
+      "sortOrder": "custom"
     },
     "Year 1/Term 2/CHEM": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1796180239091,
       "customOrder": [
         "Module 1, Lessons 1-4 (CHEM).md"
       ],
-      "ctime": 1796180239091,
-      "mtime": 1796180239091
+      "mtime": 1796180239091,
+      "sortOrder": "custom"
+    },
+    "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md": {
+      "ctime": 1797258649778,
+      "mtime": 1797326097008
     },
     "Year 1/Term 2/CS": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
+      "ctime": 1796278657703,
       "customOrder": [
         "Module 1, Lesson 1 (CS).md",
         "Module 1, Lesson 2 (CS).md",
         "vdoc.pub_discrete-structures-logic-and-computability.pdf"
       ],
-      "ctime": 1796278657703,
-      "mtime": 1796278657703
-    },
-    "Unsorted/Pasted image 20261203144727.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796280447107,
-      "mtime": 1796280447107
-    },
-    "Unsorted/Pasted image 20261203144723.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796280443383,
-      "mtime": 1796280443383
-    },
-    "Projects/School Dashboard/_tasks/advanced-review.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796349224761,
-      "mtime": 1797421825480
-    },
-    "Projects/School Dashboard/_tasks/advanced-review 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796349241923,
-      "mtime": 1797421828005
-    },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795614528239,
-      "mtime": 1796487315685
-    },
-    "Unsorted/Pasted image 20261207140638.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796623598122,
-      "mtime": 1796623598122
-    },
-    "Unsorted/Pasted image 20261207140629.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796623589535,
-      "mtime": 1796623589535
-    },
-    "Unsorted/Pasted image 20261207140622.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796623582829,
-      "mtime": 1796623582829
-    },
-    "Unsorted/Pasted image 20261207140620.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796623580700,
-      "mtime": 1796623580700
-    },
-    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797052221785,
-      "mtime": 1797052221785
-    },
-    "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797258649778,
-      "mtime": 1797326097008
+      "mtime": 1796278657703,
+      "sortOrder": "custom"
     },
     "Year 1/Term 2/CS/Module 1, Lesson 1 (CS).md": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1797260281082,
       "mtime": 1797325842758
     },
-    "Year 1/Term 2/IT": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Module 1, Lesson 1-2 (IT).md"
-      ]
-    },
-    "Year 1/Term 2/IT/Module 1, Lesson 1-2 (IT).md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797387320328,
-      "mtime": 1797387339496
-    },
     "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md": {
-      "isPinned": false,
-      "isHidden": false,
       "ctime": 1797403657897,
       "mtime": 1797422023457
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Youtube Example.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797508978789,
-      "mtime": 1797508989897
+    "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability.pdf": {
+      "ctime": 1797052221785,
+      "mtime": 1797052221785
     },
-    "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Build Checklist.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797503796730,
-      "mtime": 1797508806338
+    "Year 1/Term 2/IT": {
+      "customOrder": [
+        "Module 1, Lesson 1-2 (IT).md"
+      ],
+      "sortOrder": "custom"
     },
-    "Unsorted/Pasted image 20261218000219.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797523339020,
-      "mtime": 1797523339020
-    },
-    "Unsorted/Pasted image 20261218000224.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797523344950,
-      "mtime": 1797523344950
-    },
-    "Unsorted/Pasted image 20261218000211.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797523331700,
-      "mtime": 1797523331700
-    },
-    "Unsorted/Pasted image 20261218000233.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797523353484,
-      "mtime": 1797523353484
-    },
-    "Unsorted/Pasted image 20261218000229.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797523349129,
-      "mtime": 1797523349129
-    },
-    "Unsorted/Pasted image 20261218000237.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797523357561,
-      "mtime": 1797523357561
-    },
-    "Unsorted/Pasted image 20261218211228.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797599548920,
-      "mtime": 1797599548920
-    },
-    "Unsorted/Pasted image 20261216222539.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797431139299,
-      "mtime": 1797431139299
-    },
-    "Untitled.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797675338612,
-      "mtime": 1797675338612
+    "Year 1/Term 2/IT/Module 1, Lesson 1-2 (IT).md": {
+      "ctime": 1797387320328,
+      "mtime": 1797387339496
     }
   },
-  "showHidden": false,
-  "hidePatterns": [],
   "newItemPlacement": "top",
   "persistOrderOnCreateDelete": true,
-  "debugMode": false
+  "showFolderSortIndicators": true,
+  "showHidden": false,
+  "trackFileTimestamps": true
 }

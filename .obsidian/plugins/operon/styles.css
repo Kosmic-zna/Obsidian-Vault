@@ -3093,6 +3093,16 @@ body .operon-kanban-value-picker-panel button.operon-kanban-value-picker-item {
 	text-align: left;
 }
 
+body .operon-kanban-value-picker-panel button.operon-kanban-value-picker-item:disabled {
+	height: auto;
+	cursor: default;
+}
+
+.operon-kanban-value-picker-item:disabled .operon-searchable-option-picker-item-description {
+	white-space: normal;
+	overflow-wrap: anywhere;
+}
+
 .operon-kanban-value-picker-item .operon-searchable-option-picker-item-label {
 	flex: 1;
 	min-width: 0;
@@ -5256,6 +5266,11 @@ body .operon-searchable-option-picker-panel .operon-searchable-option-picker-ite
 	opacity: 0.92;
 }
 
+.operon-filter-preview-modal .operon-reading-task-description:not([role="button"]),
+.operon-filter-preview-modal .operon-compact-task-markdown--visual-only .operon-reading-task-description-wikilink {
+	cursor: text;
+}
+
 .operon-reading-task-description-markdown {
 	display: inline;
 	margin: 0;
@@ -6674,6 +6689,7 @@ body .modal.operon-subtasks-filter-modal .modal-close-button:focus-visible {
 }
 
 .operon-task-creator-tool {
+	position: relative;
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -8957,6 +8973,34 @@ body.operon-subtasks-filter-modal-open .hover-popover {
 	z-index: 10070;
 }
 
+.operon-task-editor .operon-editor-conflicts {
+	display: grid;
+	gap: var(--size-4-2);
+	justify-items: start;
+	padding: var(--size-4-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+.operon-editor-conflicts > [role="status"] {
+	color: var(--text-warning);
+}
+
+.operon-editor-conflict-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+	margin-top: var(--size-4-2);
+}
+
+.operon-task-editor :is([data-property-key="dateDue"], [data-property-key="dateScheduled"]) .operon-editor-picker-button > * {
+	pointer-events: none;
+}
+
 .operon-task-editor-main-panel {
 	flex: 1 1 auto;
 	min-width: 0;
@@ -9596,6 +9640,172 @@ body .operon-task-editor button.operon-task-editor-title-copy-id:is(:hover, :foc
 	text-transform: uppercase;
 	letter-spacing: 0.05em;
 	white-space: nowrap;
+}
+
+.operon-file-task-name-row {
+	min-width: 0;
+}
+
+.operon-file-task-name-row .setting-item-info,
+.operon-file-task-name-row .setting-item-description {
+	align-self: stretch;
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+}
+
+.operon-file-task-name-row .setting-item-description {
+	overflow: visible;
+}
+
+.operon-file-task-rename-controls {
+	min-width: 0;
+}
+
+.operon-file-task-rename-controls.is-editor-row {
+	width: 100%;
+	container-type: inline-size;
+}
+
+.operon-file-task-rename-change-line {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-2);
+	min-width: 0;
+	flex-wrap: wrap;
+}
+
+.operon-file-task-rename-diff {
+	display: flex;
+	flex: 0 1 auto;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--size-2-1);
+	min-width: 0;
+}
+
+.operon-file-task-rename-current {
+	color: var(--text-muted);
+	flex: 0 1 auto;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.operon-file-task-rename-suggestion-pair {
+	display: inline-flex;
+	flex: 0 0 auto;
+	align-items: center;
+	gap: var(--size-2-1);
+	white-space: nowrap;
+}
+
+.operon-file-task-rename-arrow {
+	color: var(--text-muted);
+	flex: 0 0 auto;
+}
+
+.operon-file-task-rename-suggestion-host {
+	flex: 0 0 auto;
+}
+
+button.operon-file-task-rename-suggestion,
+button.operon-file-task-rename-action {
+	appearance: none;
+	min-height: 0;
+	height: auto;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	color: var(--text-normal);
+	font: inherit;
+	line-height: inherit;
+}
+
+button.operon-file-task-rename-suggestion {
+	width: auto;
+	text-align: left;
+	white-space: nowrap;
+}
+
+button.operon-file-task-rename-action {
+	color: var(--text-accent);
+}
+
+button.operon-file-task-rename-suggestion:is(:hover, :focus-visible),
+button.operon-file-task-rename-action:is(:hover, :focus-visible) {
+	background: transparent;
+	box-shadow: none;
+	text-decoration: underline;
+}
+
+.operon-file-task-rename-input {
+	box-sizing: border-box;
+	width: auto;
+	min-height: 0;
+	height: var(--operon-file-task-name-value-height, 1.4em);
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-bottom: 1px solid var(--interactive-accent);
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	color: var(--text-normal);
+	font: inherit;
+	line-height: inherit;
+}
+
+.operon-file-task-rename-actions {
+	display: flex;
+	flex: 0 0 auto;
+	align-items: center;
+	gap: var(--size-2-1);
+	margin-left: auto;
+}
+
+.operon-file-task-rename-action-divider {
+	color: var(--text-muted);
+}
+
+.operon-file-task-rename-controls.is-popover {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+	padding: 0;
+}
+
+.operon-file-task-rename-controls.is-popover .operon-file-task-rename-change-line {
+	width: 100%;
+	flex-wrap: wrap;
+}
+
+.operon-file-task-rename-controls.is-popover .operon-file-task-rename-diff {
+	flex-basis: 100%;
+}
+
+.operon-file-task-rename-controls.is-popover .operon-file-task-rename-actions {
+	flex-basis: 100%;
+	justify-content: flex-end;
+}
+
+@container (max-width: 420px) {
+	.operon-file-task-rename-change-line {
+		flex-wrap: wrap;
+	}
+
+	.operon-file-task-rename-diff {
+		flex-basis: 100%;
+	}
+
+	.operon-file-task-rename-actions {
+		flex-basis: 100%;
+		justify-content: flex-end;
+	}
 }
 
 .operon-editor-core-actions {
@@ -10635,6 +10845,68 @@ body.active-line .operon-task-editor-file-source-editor.is-active-line-disabled
 	gap: 8px;
 }
 
+.operon-approval-rules {
+	display: grid;
+	gap: 6px;
+	margin-block: 12px;
+}
+
+.operon-approval-row,
+.operon-approval-pages {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.operon-approval-row {
+	padding: 8px 10px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	background: var(--background-secondary);
+}
+
+.operon-approval-rule-icon {
+	color: var(--text-muted);
+}
+
+.operon-approval-rule-name {
+	flex: 1;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.operon-approval-row button {
+	flex: none;
+}
+
+.operon-automation-approval .modal-title button.operon-approval-total {
+	display: inline;
+	padding: 0;
+	height: auto;
+	border: 0;
+	box-shadow: none;
+	background: transparent;
+	color: var(--text-accent);
+	font: inherit;
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+	cursor: pointer;
+}
+
+.operon-approval-pages {
+	margin-bottom: 12px;
+}
+
+.operon-approval-pages > span {
+	margin-inline-end: auto;
+	color: var(--text-muted);
+	font-variant-numeric: tabular-nums;
+}
+
+.operon-automation-approval .operon-confirm-action-buttons {
+	flex-wrap: wrap;
+}
+
 .operon-confirm-action-modal-wide {
 	width: min(96vw, 1100px);
 	max-width: 1100px;
@@ -11408,7 +11680,7 @@ body .operon-task-editor button.operon-editor-tracking-session-action.is-danger:
 }
 
 .operon-task-editor-compact-text-host:is(.is-description, .is-notes)
-	.operon-compact-markdown-editor .cm-content,
+	.operon-compact-markdown-editor .cm-editor .cm-scroller .cm-content,
 .operon-task-editor-compact-text-host:is(.is-description, .is-notes)
 	.operon-compact-markdown-editor-fallback {
 	padding: 8px 16px;
@@ -13702,7 +13974,7 @@ body .operon-task-editor .operon-editor-description-actions .operon-editor-proje
 .operon-mobile-global-task-fab {
 	position: fixed;
 	right: max(18px, env(safe-area-inset-right, 0px));
-	bottom: max(18px, calc(18px + env(safe-area-inset-bottom, 0px)));
+	bottom: max(20dvh, calc(18px + env(safe-area-inset-bottom, 0px)));
 	z-index: 998;
 	display: inline-flex;
 	align-items: center;
@@ -14034,6 +14306,8 @@ button.operon-pinned-timer:focus-visible {
 	outline: none;
 }
 
+.operon-pinned-card > button.operon-pinned-timer { transition: none; }
+
 .operon-pinned-timer.is-active {
 	color: var(--text-error);
 	border-color: color-mix(in srgb, var(--text-error) 70%, var(--background-modifier-border));
@@ -14099,16 +14373,20 @@ button.operon-pinned-unpin svg {
    Pinned Tasks Sidebar
    ======================================== */
 
-.operon-pinned-sidebar-view {
+.view-content.operon-pinned-sidebar-view,
+.operon-mini-compact-list {
 	--operon-pinned-sidebar-control-radius: 8px;
 	--operon-pinned-sidebar-control-border: color-mix(in srgb, var(--text-muted) 26%, var(--background-modifier-border));
 	--operon-pinned-sidebar-control-hover-border: color-mix(in srgb, var(--operon-card-color, var(--interactive-accent)) 38%, var(--background-modifier-border));
 	--operon-pinned-sidebar-control-focus-ring: color-mix(in srgb, var(--operon-card-color, var(--interactive-accent)) 12%, transparent);
 	--operon-pinned-sidebar-row-border: color-mix(in srgb, var(--background-modifier-border) 88%, transparent);
+}
+
+.view-content.operon-pinned-sidebar-view {
 	display: flex;
 	flex-direction: column;
 	height: 100%;
-	padding: 10px;
+	padding: 0 10px;
 	box-sizing: border-box;
 	overflow: hidden;
 }
@@ -14119,7 +14397,7 @@ button.operon-pinned-unpin svg {
 	gap: 8px;
 	min-height: 0;
 	overflow-y: auto;
-	padding: 4px 2px 2px 2px;
+	padding: 5px 2px;
 }
 
 .operon-pinned-sidebar-row {
@@ -14135,7 +14413,7 @@ button.operon-pinned-unpin svg {
 	background-color: var(--operon-pinned-sidebar-row-bg, var(--background-primary));
 	box-sizing: border-box;
 	cursor: default;
-	transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+	transition: none;
 	position: relative;
 }
 
@@ -14157,7 +14435,7 @@ button.operon-pinned-sidebar-status {
 	background-color: transparent;
 	box-shadow: none;
 	box-sizing: border-box;
-	transition: border-color 0.12s ease, background 0.12s ease, box-shadow 0.12s ease, color 0.12s ease;
+	transition: none;
 }
 
 button.operon-pinned-sidebar-status:hover,
@@ -14186,7 +14464,7 @@ button.operon-pinned-sidebar-status svg {
 	line-height: 1.35;
 	cursor: pointer;
 	color: var(--text-muted);
-	transition: color 0.12s ease;
+	transition: none;
 }
 
 .operon-pinned-sidebar-row:hover .operon-pinned-sidebar-desc,
@@ -14235,7 +14513,7 @@ button.operon-pinned-sidebar-action {
 	cursor: pointer;
 	box-sizing: border-box;
 	filter: none;
-	transition: border-color 0.12s ease, background 0.12s ease, box-shadow 0.12s ease, color 0.12s ease;
+	transition: none;
 }
 
 button.operon-pinned-sidebar-action:hover,
@@ -14269,7 +14547,7 @@ button.operon-pinned-sidebar-action svg {
 
 .operon-pinned-sidebar-empty {
 	color: var(--text-muted);
-	padding: 8px;
+	padding: 5px 8px;
 	font-size: 12px;
 }
 
@@ -14281,10 +14559,10 @@ button.operon-pinned-sidebar-action svg {
 		z-index: 1;
 		opacity: 0;
 		pointer-events: none;
-		transform: translate(4px, -50%);
+		transform: translate(0, -50%);
 		border-radius: var(--operon-pinned-sidebar-control-radius);
 		background-color: var(--background-primary);
-		transition: opacity 120ms ease, transform 120ms ease, background-color 120ms ease;
+		transition: none;
 	}
 
 	body:not(.is-mobile) .operon-pinned-sidebar-row:is(:hover, :focus-within) > .operon-pinned-sidebar-actions,
@@ -14296,10 +14574,6 @@ button.operon-pinned-sidebar-action svg {
 }
 
 @media (max-width: 720px), (hover: none), (pointer: coarse) {
-	.operon-pinned-sidebar-view {
-		padding: 10px;
-	}
-
 	.operon-pinned-sidebar-list {
 		gap: 8px;
 	}
@@ -15142,6 +15416,10 @@ body:not(.is-mobile) .mod-root .workspace-leaf-content[data-type="operon-filter-
 	overflow: hidden;
 }
 
+.operon-filter-set-modal-shell > .operon-filter-field-picker-panel {
+	min-width: 0;
+}
+
 .operon-filter-name-input {
 	width: 100%;
 	max-width: none;
@@ -15838,6 +16116,88 @@ button.operon-field-picker-trigger,
 	margin-left: auto;
 }
 
+.operon-automation-rule-editor .operon-filter-name-row .operon-filter-form-control {
+	grid-column: 2 / -1;
+}
+
+.operon-automation-actions {
+	display: grid;
+	gap: 6px;
+}
+
+.operon-condition-row.operon-automation-action-row {
+	display: grid;
+	grid-template-columns: auto minmax(0, 2fr) minmax(0, 3fr) auto;
+}
+
+body .operon-move-folders.operon-searchable-option-picker-panel button.operon-searchable-option-picker-item {
+	flex-shrink: 0;
+	height: auto;
+	white-space: normal;
+	overflow-wrap: anywhere;
+}
+
+.operon-automation-action-row > button.operon-automation-operation[hidden] {
+	display: none;
+}
+
+.operon-automation-operation[hidden] + .operon-field-picker-trigger {
+	grid-column: span 2;
+}
+
+.operon-automation-action-row > button.operon-automation-operation.is-icon {
+	border: 1px solid var(--background-modifier-border);
+	background: transparent;
+	box-shadow: none;
+}
+
+.operon-automation-action-row > button.operon-automation-operation.is-icon:is(:hover, :focus-visible) {
+	border-color: var(--interactive-accent);
+	background: transparent;
+}
+
+.operon-automation-action-row > .operon-field-picker-trigger,
+.operon-automation-value,
+.operon-automation-value > :is(button, input, select) {
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.operon-automation-value {
+	position: relative;
+}
+
+.operon-automation-value > select {
+	--operon-filter-modal-control-chevron: none;
+	min-height: var(--input-height);
+	padding-inline-start: 10px;
+}
+
+.operon-automation-value > .operon-field-picker-trigger-icon {
+	position: absolute;
+	inset-block: 0;
+	inset-inline-end: 8px;
+	pointer-events: none;
+}
+
+.operon-automation-count,
+.operon-automation-diagnostic {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.operon-automation-diagnostic:not(:empty) {
+	padding: 4px 8px;
+}
+
+@media (max-width: 600px) {
+	.operon-automation-rule-editor .operon-filter-name-row .operon-filter-form-control {
+		grid-column: 1 / -1;
+	}
+}
+
 .operon-filter-footer-button {
 	min-height: 34px;
 	padding: 6px 16px;
@@ -16075,6 +16435,29 @@ body :is(
 	opacity: 0.48;
 }
 
+.operon-automation-draft-run {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.operon-automation-draft-run svg {
+	display: block;
+	width: 14px;
+	height: 14px;
+}
+
+.operon-automation-rule-editor .operon-filter-footer-primary-actions > select {
+	width: auto;
+}
+
+/* Pointer focus can stay on a native select after its menu closes. */
+body .modal.operon-filter-set-modal-shell .operon-automation-rule-editor .operon-filter-footer-primary-actions > :is(button, select):focus:not(:focus-visible) {
+	background-color: transparent;
+	border-color: var(--operon-filter-modal-control-border);
+	box-shadow: none;
+}
+
 @media (max-width: 720px) {
 	.operon-filter-form-row {
 		grid-template-columns: 1fr;
@@ -16142,6 +16525,11 @@ body :is(
 /* ============================================================
    Embedded Filter View (code block processor)
    ============================================================ */
+
+/* The filter owns its border; suppress Live Preview's extra code-block hover ring. */
+.markdown-source-view.mod-cm6 .cm-embed-block.cm-lang-operon {
+	--embed-block-shadow-hover: none;
+}
 
 .operon-embed {
 	border: 1px solid var(--background-modifier-border);
@@ -16633,9 +17021,8 @@ body :is(
 
 /* --- FlowTime focused sidebar view --- */
 
-.operon-flow-time-view {
+.view-content.operon-flow-time-view {
 	--operon-flow-time-accent: var(--interactive-accent);
-	--operon-flow-time-major-color: color-mix(in srgb, var(--text-muted) 62%, transparent);
 	--operon-flow-time-control-radius: 8px;
 	--operon-flow-time-control-border: color-mix(in srgb, var(--text-muted) 28%, var(--background-modifier-border));
 	--operon-flow-time-control-hover-border: color-mix(in srgb, var(--operon-flow-time-accent) 34%, var(--background-modifier-border));
@@ -16647,7 +17034,7 @@ body :is(
 	display: flex;
 	flex-direction: column;
 	gap: 6px;
-	padding: 12px 6px 18px;
+	padding: 5px 6px;
 	min-height: 100%;
 	background: var(--background-primary);
 }
@@ -16672,7 +17059,6 @@ body :is(
 	grid-template-columns: minmax(0, 1fr) minmax(40px, max-content) minmax(0, 1fr);
 	align-items: center;
 	gap: 6px;
-	padding-top: 6px;
 }
 
 .operon-flow-time-mode-button {
@@ -16803,11 +17189,11 @@ body :is(
 	cursor: default;
 }
 
-.operon-flow-time-view.is-flowtime .operon-flow-time-dial {
+.operon-flow-time-dial.is-editable {
 	cursor: grab;
 }
 
-.operon-flow-time-view.is-flowtime .operon-flow-time-dial:active {
+.operon-flow-time-dial.is-editable:active {
 	cursor: grabbing;
 }
 
@@ -16821,7 +17207,7 @@ body :is(
 }
 
 .operon-flow-time-ticks .is-major {
-	stroke: var(--operon-flow-time-major-color);
+	stroke: var(--operon-flow-time-major-color, color-mix(in srgb, var(--text-muted) 62%, transparent));
 	stroke-width: 3.5;
 }
 
@@ -16830,7 +17216,7 @@ body :is(
 	filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.08));
 }
 
-.operon-flow-time-view.is-flowtime .operon-flow-time-face {
+.operon-flow-time-dial.is-flowtime .operon-flow-time-face {
 	fill: color-mix(in srgb, var(--operon-flow-time-accent) 18%, var(--background-secondary));
 }
 
@@ -16839,7 +17225,7 @@ body :is(
 	opacity: 0.78;
 }
 
-.operon-flow-time-view.is-flowtime .operon-flow-time-wedge {
+.operon-flow-time-dial.is-flowtime .operon-flow-time-wedge {
 	fill: color-mix(in srgb, var(--operon-flow-time-accent) 68%, transparent);
 }
 
@@ -16849,7 +17235,7 @@ body :is(
 	stroke: color-mix(in srgb, var(--operon-flow-time-accent) 86%, black 6%);
 }
 
-.operon-flow-time-view.is-flowtime .operon-flow-time-dial.is-overtime .operon-flow-time-wedge {
+.operon-flow-time-dial.is-flowtime.is-overtime .operon-flow-time-wedge {
 	fill: color-mix(in srgb, var(--text-muted) 46%, transparent);
 }
 
@@ -16860,11 +17246,7 @@ body :is(
 	filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.16));
 }
 
-.operon-flow-time-view.is-flowtime .operon-flow-time-hand {
-	stroke: color-mix(in srgb, var(--operon-flow-time-accent) 86%, black 6%);
-}
-
-.operon-flow-time-view.is-flowtime .operon-flow-time-dial.is-overtime .operon-flow-time-hand {
+.operon-flow-time-dial.is-flowtime.is-overtime .operon-flow-time-hand {
 	stroke: color-mix(in srgb, var(--text-muted) 78%, transparent);
 }
 
@@ -16899,7 +17281,7 @@ body :is(
 	border-radius: 0;
 	appearance: none;
 	background: transparent;
-	color: var(--operon-flow-time-major-color);
+	color: var(--operon-flow-time-major-color, color-mix(in srgb, var(--text-muted) 62%, transparent));
 	font-size: 44px;
 	line-height: 1;
 	font-weight: 500;
@@ -18515,6 +18897,7 @@ body .operon-calendar-month-picker button.operon-calendar-toolbar-button[aria-pr
 	width: 100%;
 }
 
+.operon-mini-calendar-view .operon-calendar-toolbar-button,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-toolbar-button {
 	border-color: color-mix(in srgb, var(--background-modifier-border) 82%, transparent);
 	background: transparent;
@@ -18522,7 +18905,9 @@ body .operon-calendar-month-picker button.operon-calendar-toolbar-button[aria-pr
 	box-shadow: none;
 }
 
+.operon-mini-calendar-view .operon-calendar-toolbar-button:hover,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-toolbar-button:hover,
+.operon-mini-calendar-view .operon-calendar-toolbar-button:focus-visible,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-toolbar-button:focus-visible {
 	border-color: color-mix(in srgb, var(--interactive-accent) 78%, var(--background-modifier-border));
 	background: color-mix(in srgb, var(--interactive-accent) 9%, transparent);
@@ -18573,6 +18958,8 @@ body .operon-calendar-month-picker button.operon-calendar-toolbar-button[aria-pr
 	color: color-mix(in srgb, var(--text-muted) 72%, var(--interactive-accent));
 }
 
+.operon-mini-calendar-view .operon-calendar-sidebar-month-day,
+.operon-mini-calendar-view button.operon-calendar-sidebar-month-weeknum,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day {
 	height: 28px;
 	border-radius: 8px;
@@ -18583,25 +18970,60 @@ body .operon-calendar-month-picker button.operon-calendar-toolbar-button[aria-pr
 	cursor: pointer;
 }
 
-.operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day.is-weekend {
-	background: color-mix(in srgb, var(--interactive-accent) 6%, transparent);
-	color: color-mix(in srgb, var(--text-normal) 82%, var(--interactive-accent));
+/* Keep idle cell borders transparent for consistent sizing across interaction states. */
+.operon-mini-calendar-view:is(.is-compact, .is-continuous, .is-month-layout) .operon-calendar-sidebar-month-grid > :where(button) {
+	box-shadow: none;
+	border-color: transparent;
 }
 
+.operon-mini-calendar-view .operon-calendar-sidebar-month-day.is-weekend,
+.operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day.is-weekend {
+	--operon-calendar-weekend-day-color: color-mix(in srgb, var(--text-normal) 82%, var(--interactive-accent));
+	background: color-mix(in srgb, var(--interactive-accent) 6%, transparent);
+	color: var(--operon-calendar-weekend-day-color);
+}
+
+.operon-mini-calendar-view:not(.is-compact, .is-hovering-calendar-cell) .operon-calendar-sidebar-month-day.is-today,
+.operon-mini-calendar-view:where(:not(.is-compact)) button.operon-calendar-sidebar-month-weeknum:where(:enabled):is(:hover, .is-pointer-preview),
+.operon-mini-calendar-view:where(:not(.is-compact)) .operon-calendar-sidebar-month-day:where(:enabled):is(:hover, .is-pointer-preview),
+.operon-mini-calendar-view.is-compact .operon-mini-compact-week > button.is-anchor,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day:hover,
+.operon-mini-calendar-view:not(.is-compact, .is-hovering-calendar-cell) button.operon-calendar-sidebar-month-weeknum:focus-visible,
+.operon-mini-calendar-view:not(.is-compact, .is-hovering-calendar-cell) .operon-calendar-sidebar-month-day:focus-visible,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day:focus-visible {
 	border-color: var(--interactive-accent);
 	background: color-mix(in srgb, var(--interactive-accent) 9%, transparent);
 	outline: none;
 }
 
+.operon-mini-calendar-view .operon-calendar-sidebar-month-day.is-outside-month,
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day.is-outside-month {
 	color: var(--text-faint);
+}
+
+.operon-mini-calendar-view.is-continuous .operon-mini-calendar-week:not(.is-highlighted-week) :where(.operon-calendar-sidebar-month-day) {
+	color: color-mix(in srgb, var(--text-faint) 75%, var(--operon-calendar-weekend-day-color, var(--text-normal)));
+}
+
+.operon-mini-calendar-view:not(.is-compact, .is-hovering-calendar-cell) .operon-calendar-sidebar-month-day.is-today,
+.operon-mini-calendar-view:where(:not(.is-compact)) .operon-calendar-sidebar-month-day.is-today:is(:hover, .is-pointer-preview),
+.operon-mini-calendar-view.is-compact .operon-calendar-sidebar-month-day.is-today.is-anchor {
+	color: var(--text-accent);
+}
+
+.operon-mini-calendar-view:is(.is-hovering-calendar-cell, .is-compact) :is(.operon-calendar-sidebar-month-day, button.operon-calendar-sidebar-month-weeknum):focus-visible,
+.operon-mini-calendar-view .operon-calendar-sidebar-month-day.is-today:focus-visible {
+	outline: 1px solid var(--interactive-accent);
+	outline-offset: -3px;
 }
 
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day.is-today {
 	color: var(--text-accent);
 	border-color: color-mix(in srgb, var(--interactive-accent) 40%, var(--background-modifier-border));
+}
+
+.operon-mini-calendar-view:where(:not(.is-continuous)) :is(.operon-calendar-sidebar-month-day, .operon-calendar-sidebar-month-weeknum).is-anchor {
+	font-weight: 700;
 }
 
 .operon-calendar-root.is-sidebar-mode .operon-calendar-sidebar .operon-calendar-sidebar-month-day.is-anchor {
@@ -24529,20 +24951,43 @@ button.operon-kanban-toolbar-settings-button {
 	position: relative;
 }
 
+.operon-kanban-pool-controls {
+ position: absolute;
+ top: 50%;
+ right: 0;
+ transform: translateY(-50%);
+ z-index: 10;
+ display: flex;
+ flex-direction: column;
+ gap: 8px;
+}
+
 .operon-kanban-cell-height-controls {
 	position: absolute;
 	bottom: 83px;
-	right: 15px;
+	right: 0;
 	z-index: 10;
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
 }
 
+.operon-kanban-board.has-separated-pool-size-controls .operon-kanban-cell-height-controls {
+ top: 50%;
+ bottom: auto;
+ transform: translateY(-50%);
+ gap: var(--operon-kanban-pool-clearance);
+ pointer-events: none;
+}
+
+.operon-kanban-board.has-separated-pool-size-controls .operon-kanban-cell-height-button {
+ pointer-events: auto;
+}
+
 .operon-kanban-cell-width-controls {
 	position: absolute;
 	bottom: 23px;
-	right: 68px;
+	right: 53px;
 	z-index: 10;
 	display: flex;
 	gap: 8px;
@@ -25265,6 +25710,10 @@ button.operon-kanban-lane-count-button:focus-visible {
 	pointer-events: none;
 }
 
+.operon-kanban-cell.is-add-hotspot-active .operon-kanban-collapsed-cell-summary {
+	visibility: hidden;
+}
+
 .operon-kanban-collapsed-cell-summary {
 	display: inline-flex;
 	align-items: center;
@@ -25490,6 +25939,7 @@ button.operon-kanban-card-note-preview:focus-visible {
 .operon-kanban-card-note-preview-text {
 	display: -webkit-box;
 	min-width: 0;
+	tab-size: 4;
 	margin-top: 4px;
 	overflow: hidden;
 	color: var(--text-muted);
@@ -25502,6 +25952,13 @@ button.operon-kanban-card-note-preview:focus-visible {
 	word-break: break-word;
 	-webkit-box-orient: vertical;
 	-webkit-line-clamp: 2;
+}
+
+.operon-kanban-note-checkbox svg {
+	width: 1em;
+	height: 1em;
+	margin-inline-end: 0.3em;
+	vertical-align: -0.15em;
 }
 
 button.operon-kanban-card-note-preview:hover .operon-kanban-card-note-preview-icon,
@@ -26296,6 +26753,18 @@ button.operon-kanban-descendant-toggle:focus-visible {
 	background-color: var(--background-primary-alt);
 }
 
+.operon-automation-rules-settings-list .operon-settings-list-card-main {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	flex: 1 1 12rem;
+}
+
+/* Keep a rule row neutral when the editor restores focus to its action. */
+.operon-automation-rules-settings-list .operon-filter-set-list > .operon-settings-list-card:focus-within:not(:hover) {
+	border-color: var(--background-modifier-border);
+	background-color: var(--background-primary);
+}
+
 .operon-settings-native-page-root:where(.operon-settings-scope, .operon-settings-scope *) .operon-settings-card-list-section > :is(
 	.operon-filter-set-list,
 	.operon-calendar-preset-list,
@@ -26329,11 +26798,11 @@ button.operon-kanban-descendant-toggle:focus-visible {
 	border-top: var(--setting-items-divider-width) solid var(--setting-items-divider-color);
 }
 
-.operon-settings-native-page-root:where(.operon-settings-scope, .operon-settings-scope *) > .operon-settings-card-list-section:is(.operon-calendar-presets-settings-list, .operon-calendar-external-settings-list, .operon-kanban-presets-settings-list, .operon-saved-filters-settings-list, .operon-filter-template-settings-list, .operon-table-presets-settings-list) > :is(.operon-settings-muted-block, .operon-calendar-preset-list, .operon-external-calendar-list, .operon-kanban-preset-list, .operon-table-preset-list, .operon-filter-set-list, .operon-settings-add-row) {
+.operon-settings-native-page-root:where(.operon-settings-scope, .operon-settings-scope *) > .operon-settings-card-list-section:is(.operon-automation-rules-settings-list, .operon-calendar-presets-settings-list, .operon-calendar-external-settings-list, .operon-kanban-presets-settings-list, .operon-saved-filters-settings-list, .operon-filter-template-settings-list, .operon-table-presets-settings-list) > :is(.operon-settings-muted-block, .operon-calendar-preset-list, .operon-external-calendar-list, .operon-kanban-preset-list, .operon-table-preset-list, .operon-filter-set-list, .operon-settings-add-row) {
 	padding-inline: var(--setting-items-padding-x);
 }
 
-.operon-settings-native-page-root:where(.operon-settings-scope, .operon-settings-scope *) > .operon-settings-card-list-section:is(.operon-calendar-presets-settings-list, .operon-calendar-external-settings-list, .operon-kanban-presets-settings-list, .operon-saved-filters-settings-list, .operon-filter-template-settings-list, .operon-table-presets-settings-list) > .operon-settings-muted-block {
+.operon-settings-native-page-root:where(.operon-settings-scope, .operon-settings-scope *) > .operon-settings-card-list-section:is(.operon-automation-rules-settings-list, .operon-calendar-presets-settings-list, .operon-calendar-external-settings-list, .operon-kanban-presets-settings-list, .operon-saved-filters-settings-list, .operon-filter-template-settings-list, .operon-table-presets-settings-list) > .operon-settings-muted-block {
 	font-size: var(--font-ui-smaller);
 	line-height: var(--line-height-tight);
 }
@@ -28651,6 +29120,10 @@ body .modal.operon-kanban-preset-quick-settings-modal .operon-kanban-sort-mode-s
 .operon-file-task-daily-notes-setting,
 .operon-file-task-migration-setting:where(.operon-settings-scope, .operon-settings-scope *) {
 	margin-top: 18px;
+}
+
+.operon-file-task-display-settings:where(.operon-settings-scope, .operon-settings-scope *) > .setting-item:not(:first-child) {
+	border-top: var(--setting-items-divider-width) solid var(--setting-items-divider-color);
 }
 
 .operon-file-task-migration-desc:where(.operon-settings-scope, .operon-settings-scope *) {
@@ -34797,6 +35270,12 @@ body .operon-canvas-task-pool .operon-canvas-task-pool-meta button:hover { color
 
 .operon-canvas-task-pool .operon-canvas-task-pool-title { cursor: grab; }
 
+/* Keep keyboard/focus scrolling inside the task list on touch-capable devices.
+   Unlike hidden, clip does not create a second scroll container around controls. */
+@media (any-pointer: coarse) {
+ .operon-canvas-task-pool:not(.operon-canvas-task-pool-needs-focus-scroll) { overflow: clip; }
+}
+
 /* Larger touch targets without changing desktop Canvas density. */
 @media (pointer: coarse) {
  body .operon-canvas-task-pool button,
@@ -34897,6 +35376,12 @@ body .operon-canvas-task-pool .operon-canvas-task-pool-meta button:hover { color
 .operon-lightbox-tabs.workspace-tabs { width: 100%; height: 100%; min-width: 0; }
 .operon-lightbox-tabs > .workspace-tab-header-container { display: none; }
 .operon-lightbox-tabs > .workspace-tab-container { width: 100%; height: 100%; }
+
+/* Keep file titles visible without hover fades in Table and Base lightboxes. */
+.operon-lightbox-tabs > .workspace-tab-container > .workspace-leaf > .workspace-leaf-content:is([data-type="bases"], [data-type="operon-table-view"], [data-type="operon-table-file-view"]) > .view-header > .view-header-title-container {
+ opacity: 1;
+ transition: none;
+}
 
 /* Keep file-view framing explicit inside the isolated lightbox, not theme-dependent. */
 .operon-lightbox-tabs > .workspace-tab-container > .workspace-leaf > .workspace-leaf-content:is([data-type="bases"], [data-type="operon-table-view"], [data-type="operon-table-file-view"]) > .view-content {
@@ -35255,6 +35740,11 @@ body .operon-state-icon-setting:where(.operon-settings-scope, .operon-settings-s
 }
 
 /* Workspace Tweaks Settings retain native rows and compact folder actions. */
+.operon-status-dock-sections-settings:where(.operon-settings-scope) > .operon-status-dock-sections-description {
+	margin: 0 0 var(--size-4-3);
+	padding-inline: var(--size-4-4);
+}
+
 .operon-workspace-tweaks-settings-group:where(.operon-settings-scope) .setting-items > .setting-item > .setting-item-control {
 	align-self: center;
 }
@@ -36680,31 +37170,96 @@ body .operon-task-editor:not(.operon-task-editor-mobile) button.operon-editor-tr
  display: none;
 }
 
-.operon-task-editor-sections-settings .operon-task-editor-section-setting .setting-item-info input {
- width: 16ch;
- max-width: 100%;
+.setting-group.operon-task-editor-sections-group > .setting-items,
+.operon-task-editor-sections-settings.operon-native-settings-section-card {
+ background-color: transparent;
 }
 
+.operon-task-editor-sections-settings .operon-editor-section-card {
+ background-color: var(--setting-items-background);
+ padding-block: 8px;
+}
+
+.operon-task-editor-sections-settings .operon-editor-section-card > .setting-item.operon-editor-section-settings-header {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 8px;
+ border: 0;
+ margin: 0;
+ padding: 10px 0;
+}
+
+.operon-editor-section-settings-header .setting-item-info {
+ min-width: 0;
+ flex: 1 1 150px;
+ margin-inline-end: 0;
+}
+
+.operon-editor-section-settings-header .setting-item-info input {
+ width: 100%;
+ min-width: 0;
+}
+
+.operon-editor-section-item + .operon-editor-section-item {
+ margin-block-start: 6px;
+}
+
+.operon-task-editor-sections-settings .operon-editor-section-item-actions {
+ flex: 0 0 auto;
+ max-width: 100%;
+ margin: 0 0 0 auto;
+ justify-content: flex-end;
+}
+
+.operon-task-editor-sections-settings .operon-editor-section-card .operon-settings-list-card-action {
+ background: var(--background-secondary);
+ border-color: var(--background-modifier-border);
+ color: var(--text-normal);
+ box-shadow: none;
+}
+
+.operon-task-editor-sections-settings .operon-editor-section-card .operon-settings-list-card-action:not(.operon-editor-section-add-property) {
+ inline-size: 28px;
+ padding: 0;
+}
+
+.operon-task-editor-sections-settings .operon-editor-section-card .operon-settings-list-card-action:hover:not(:disabled),
+.operon-task-editor-sections-settings .operon-editor-section-card .operon-settings-list-card-action:focus-visible {
+ background: var(--background-modifier-hover);
+ border-color: var(--background-modifier-border-hover);
+}
+
+.operon-task-editor-sections-settings .operon-editor-section-card .operon-settings-list-card-action:focus-visible {
+ outline: 2px solid var(--interactive-accent);
+ outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+ .operon-task-editor-sections-settings .operon-editor-section-card .operon-settings-list-card-action {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+ }
+}
+
+.operon-property-icon-optional:empty {
+ display: none;
+}
+
+.operon-editor-section-item.is-automatic {
+ color: var(--text-muted);
+}
+
+.operon-editor-section-add-property {
+ margin-block-start: 6px;
+}
 
 .operon-task-editor:not(.operon-task-editor-mobile) .operon-task-editor-section-host.is-section-disabled {
  display: none;
 }
 
-.operon-task-editor-sections-settings .operon-task-editor-section-setting .is-section-move-disabled {
- opacity: 0.35;
- pointer-events: none;
-}
-
-/* Automatic native properties stay protected; explain the missing type assignment. */
-body .operon-task-editor:not(.operon-task-editor-mobile) .is-automatic-property .operon-editor-desktop-property-icon,
-body .operon-task-editor:not(.operon-task-editor-mobile) button.operon-task-editor-workflow-action-button.is-automatic-property,
 body .operon-table-root .operon-table-header-icon.is-automatic-property {
  color: var(--text-error);
  opacity: 1;
-}
-body .operon-task-editor:not(.operon-task-editor-mobile) .is-automatic-property .operon-editor-desktop-property-name,
-body .operon-task-editor:not(.operon-task-editor-mobile) .is-automatic-property .operon-inline-compact-chip-label {
- color: var(--text-muted);
 }
 
 body .operon-task-editor:not(.operon-task-editor-mobile) button.operon-editor-desktop-property-label[aria-disabled="true"] {
@@ -36713,13 +37268,23 @@ body .operon-task-editor:not(.operon-task-editor-mobile) button.operon-editor-de
 
 /* Prepared Creator path: preserve theme semantics and compact action wrapping. */
 .operon-task-creator-tool.is-property-warning .operon-task-creator-tool-icon { color: var(--text-error); }
+.operon-task-creator-checkbox-value-icon {
+	position: absolute;
+	inset-block-start: 2px;
+	inset-inline-end: 2px;
+	color: var(--text-muted);
+	pointer-events: none;
+}
+.operon-task-creator-checkbox-value-icon .svg-icon {
+	width: 10px;
+	height: 10px;
+}
 .operon-task-creator-template-control { display: flex; flex-direction: column; min-width: 0; max-width: 100%; }
 .operon-task-creator-template-error { color: var(--text-error); font-size: var(--font-ui-small); max-width: 28ch; overflow-wrap: anywhere; }
 .operon-task-creator-template-error.is-hidden { display: none; }
 
 /* Creator focus mode: preserve hit targets and wrapping so picker anchors never move. */
 body:not(.is-mobile) .operon-task-creator-tool {
-	position: relative;
 	transition: border-color 0.09s ease, background 0.09s ease, box-shadow 0.09s ease, color 0.09s ease;
 }
 /* Icons, quiet lines and the button border share the same transition clock. */
@@ -37084,9 +37649,27 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
  max-height: 100%;
  overflow: hidden;
 }
+.operon-task-workspace > .operon-floating-panel {
+ box-sizing: border-box;
+}
 .operon-native-task-panel .operon-task-editor-main-panel {
  min-height: 0;
  overflow-y: auto;
+}
+.operon-property-editor .operon-property-editor-message {
+ color: var(--text-error);
+}
+.operon-property-editor :is(.operon-editor-desktop-property-group, .operon-editor-text-field-group, .operon-property-editor-message)[hidden] {
+ display: none;
+}
+.operon-property-editor.operon-task-editor-mobile .operon-editor-desktop-property-row {
+ display: flex;
+ flex-direction: column;
+ gap: 4px;
+ margin-block: 8px;
+}
+.operon-property-editor.operon-task-editor-mobile .operon-editor-desktop-property-row.has-compact-picker > .operon-editor-desktop-property-label {
+ display: none;
 }
 .operon-task-workspace > .is-markdown {
  position: absolute;
@@ -37135,17 +37718,43 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
 	display: flex; align-items: flex-end; justify-content: center;
 	padding: 0 12px; pointer-events: none; box-sizing: border-box; max-width: 100%;
 }
-.operon-status-dock-slot[hidden], .operon-status-dock [hidden] { display: none; }
+.operon-status-dock-slot[hidden], .operon-status-dock [hidden], .operon-status-dock-dial[hidden] { display: none; }
+.operon-status-dock-dial {
+	position: fixed;
+	aspect-ratio: 1;
+	pointer-events: none;
+}
+.operon-status-dock-dial::before {
+	--operon-dial-backdrop-color: color-mix(in srgb, var(--background-primary) 90%, black);
+	content: "";
+	position: absolute;
+	/* Extend the fade through the gap between the dial and the dock. */
+	inset: -8px;
+	pointer-events: none;
+	background: radial-gradient(circle closest-side,
+		var(--operon-dial-backdrop-color) 48%,
+		color-mix(in srgb, var(--operon-dial-backdrop-color) 86.4%, transparent) 77%,
+		transparent);
+}
+.theme-dark .operon-status-dock-dial::before {
+	--operon-dial-backdrop-color: color-mix(in srgb, var(--background-primary) 55%, black);
+}
+.operon-status-dock-dial .operon-flow-time-dial { position: relative; display: block; width: 100%; max-width: none; }
+.operon-status-dock-dial .operon-flow-time-dial.is-editable { pointer-events: auto; }
 .operon-status-dock {
 	--operon-status-dock-card-width: calc(40ch + 67px);
+	--operon-status-dock-inline-gap: 5px;
+	--operon-status-dock-action-width: 28px;
 	position: relative;
-	display: flex; align-items: center; gap: 5px; max-width: 100%; width: max-content;
-	min-height: 44px; height: 44px; padding: 7px 9px;
+	display: flex; flex-wrap: wrap; align-items: center; gap: 6px var(--operon-status-dock-inline-gap); max-width: 100%; width: max-content;
+	min-height: 44px; padding: 7px 9px;
 	border: 1px solid var(--background-modifier-border); border-radius: 8px;
 	background: var(--background-secondary); color: var(--text-normal); box-shadow: var(--shadow-s);
 	font-size: var(--font-ui-small); font-weight: 500; line-height: 1.35;
 	pointer-events: auto; box-sizing: border-box;
 }
+/* Empty optional sections leave no toolbar shell; transient session feedback remains independent. */
+.operon-status-dock.is-empty:not(.has-session-feedback) { display: none; }
 .operon-status-dock button {
 	border: 0; border-radius: 6px; box-shadow: none; background: transparent; color: inherit;
 	font: inherit; height: 28px; min-height: 28px; padding: 2px;
@@ -37153,13 +37762,18 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
 }
 .operon-status-dock button:hover:not(:disabled) { background: transparent; box-shadow: inset 0 0 0 1px var(--background-modifier-border-hover, var(--background-modifier-border)); }
 .operon-status-dock button:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: 2px; }
-.operon-status-dock button:disabled { opacity: .45; }
-.operon-status-dock-task-area { display: flex; align-items: center; gap: 5px; min-width: 0; flex: 0 1 auto; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; padding: 2px; margin-block: -2px; }
+.operon-status-dock button:disabled { opacity: .45; cursor: default; }
+.operon-status-dock.is-timer-pending button:disabled { opacity: 1; transition: none; }
+.operon-status-dock button:not(:disabled):not(.operon-status-dock-grip) { cursor: pointer; }
+/* Fit task sections to their content and wrap whole sections when space runs out. */
+.operon-status-dock > :is(.operon-status-dock-task-area, .operon-status-dock-tracker):not([hidden]) {
+	display: flex; align-items: center; flex: 0 1 auto; min-width: 0;
+	max-width: calc(100% - var(--operon-status-dock-inline-gap) - 1px); box-sizing: border-box;
+}
+.operon-status-dock-task-area { gap: 5px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; padding: 2px; margin-block: -2px; }
 .operon-status-dock-task-area:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; border-radius: 6px; }
 .operon-status-dock-current-items, .operon-status-dock-current-item { display: flex; align-items: center; gap: 5px; flex: 0 0 auto; }
-.operon-status-dock .operon-status-dock-task-area .operon-status-dock-reading { flex: 0 0 auto; }
-.operon-status-dock.has-calendar-tasks .operon-status-dock-tracker { max-width: calc(100% - 115px); flex-shrink: 0; }
-.operon-status-dock-tracker { display: flex; align-items: center; gap: 3px; min-width: 0; flex: 1 1 auto; }
+.operon-status-dock-tracker { gap: 3px; }
 .operon-status-dock .operon-status-dock-reading { display: inline-flex; height: 28px; padding: 2px; gap: 5px; border-radius: 6px; align-items: center; justify-content: flex-start; text-align: left; min-width: 0; flex: 1 1 auto; }
 .operon-status-dock .operon-status-dock-reading[hidden] { display: none; }
 .operon-status-dock-name[role="button"] { cursor: pointer; }
@@ -37173,16 +37787,34 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
 .operon-status-dock-next > .operon-status-dock-leading-icon { color: var(--interactive-accent); }
 .operon-status-dock-copy { display: flex; align-items: center; gap: 7px; min-width: 0; }
 .operon-status-dock-time { display: block; flex: 0 0 auto; text-align: left; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.operon-status-dock button.operon-status-dock-mode { padding-inline: 4px; }
+/* Let the current duration format reserve its own space in the dock font. */
+.operon-status-dock button.operon-status-dock-mode[data-duration-width] {
+	display: grid;
+	justify-content: stretch;
+	justify-items: center;
+}
+.operon-status-dock-mode[data-duration-width]::before,
+.operon-status-dock-mode-text { grid-area: 1 / 1; }
+.operon-status-dock-mode[data-duration-width]::before {
+	content: attr(data-duration-width);
+	visibility: hidden;
+}
+.operon-status-dock-mode-seconds:not([hidden]) {
+	display: inline-block;
+	inline-size: 3ch;
+	text-align: center;
+}
+.operon-status-dock button.operon-status-dock-mode.is-flowtime { color: var(--interactive-accent); }
 .operon-status-dock-name {
-	display: block; max-width: calc(24ch + 12px); min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+	display: block; max-width: calc(35ch + 12px); min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 	height: 28px; line-height: 28px; padding-inline: 6px; border-radius: 6px; box-sizing: border-box;
 	color: var(--text-muted);
 }
 .operon-status-dock-name .operon-compact-task-markdown { white-space: nowrap; }
 .operon-status-dock-timer-controls { display: flex; align-items: center; flex: 0 0 auto; }
-.operon-status-dock-selection-divider { order: -1; margin-inline: 6px; }
-.operon-status-dock.is-break .operon-status-dock-selection-divider { order: 0; }
-.operon-status-dock .operon-status-dock-action { flex: 0 0 28px; min-width: 28px; }
+.operon-status-dock .operon-status-dock-action { flex: 0 0 var(--operon-status-dock-action-width); min-width: var(--operon-status-dock-action-width); }
+.operon-status-dock .operon-status-dock-timer-controls > button { inline-size: var(--operon-status-dock-action-width); }
 .operon-status-dock .operon-status-dock-timer-action.is-running { color: var(--text-error); }
 .operon-status-dock .operon-status-dock-grip { cursor: grab; touch-action: none; user-select: none; color: var(--text-faint); }
 .operon-status-dock.is-dragging .operon-status-dock-grip { cursor: grabbing; }
@@ -37192,19 +37824,19 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
 .operon-status-dock .operon-status-dock-alert.is-resolved { color: var(--text-success); }
 .operon-status-dock-upcoming.is-current .operon-status-dock-time { color: var(--text-muted); }
 @media (max-width: 720px), (hover: none), (pointer: coarse) {
-	.operon-status-dock { min-height: 46px; height: 46px; padding: 8px 10px; font-size: 13px; }
+	.operon-status-dock { min-height: 46px; padding: 8px 10px; font-size: 13px; }
 }
 @media (max-width: 480px) {
 	.operon-status-dock-slot { padding-inline: 5px; }
-	.operon-status-dock { gap: 2px; padding-inline: 3px; }
+	.operon-status-dock { --operon-status-dock-inline-gap: 2px; --operon-status-dock-action-width: 22px; padding-inline: 3px; }
 	.operon-status-dock-copy { gap: 3px; }
 	.operon-status-dock-tracker { gap: 0; }
 	.operon-status-dock button { padding-inline: 0; gap: 2px; }
-	.operon-status-dock .operon-status-dock-action { flex-basis: 22px; min-width: 22px; }
 }
 
 /* Calendar Play replaces the leading glyph without covering the task name. */
 .operon-status-dock-calendar-task { position: relative; display: inline-flex; flex: 0 0 auto; }
+.operon-status-dock-task-area > .operon-status-dock-calendar-task { flex-shrink: 1; min-width: 0; }
 .operon-status-dock .operon-status-dock-task-play {
 	position: absolute; left: 0; top: 0; width: 28px; min-width: 28px; padding: 0;
 	opacity: 0; pointer-events: none; background: transparent; color: var(--interactive-accent);
@@ -37228,7 +37860,7 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
  display: inline-flex; align-items: center; gap: 7px; width: min(var(--operon-status-dock-card-width), calc(100vw - 24px - var(--operon-status-dock-card-gutter, 0px)));
  max-width: calc(100vw - 24px); min-height: 44px; padding: 7px 9px;
  border: 1px solid var(--background-modifier-border); border-radius: 8px;
- background: var(--background-secondary); color: var(--text-normal); box-shadow: var(--shadow-s);
+ background: var(--background-secondary); color: var(--text-normal); box-shadow: none;
  box-sizing: border-box; pointer-events: auto;
 }
 .operon-status-dock-session-card[hidden] { display: none; }
@@ -37330,3 +37962,348 @@ body .operon-task-editor.operon-task-editor-phone-desktop:not(.operon-task-edito
 .operon-status-dock-scope-card:is(:hover, :focus-within) > button.operon-status-dock-name { padding-right: 40px; }
 
 .operon-status-dock .operon-status-dock-scope-timer:is(:hover, :focus-visible):not(:disabled) { border-color: var(--background-modifier-border); }
+
+/* Only Kanban pool task bodies use the shared long-press gesture; controls keep taps. */
+.operon-kanban-pool-draggable,
+.operon-kanban-pool-draggable .operon-canvas-task-pool-title { touch-action: none; -webkit-touch-callout: none; }
+.operon-kanban-pool-draggable .operon-canvas-task-pool-meta,
+.operon-kanban-pool-draggable .operon-canvas-task-pool-status { touch-action: pan-y; }
+
+.operon-kanban-card.is-property-drop-target { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }
+
+.operon-mini-calendar-view {
+	padding: 12px;
+	min-width: 0;
+	min-height: 0;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	overflow: hidden;
+}
+
+.operon-mini-calendar-view .operon-calendar-sidebar-month-weekdays.has-week-numbers,
+.operon-mini-calendar-view .operon-calendar-sidebar-month-grid.has-week-numbers {
+	grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.operon-mini-calendar-view button.operon-calendar-sidebar-month-weeknum {
+	color: var(--text-faint);
+	font-size: calc(var(--font-ui-small) * 0.85);
+	text-decoration: none;
+}
+.operon-mini-calendar-view .operon-calendar-sidebar-month-weeknum-header {
+	font-size: 11px;
+	font-weight: 400;
+	color: var(--text-muted);
+}
+.operon-mini-calendar-view .operon-calendar-sidebar-month-day,
+.operon-mini-calendar-view button.operon-calendar-sidebar-month-weeknum {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Keep the selected full layout's header and footer geometry in compact mode. */
+.operon-mini-calendar-view:not(.is-month-layout) {
+	--operon-mini-calendar-edge-gap: 5px;
+	gap: var(--operon-mini-calendar-edge-gap);
+	padding-top: 0;
+}
+.view-content.operon-mini-calendar-view:not(.is-month-layout) {
+	padding-bottom: var(--operon-mini-calendar-edge-gap);
+}
+.operon-mini-calendar-view .operon-calendar-sidebar-month-nav,
+.operon-mini-calendar-view .operon-calendar-sidebar-month-weekdays { flex: none; }
+.operon-mini-calendar-view:not(.is-month-layout) > .operon-calendar-sidebar-month-nav {
+	padding-top: var(--operon-mini-calendar-edge-gap);
+	margin-bottom: 5px;
+}
+.operon-mini-calendar-view.is-month-layout { gap: 10px; }
+.operon-mini-calendar-view.is-month-layout:not(.is-compact) > .operon-calendar-sidebar-month-grid {
+	min-height: 0;
+	overflow-y: auto;
+}
+.operon-mini-calendar-view.is-month-layout > .operon-mini-task-footer { margin-top: auto; }
+.operon-mini-calendar-scroll {
+	flex: 1 1 0;
+	min-height: 0;
+	overflow-y: auto;
+	overflow-x: hidden;
+	overscroll-behavior-y: contain;
+	overflow-anchor: none;
+	touch-action: pan-y pinch-zoom;
+	scrollbar-width: none;
+}
+.operon-mini-calendar-scroll::-webkit-scrollbar { display: none; }
+.operon-mini-calendar-scroll-canvas { position: relative; }
+.operon-mini-calendar-view .operon-mini-calendar-week {
+	position: absolute;
+	width: 100%;
+	gap: 0 6px;
+	padding-bottom: 6px;
+	box-sizing: border-box;
+}
+.operon-mini-calendar-view .operon-mini-compact-week :is(.operon-calendar-sidebar-month-day, .operon-calendar-sidebar-month-weeknum),
+.operon-mini-calendar-view .operon-mini-calendar-week .operon-calendar-sidebar-month-day,
+.operon-mini-calendar-view .operon-mini-calendar-week .operon-calendar-sidebar-month-weeknum {
+	height: 36px;
+	min-height: 36px;
+	box-sizing: border-box;
+	line-height: 16px;
+}
+.operon-mini-day-number { display: block; }
+.operon-mini-calendar-view .is-displayed-day > .operon-mini-day-number { font-size: 115%; }
+.operon-mini-month-label {
+	display: block;
+	max-width: 100%;
+	overflow: hidden;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-accent);
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+.operon-mini-calendar-view .operon-calendar-date-button { min-width: 0; }
+.operon-mini-calendar-scroll:focus-visible { outline: 1px solid var(--interactive-accent); outline-offset: -1px; }
+body.is-mobile .operon-mini-calendar-view .operon-calendar-sidebar-month-day,
+body.is-mobile .operon-mini-calendar-view button.operon-calendar-sidebar-month-weeknum,
+body.is-mobile .operon-mini-calendar-view .operon-calendar-toolbar-button { height: 44px; min-height: 44px; }
+@media (any-pointer: coarse) {
+	.operon-mini-calendar-view.is-compact .operon-mini-compact-week button,
+	.operon-mini-calendar-view.is-continuous .operon-calendar-sidebar-month-day,
+	.operon-mini-calendar-view.is-continuous button.operon-calendar-sidebar-month-weeknum,
+	.operon-mini-calendar-view .operon-calendar-sidebar-month-day,
+	.operon-mini-calendar-view button.operon-calendar-sidebar-month-weeknum,
+	.operon-mini-calendar-view .operon-calendar-toolbar-button { height: 44px; min-height: 44px; }
+	.operon-mini-calendar-view { padding: 8px; }
+	.operon-mini-calendar-view .operon-calendar-sidebar-month-nav { --operon-mini-nav-size: 36px; grid-template-columns: 36px minmax(0, 1fr) 36px; gap: 4px; }
+	.operon-mini-calendar-view .operon-calendar-sidebar-month-weekdays,
+	.operon-mini-calendar-view .operon-calendar-sidebar-month-grid { gap: 6px 2px; }
+}
+
+/* Shared empty-property controls: reveal on interaction without shifting layout. */
+.operon-task-editor:not(.operon-task-editor-mobile) .operon-editor-desktop-property-row.has-property-remove {
+ grid-template-columns: calc(var(--operon-task-editor-property-label-width, 21.25%) + 8px) minmax(0, 1fr) auto;
+}
+body .operon-task-editor button.operon-editor-property-remove {
+ opacity: 0;
+ pointer-events: none;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 28px;
+ min-width: 28px;
+ height: 28px;
+ padding: 4px;
+ flex: 0 0 auto;
+ justify-self: end;
+ align-self: center;
+ color: var(--text-muted);
+ background: transparent;
+ border: 1px solid transparent;
+ border-radius: 8px;
+ box-shadow: none;
+ cursor: pointer;
+}
+body .operon-task-editor button.operon-editor-property-remove:is(:hover, :focus-visible) {
+ border-color: var(--background-modifier-border);
+ background: transparent;
+ color: var(--text-normal);
+}
+body .operon-task-editor .has-property-remove:is(:hover, .has-descendant-focus-visible) > .operon-editor-property-remove,
+body .operon-task-editor .has-property-remove > .operon-editor-desktop-group-header:is(:hover, :focus-within) > .operon-editor-property-remove {
+ opacity: 1;
+ pointer-events: auto;
+}
+.operon-task-editor .operon-editor-text-field-group.is-notes > .operon-editor-desktop-group-header {
+ align-items: center;
+}
+.operon-task-editor-mobile .operon-editor-text-field-group.is-notes > .operon-editor-desktop-group-header {
+ display: flex;
+ justify-content: space-between;
+}
+.operon-task-editor .operon-note-setting .operon-task-editor-compact-text-host {
+ cursor: text;
+}
+.operon-task-editor .is-empty-property .operon-editor-desktop-property-value :is(.operon-editor-estimate-actions, .operon-editor-estimate-placeholder, .operon-editor-repeat-skip) {
+ display: none;
+}
+.operon-task-editor.operon-task-editor-mobile .operon-editor-desktop-property-row.has-property-remove {
+ display: grid;
+ grid-template-columns: minmax(0, 1fr) auto;
+}
+.operon-task-editor-mobile .has-property-remove > .operon-editor-desktop-property-value {
+ grid-column: 1;
+}
+.operon-task-editor-mobile .has-property-remove > .operon-editor-property-remove {
+ grid-column: 2;
+ grid-row: 1 / span 2;
+ align-self: center;
+}
+body .operon-task-editor-touch-desktop button.operon-editor-property-remove,
+body .operon-task-editor-mobile button.operon-editor-property-remove {
+ min-width: 44px;
+ min-height: 44px;
+}
+
+.operon-task-editor.operon-task-editor-touch-desktop .operon-editor-desktop-property-row.has-property-remove {
+ grid-template-columns: clamp(112px, 30%, 168px) minmax(0, 1fr) auto;
+}
+
+.operon-task-editor-mobile .operon-task-editor-mobile-note-wrap.has-property-remove {
+ display: grid;
+ grid-template-columns: minmax(0, 1fr) auto;
+ align-items: center;
+ gap: 4px;
+}
+.operon-task-editor-mobile .operon-task-editor-mobile-note-wrap.is-hidden {
+ display: none;
+}
+
+/* Empty values keep their picker hit area without drawing a second button box. */
+body .operon-task-editor .operon-editor-desktop-property-row.is-empty-property .operon-editor-desktop-property-value :is(.operon-editor-picker-button, .operon-editor-repeat-trigger),
+body .operon-task-editor:not(.operon-task-editor-mobile) .operon-editor-desktop-property-row.is-empty-property .operon-editor-desktop-property-value :is(.operon-editor-picker-button, .operon-editor-repeat-trigger) {
+ border-color: transparent;
+ background: transparent;
+ box-shadow: none;
+}
+
+/* Empty core values retain geometry, but never paint the outer selection token. */
+body .operon-task-editor:not(.operon-task-editor-mobile) .operon-editor-desktop-property-row.is-empty-property .operon-editor-desktop-property-value .operon-editor-value-token,
+body .operon-task-editor.operon-task-editor-mobile .operon-editor-desktop-property-row.is-empty-property .operon-editor-desktop-property-value .operon-editor-value-token {
+ border-color: transparent;
+ background: transparent;
+ box-shadow: none;
+}
+
+/* The note conversion action shares the editor's neutral resting controls. */
+body .operon-property-editor .operon-editor-text-field-group.is-description > button.operon-editor-picker-button:not(:hover):not(:focus-visible) {
+ background: transparent;
+ border: 1px solid var(--background-modifier-border);
+ box-shadow: none;
+}
+
+:is(.operon-uri-builder-command, .operon-uri-builder-result).setting-item:where(.operon-settings-scope, .operon-settings-scope *) {
+	display: grid;
+	grid-template-columns: minmax(8ch, 1fr) minmax(0, 4fr);
+}
+:is(.operon-uri-builder-command, .operon-uri-builder-result).setting-item:where(.operon-settings-scope, .operon-settings-scope *) > .setting-item-info {
+	align-self: center;
+}
+.operon-uri-builder-result:where(.operon-settings-scope, .operon-settings-scope *) > .setting-item-control {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+.operon-uri-builder-command:where(.operon-settings-scope, .operon-settings-scope *) .setting-item-control,
+.operon-uri-builder-result:where(.operon-settings-scope, .operon-settings-scope *) .setting-item-control {
+	min-width: 0;
+}
+.operon-uri-builder-field {
+	--uri-field-line-height: 1.35em;
+	--uri-field-padding: max(2px, calc((var(--input-height) - var(--uri-field-line-height)) / 2 - var(--input-border-width)));
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 0;
+	min-height: var(--input-height);
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+	padding: var(--uri-field-padding) var(--size-4-2);
+	border: var(--input-border-width) solid var(--background-modifier-border);
+	border-radius: var(--input-radius);
+	background-color: var(--background-modifier-form-field);
+	color: var(--text-normal);
+	font-size: var(--font-ui-small);
+	line-height: var(--uri-field-line-height);
+	text-align: start;
+	cursor: text;
+	user-select: text;
+	-webkit-user-select: text;
+}
+.operon-uri-builder-field:focus-visible {
+	outline: 2px solid var(--background-modifier-border-focus);
+	outline-offset: -1px;
+}
+.operon-uri-builder-field[contenteditable]:empty::before {
+	content: attr(data-placeholder);
+	display: block;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: var(--text-faint);
+	pointer-events: none;
+}
+.operon-uri-builder-result .operon-uri-builder-field {
+	grid-area: 1 / 1;
+	padding-inline-end: calc(var(--input-height) + var(--size-4-2));
+	font-family: var(--font-monospace);
+}
+.operon-uri-builder-result .setting-item-control > button {
+	/* The URI is always LTR. Reserve its right edge for the copy control. */
+	grid-area: 1 / 1;
+	justify-self: right;
+	align-self: center;
+	margin-right: var(--size-4-1);
+	width: var(--input-height);
+	height: calc(var(--input-height) - var(--size-4-1));
+	padding: 0;
+	color: var(--text-muted);
+	background: transparent;
+	box-shadow: none;
+}
+.operon-uri-builder-result .setting-item-control > button:enabled:hover {
+	color: var(--text-normal);
+	background: transparent;
+	box-shadow: none;
+}
+.operon-uri-builder-result .setting-item-control > button:focus-visible {
+	outline: 2px solid var(--background-modifier-border-focus);
+	outline-offset: -2px;
+}
+
+.operon-uri-builder-command:where(.operon-settings-scope, .operon-settings-scope *) .setting-item-control {
+	position: relative;
+}
+.operon-uri-builder-command:where(.operon-settings-scope, .operon-settings-scope *) .setting-item-control > svg {
+	position: absolute;
+	inset-inline-start: var(--size-4-2);
+	width: var(--icon-s);
+	height: var(--icon-s);
+	color: var(--text-muted);
+	pointer-events: none;
+}
+.operon-uri-builder-command .operon-uri-builder-field {
+	max-height: calc(var(--input-height) + var(--uri-field-line-height));
+	overflow-y: auto;
+	padding-inline-start: var(--size-4-8);
+}
+
+/* Task activity in the standalone Mini Calendar. */
+.operon-mini-calendar-view :is(button[data-week-date], button[data-date-key]) { position: relative; }
+.operon-mini-task-dots {
+ /* Halfway between the centered digit’s lower edge and the bottom border. */
+ position: absolute; inset: calc(75% + 0.25cap) 0 auto; transform: translateY(-50%); display: flex; justify-content: center; gap: 2px; pointer-events: none;
+}
+.operon-mini-task-dots > span { width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+.operon-mini-calendar-view :is(.operon-mini-task-bar, .operon-mini-task-metric) > .is-finished { color: var(--operon-mini-finished); }
+.operon-mini-calendar-view :is(.operon-mini-task-dots, .operon-mini-task-bar, .operon-mini-task-metric) > :is(.is-overdue, .is-late) { color: var(--operon-mini-overdue); }
+.operon-mini-calendar-view :is(.operon-mini-task-dots, .operon-mini-task-bar, .operon-mini-task-metric) > .is-today { color: var(--operon-mini-today); }
+.operon-mini-calendar-view :is(.operon-mini-task-dots, .operon-mini-task-bar, .operon-mini-task-metric) > .is-planned { color: var(--interactive-accent); }
+.operon-mini-task-footer { flex: none; min-height: calc(8px + 1.5em); line-height: 1.5; min-width: 0; margin-top: 4px; font-size: var(--font-ui-smaller); }
+.operon-mini-task-bar { display: flex; gap: 2px; height: 4px; overflow: hidden; border-radius: 2px; }
+.operon-mini-task-bar > span {
+ flex-basis: 0; min-width: 0;
+ background-image: linear-gradient(to right, currentColor 0 max(65%, calc(100% - 2px)), transparent 0);
+}
+.operon-mini-task-summary { display: flex; align-items: baseline; gap: 4px; padding-top: 4px; white-space: nowrap; color: var(--text-muted); overflow: hidden; }
+.operon-mini-task-scope, .operon-mini-task-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.operon-mini-task-scope { margin-inline-end: auto; color: var(--text-normal); }
+.operon-mini-task-metric { display: inline-flex; min-width: 0; gap: 3px; align-items: baseline; }
+.operon-mini-task-metric + .operon-mini-task-metric { border-inline-start: 1px solid var(--background-modifier-border); padding-inline-start: 4px; }
+.operon-mini-task-metric b { font-variant-numeric: tabular-nums; }
+
+.operon-mini-calendar-view .operon-calendar-sidebar-month-nav.has-compact-toggle {
+	grid-template-columns: var(--operon-mini-nav-size, 30px) minmax(0, 1fr) repeat(2, var(--operon-mini-nav-size, 30px));
+}
+.operon-mini-calendar-view.is-compact > .operon-mini-compact-list { flex: 1 1 0; overflow-x: hidden; }

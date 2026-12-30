@@ -24,7 +24,7 @@
 			"chips",
 			"checkboxProgress"
 		],
-		"settingsVersion": 115,
+		"settingsVersion": 116,
 		"filterShowSubtasks": true,
 		"filterSubtaskAutoExpandLimit": 10,
 		"filterShowOnlyOpenSubtasks": false,
@@ -40,7 +40,7 @@
 		"dateDisplayFormat": "YYYY-MM-DD",
 		"demoWorkspacePromptDismissed": true,
 		"releaseNotesShowOnUpdate": true,
-		"releaseNotesLastShownVersion": "4.4.0",
+		"releaseNotesLastShownVersion": "4.11.3",
 		"checkForUpdatesOnStartup": true,
 		"lastNotifiedReleaseVersion": "4.11.3",
 		"operonDocsFolder": "Operon/Docs",
@@ -189,6 +189,11 @@
 			}
 		],
 		"taskCreateDebounceMs": 750,
+		"fileTaskDisplayTitleEnabled": false,
+		"fileTaskDisplayTitleChangeMode": "keep",
+		"fileTaskFilenameRule": {
+			"preset": "same"
+		},
 		"projectSerialScopes": [],
 		"taskCardCompactChips": [
 			{
@@ -983,6 +988,17 @@
 					"isInternal": false
 				},
 				{
+					"canonicalKey": "fileTaskDisplayTitle",
+					"visiblePropertyName": "title",
+					"type": "text",
+					"sync": "no",
+					"enabled": true,
+					"hideInFileTaskView": false,
+					"icon": "",
+					"isSystem": true,
+					"isInternal": false
+				},
+				{
 					"canonicalKey": "datetimeModified",
 					"visiblePropertyName": "datetimeModified",
 					"type": "datetime",
@@ -1630,6 +1646,25 @@
 					"relativeReminder"
 				],
 				"pinnedTask": [
+					"taskStatus",
+					"pinToggle",
+					"openEditor",
+					"convertInlineToFileTask",
+					"convertFileToInlineTask",
+					"subtasks",
+					"createSubtask",
+					"checkboxes",
+					"startTimer",
+					"markDone",
+					"cancelTask",
+					"unschedule",
+					"jumpToSource",
+					"setAsTracked",
+					"clearDueDate",
+					"fixedReminder",
+					"relativeReminder"
+				],
+				"sidebarMiniCalendar": [
 					"taskStatus",
 					"pinToggle",
 					"openEditor",
