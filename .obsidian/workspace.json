@@ -71,26 +71,9 @@
               "icon": "lucide-file",
               "title": "Module 1, Lessons 1-4 (CHEM)"
             }
-          },
-          {
-            "id": "73ba09df67ea02fb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/Earl Cedric Relunia/Downloads/Action_RPG_Architecture_-_Google_Gemini (1).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Action_RPG_Architecture_-_Google_Gemini (1)"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -240,7 +223,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:C:/Users/Earl Cedric Relunia/Downloads/Action_RPG_Architecture_-_Google_Gemini (1).md",
+                "file": "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -275,16 +258,24 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-kanban:Create new board": false,
       "obsidian-advanced-slides:Show Slide Preview": true,
-      "project-manager:Project manager": false
+      "project-manager:Project manager": false,
+      "operon:Create New Operon Task": false,
+      "operon:Operon Filter View": false,
+      "operon:Task Finder": false,
+      "operon:Operon Calendar": false,
+      "operon:Operon Kanban": false,
+      "operon:Operon Table": false,
+      "operon:Open Pinned Tasks": false
     }
   },
-  "active": "73ba09df67ea02fb",
+  "active": "a9554e4e1ebbbc21",
   "lastOpenFiles": [
+    "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md",
+    "file:C:/Users/Earl Cedric Relunia/Downloads/Action_RPG_Architecture_-_Google_Gemini (1).md",
     "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md",
     "Untitled.md",
     "Year 1/Term 2/IT/Module 1, Lesson 1-2 (IT).md",
-    "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md",
     "Unsorted/Pasted image 20261216222539.png",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md",
     "Unsorted/Pasted image 20261218211228.png",
@@ -316,7 +307,6 @@
     "Year 1/Term 2/CS/Module 1 (Lesson 1, CS).md",
     "Year 1/Term 2/CS/vdoc.pub_discrete-structures-logic-and-computability (1).pdf",
     "Year 1/Term 2/CHEM/chm015_lesson_4_reviewer.md",
-    "Year 1/Term 2/CHEM/chm015_lesson_1_reviewer.md",
     "Unsorted/Pasted image 20261207140620.png",
     "Unsorted/Pasted image 20261207140638.png",
     "Year 1/Term 2/CS",
