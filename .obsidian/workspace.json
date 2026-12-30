@@ -71,9 +71,26 @@
               "icon": "lucide-file",
               "title": "Module 1, Lessons 1-4 (CHEM)"
             }
+          },
+          {
+            "id": "73ba09df67ea02fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/Earl Cedric Relunia/Downloads/Action_RPG_Architecture_-_Google_Gemini (1).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Action_RPG_Architecture_-_Google_Gemini (1)"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -223,7 +240,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Year 1/Term 2/CHEM/Module 1, Lessons 1-4 (CHEM).md",
+                "file": "file:C:/Users/Earl Cedric Relunia/Downloads/Action_RPG_Architecture_-_Google_Gemini (1).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -261,7 +278,7 @@
       "project-manager:Project manager": false
     }
   },
-  "active": "aa8ef919723c3715",
+  "active": "73ba09df67ea02fb",
   "lastOpenFiles": [
     "Year 1/Term 2/CS/Module 1, Lesson 2 (CS).md",
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Weapons & Combat/Weapon Animation Ideas.md",
