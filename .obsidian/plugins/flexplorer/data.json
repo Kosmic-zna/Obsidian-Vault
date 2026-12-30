@@ -7,6 +7,8 @@
   "items": {
     "/": {
       "customOrder": [
+        "Pasted image 20261231023037.png",
+        "Pasted image 20261231023010.png",
         "Operon",
         "Projects",
         "Year 1",
@@ -27,6 +29,14 @@
       "ctime": 1793541543397,
       "mtime": 1793541543397,
       "sortOrder": "custom"
+    },
+    "Pasted image 20261231023010.png": {
+      "ctime": 1798655410962,
+      "mtime": 1798655410962
+    },
+    "Pasted image 20261231023037.png": {
+      "ctime": 1798655437211,
+      "mtime": 1798655437211
     },
     "Personal Projects": {
       "ctime": 1793463105089,
@@ -111,7 +121,7 @@
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Graphics.md": {
       "ctime": 1794984274044,
-      "mtime": 1798634490618
+      "mtime": 1798655413061
     },
     "Personal Projects/Godot 4/Ashen Kata/Saved Chat Excerpts/Map Design & Graphics/Lore.md": {
       "ctime": 1795422866675,
